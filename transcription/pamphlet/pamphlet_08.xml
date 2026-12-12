@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-11T17:50:14.459775+00:00</Created>
+        <LastChange>2026-12-11T23:27:38.954568+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="pamphlet_08.jpg" imageWidth="980" imageHeight="1565">
+    <TextRegion id="eSc_textblock_cdc81232"  custom="structure {type:text;}">
+      <Coords points="541,699 560,723 642,723 649,750 622,753 604,788 302,795 285,792 306,778 291,746 194,753 166,736 106,750 41,746 41,716 69,702 124,705 128,719 193,709 287,726 411,699"/>
+      <TextLine id="eSc_line_37ea34c0" custom="structure {type:default;}">
+        <Coords points="524,699 511,699 498,699 485,699 472,699 459,699 446,699 433,699 420,699 407,699 408,717 408,730 532,726 533,714 529,699 524,699"/>
+        <Baseline points="409,718 535,715"/>
+        <TextEquiv>
+          <Unicode>LEICESTER:</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_03b78eba" custom="structure {type:default;}">
+        <Coords points="636,723 623,723 610,723 597,723 584,723 571,723 558,722 557,721 310,725 311,745 311,760 643,757 643,738 642,735 636,723"/>
+        <Baseline points="312,747 644,739"/>
+        <TextEquiv>
+          <Unicode>H. &amp; A. COCKSHAW, PRINTERS,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_26478e30" custom="structure {type:default;}">
+        <Coords points="352,779 352,798 388,805 390,805 391,805 409,799 414,798 422,799 450,804 451,804 474,799 486,798 601,800 602,774 598,752 351,760 352,779"/>
+        <Baseline points="353,781 603,775"/>
+        <TextEquiv>
+          <Unicode>NEW WALK &amp; KING ST.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_2a1e34fa"  custom="structure {type:text;}">
+      <Coords points="106,768 106,774 62,771 80,765"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_155cca03"  custom="structure {type:text;}">
+      <Coords points="183,497 138,506 186,507 186,524 159,534 197,535 204,552 31,548 41,514 93,514 115,493"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_e9e09766"  custom="structure {type:text;}">
+      <Coords points="127,563 127,566 118,566 122,563"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_1413f6f2"  custom="structure {type:text;}">
+      <Coords points="121,771 121,768 124,768 124,770"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_d7ff7289"  custom="structure {type:text;}">
+      <Coords points="134,570 134,576 118,579 122,570"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_e465b9fc"  custom="structure {type:text;}">
+      <Coords points="155,351 173,364 117,375 141,381 86,381 83,358 115,347"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_071ed029"  custom="structure {type:text;}">
+      <Coords points="149,608 197,598 232,601 201,608 263,614 118,628 66,621 59,608 73,598"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_986b252e"  custom="structure {type:text;}">
+      <Coords points="186,576 177,576 180,570 185,570"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_92b22cec"  custom="structure {type:text;}">
+      <Coords points="186,566 180,566 180,563 185,563"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_33c02c86"  custom="structure {type:text;}">
+      <Coords points="193,583 191,583 191,573 193,575"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_390f0dc7"  custom="structure {type:text;}">
+      <Coords points="267,614 267,612 270,612 270,613"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_9c99f7d1"  custom="structure {type:text;}">
+      <Coords points="278,614 278,612 280,612 280,613"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_22cad98b"  custom="structure {type:text;}">
+      <Coords points="444,479 479,504 465,572 447,594 454,618 361,628 292,614 313,607 309,497 386,476"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_0f64fef8"  custom="structure {type:text;}">
+      <Coords points="952,100 945,110 939,106 943,97"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_52ad3b82"  custom="structure {type:text;}">
+      <Coords points="0,1068 0,1068 0,1067 0,1067 0,1068"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_49aa12c1"  custom="structure {type:text;}">
+      <Coords points="75,816 62,816 66,810 70,810"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_a62780fb"  custom="structure {type:text;}">
+      <Coords points="96,1522 90,1522 90,1519 94,1519"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_6b61a131"  custom="structure {type:text;}">
+      <Coords points="117,838 128,859 193,859 200,872 173,865 69,882 52,868 66,831"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_1a2af7a8"  custom="structure {type:text;}">
+      <Coords points="166,845 162,851 156,847 160,845"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_3e34ff76"  custom="structure {type:text;}">
+      <Coords points="232,1561 232,1564 121,1564 126,1561"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_6b3f1c40"  custom="structure {type:text;}">
+      <Coords points="214,1516 239,1522 135,1525 157,1516"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_e2c02e26"  custom="structure {type:text;}">
+      <Coords points="228,816 222,816 222,813 226,813"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_b93c348f"  custom="structure {type:text;}">
+      <Coords points="256,813 256,816 240,819 244,810"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_7cf4c4b1"  custom="structure {type:text;}">
+      <Coords points="246,868 246,865 249,865 249,867"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_b34bdba5"  custom="structure {type:text;}">
+      <Coords points="280,792 274,792 274,789 279,789"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_4b7570dc"  custom="structure {type:text;}">
+      <Coords points="336,1491 336,1494 313,1494 317,1491"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_5f494631"  custom="structure {type:text;}">
+      <Coords points="399,1282 396,1282 389,1276 399,1267"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_56f97a16"  custom="structure {type:text;}">
+      <Coords points="413,1338 420,1345 403,1348 407,1338"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_47408dbc"  custom="structure {type:text;}">
+      <Coords points="413,1369 406,1369 406,1366 411,1366"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_d6213ec1"  >
+      <Coords points="12,1177 12,1219 72,1219 72,1177"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_1c08639b"  custom="structure {type:text;}">
+      <Coords points="76,566 76,563 79,563 79,565"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_b7566844"  >
+      <Coords points="10,1003 10,1168 74,1168 74,1003"/>
+    </TextRegion>
+  </Page>
+</PcGts>

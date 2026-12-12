@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-11T17:50:14.133588+00:00</Created>
+        <LastChange>2026-12-11T23:27:11.236192+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="pamphlet_07.jpg" imageWidth="975" imageHeight="1570">
+    <TextRegion id="eSc_textblock_d2d347ef"  custom="structure {type:text;}">
+      <Coords points="678,209 685,212 332,212 339,209"/>
+      <TextLine id="eSc_line_31c4c061" custom="structure {type:default;}">
+        <Coords points="204,338 204,353 238,366 332,359 350,365 359,355 387,365 420,362 433,351 454,351 465,363 507,350 561,350 570,359 804,355 802,270 742,262 735,269 698,265 683,272 676,265 656,272 608,264 598,272 553,265 540,273 437,268 202,277 204,338"/>
+        <Baseline points="205,339 805,332"/>
+        <TextEquiv>
+          <Unicode>BEE-HIVE VAULTS,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_0e1eb4f7" custom="structure {type:default;}">
+        <Coords points="229,435 229,446 765,440 766,427 762,396 706,396 705,396 694,388 693,388 692,388 691,388 647,397 643,397 629,397 498,392 497,392 496,392 481,400 480,400 463,400 316,393 315,393 227,402 229,435"/>
+        <Baseline points="230,436 767,428"/>
+        <TextEquiv>
+          <Unicode>ST. ANN&#x27;S WELL ROAD,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_b6022504" custom="structure {type:default;}">
+        <Coords points="321,388 321,402 701,401 702,385 698,359 320,359 321,388"/>
+        <Baseline points="322,389 703,387"/>
+        <TextEquiv>
+          <Unicode>BECK STREET,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_e083fad6" custom="structure {type:default;}">
+        <Coords points="204,537 204,550 477,553 478,553 502,550 544,545 577,550 588,552 590,552 591,552 595,550 608,544 620,550 621,550 622,550 624,550 630,550 685,544 806,549 808,529 806,485 328,485 327,485 325,485 324,485 318,491 301,485 299,485 298,485 297,485 274,493 272,494 202,494 204,537"/>
+        <Baseline points="205,538 809,530"/>
+        <TextEquiv>
+          <Unicode>PROPRIETOR: MR. J. ELLIS,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_8990e7dc" custom="structure {type:default;}">
+        <Coords points="376,480 376,490 641,493 643,477 642,448 611,439 609,439 608,439 607,439 605,439 596,447 595,447 594,447 540,440 539,440 537,440 527,446 524,447 516,446 482,440 481,440 480,440 460,446 447,448 435,444 422,440 421,440 420,440 418,440 407,444 395,448 375,444 376,480"/>
+        <Baseline points="377,481 645,478"/>
+        <TextEquiv>
+          <Unicode>NOTTINGHAM,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_e8f36838" custom="structure {type:default;}">
+        <Coords points="244,579 244,601 431,599 433,599 434,599 438,596 447,590 455,595 459,599 460,599 461,599 463,599 464,599 465,599 471,595 481,588 522,588 545,592 571,597 573,597 574,597 575,597 583,591 588,588 596,591 619,599 620,599 621,599 622,599 624,599 636,590 638,588 649,590 708,597 709,597 710,597 753,586 753,571 749,549 243,549 244,579"/>
+        <Baseline points="246,580 392,574 754,572"/>
+        <TextEquiv>
+          <Unicode>THE CATERER OF PUBLIC NOVELTIES.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7787c5d3" custom="structure {type:default;}">
+        <Coords points="208,651 208,664 810,648 810,639 806,599 472,609 456,608 425,603 424,603 422,603 409,609 404,612 337,612 314,610 226,607 225,607 223,607 206,612 208,651"/>
+        <Baseline points="209,652 811,640"/>
+        <TextEquiv>
+          <Unicode>ALES, WINES, SPIRITS AND CIGARS</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_878413ae" custom="structure {type:default;}">
+        <Coords points="295,681 295,692 727,684 727,673 723,647 294,655 295,681"/>
+        <Baseline points="296,682 728,674"/>
+        <TextEquiv>
+          <Unicode>OF THE BEST QUALITY.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_d3faf3b5" custom="structure {type:default;}">
+        <Coords points="225,720 225,736 439,736 439,735 441,735 447,732 460,728 475,732 481,733 482,733 484,733 485,733 493,732 513,727 549,731 564,732 565,732 566,732 567,732 569,731 575,726 600,731 607,731 608,731 621,730 691,723 798,727 799,707 795,679 223,685 225,720"/>
+        <Baseline points="226,722 800,709"/>
+        <TextEquiv>
+          <Unicode>PROFESSIONAL PIANIST AND SINGING EVERY EVENING.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_20bbe968" custom="structure {type:default;}">
+        <Coords points="304,866 304,879 400,879 403,880 417,887 418,887 420,887 421,887 441,880 446,879 451,880 476,889 477,889 478,889 480,889 481,889 481,888 490,880 494,877 507,880 547,889 548,889 757,881 757,859 753,785 499,786 464,792 442,798 409,798 405,794 397,787 396,787 395,787 393,787 392,787 391,787 391,788 384,795 380,798 361,795 320,791 319,791 318,791 303,795 304,866"/>
+        <Baseline points="305,867 759,860"/>
+        <TextEquiv>
+          <Unicode>&#x27;GAIETY&#x27;</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_3809ba6c" custom="structure {type:default;}">
+        <Coords points="304,947 304,962 757,952 757,934 753,885 697,875 696,875 556,884 531,877 530,877 528,877 527,877 526,877 515,885 514,885 509,880 507,880 506,880 472,880 471,880 469,880 468,880 463,885 459,888 447,885 417,880 416,880 414,880 401,885 393,889 303,887 304,947"/>
+        <Baseline points="305,948 727,942 759,935"/>
+        <TextEquiv>
+          <Unicode>PALACE OF VARIETIES,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_dfd60af5" custom="structure {type:default;}">
+        <Coords points="314,1000 314,1011 721,1007 721,994 717,969 312,974 314,1000"/>
+        <Baseline points="315,1001 722,995"/>
+        <TextEquiv>
+          <Unicode>WHARF ST., LEICESTER.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_2a2461f4" custom="structure {type:default;}">
+        <Coords points="232,1042 232,1058 435,1047 468,1053 484,1046 516,1053 543,1045 554,1051 612,1044 653,1050 787,1045 787,1030 785,1010 727,1002 693,1011 564,1006 556,1015 514,1015 481,1007 471,1017 412,1017 366,1010 231,1011 232,1042"/>
+        <Baseline points="233,1044 789,1032"/>
+        <TextEquiv>
+          <Unicode>PROPRIETOR, ... ... ... MR. SAM TORR.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6c4cea8a" custom="structure {type:default;}">
+        <Coords points="215,1078 215,1093 332,1091 333,1091 335,1091 344,1084 358,1091 359,1091 361,1091 362,1091 363,1091 378,1083 499,1087 501,1087 502,1087 503,1087 513,1080 557,1087 558,1087 560,1087 587,1079 808,1083 811,1067 808,1049 586,1044 585,1044 583,1044 582,1044 582,1045 581,1045 575,1051 574,1054 476,1054 472,1053 461,1047 460,1047 459,1047 458,1047 438,1053 429,1055 421,1053 404,1049 403,1049 401,1049 400,1049 399,1049 391,1054 387,1057 214,1057 215,1078"/>
+        <Baseline points="217,1079 812,1068"/>
+        <TextEquiv>
+          <Unicode>CHAIRMAN, ... ... .. ... ... MR. WILL. TILL.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_189dc753" custom="structure {type:default;}">
+        <Coords points="217,1108 217,1118 319,1119 320,1119 321,1119 323,1119 327,1117 336,1112 407,1116 439,1117 441,1117 442,1117 443,1117 446,1114 455,1109 488,1114 493,1114 494,1114 496,1114 497,1114 515,1108 560,1113 565,1113 566,1113 567,1113 569,1113 577,1106 667,1110 691,1112 692,1112 693,1112 696,1110 709,1104 714,1109 714,1110 715,1110 717,1110 718,1110 812,1108 812,1095 808,1078 392,1080 215,1089 217,1108"/>
+        <Baseline points="218,1109 814,1096"/>
+        <TextEquiv>
+          <Unicode>LEADER OF THE BAND ... ... MDLLE. BANVARD.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7e89b1fa" custom="structure {type:default;}">
+        <Coords points="219,1151 221,1172 246,1164 291,1172 338,1165 464,1169 489,1161 526,1168 595,1160 663,1160 671,1168 759,1159 811,1163 812,1147 810,1119 721,1113 693,1122 615,1117 591,1125 404,1125 397,1117 349,1117 338,1126 285,1119 277,1127 218,1127 219,1151"/>
+        <Baseline points="220,1152 424,1155 814,1148"/>
+        <TextEquiv>
+          <Unicode>OPEN EVERY EVENING.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6b4ca411" custom="structure {type:default;}">
+        <Coords points="218,1220 218,1228 812,1224 812,1208 808,1176 217,1185 218,1220"/>
+        <Baseline points="219,1221 490,1213 813,1210"/>
+        <TextEquiv>
+          <Unicode>CHANGE OF TALENT EVERY WEEK.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_0944bb74" custom="structure {type:default;}">
+        <Coords points="321,1246 321,1256 708,1257 710,1241 706,1219 320,1228 321,1246"/>
+        <Baseline points="323,1248 711,1242"/>
+        <TextEquiv>
+          <Unicode>Doors open at 7.30.   Commence at 8.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_e05fd63c" custom="structure {type:default;}">
+        <Coords points="247,1282 247,1296 791,1286 791,1271 789,1249 390,1249 388,1249 246,1258 247,1282"/>
+        <Baseline points="248,1283 481,1276 792,1273"/>
+        <TextEquiv>
+          <Unicode>ALES, WINES AND SPIRITS OF THE</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_edf2fac2" custom="structure {type:default;}">
+        <Coords points="390,1308 388,1322 396,1327 397,1327 399,1327 400,1327 518,1325 613,1322 641,1329 645,1309 643,1287 390,1286 390,1308"/>
+        <Baseline points="391,1309 646,1310"/>
+        <TextEquiv>
+          <Unicode>FINEST QUALITY.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_9e307af5"  custom="structure {type:text;}">
+      <Coords points="93,881 69,881 66,861 92,851"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_f50a5674"  custom="structure {type:text;}">
+      <Coords points="142,596 142,609 132,609 134,593"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_ef83c87f"  custom="structure {type:text;}">
+      <Coords points="145,540 142,550 136,550 137,533"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_a5e2f6ac"  custom="structure {type:text;}">
+      <Coords points="810,275 814,341 796,379 779,387 789,415 779,459 814,491 814,721 734,732 782,743 803,780 779,787 817,802 814,948 748,983 755,1001 789,1004 807,1022 821,1074 817,1227 793,1286 686,1296 647,1324 393,1328 361,1300 244,1293 212,1227 223,973 205,861 223,736 175,666 195,488 219,449 219,390 199,351 199,286 216,268 284,268 284,277 292,277 292,279 709,279 709,277 745,277 745,265"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_b7141907"  >
+      <Coords points="294,210 294,272 746,272 746,210"/>
+    </TextRegion>
+    <TextRegion id="eSc_dummyblock_">
+      <TextLine id="eSc_line_28404946" >
+        <Coords points="308,257 308,278 386,278 401,266 455,266 469,278 549,278 570,268 611,277 633,266 646,278 659,266 711,266 711,226 670,226 651,206 616,210 603,201 562,201 543,211 516,201 441,214 409,201 390,217 362,210 348,226 308,226 308,257"/>
+        <Baseline points="309,259 713,259"/>
+        <TextEquiv>
+          <Unicode>&quot;LIVING&quot;</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>

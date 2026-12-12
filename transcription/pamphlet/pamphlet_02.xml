@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-11T17:50:11.588654+00:00</Created>
+        <LastChange>2026-12-11T22:53:12.138252+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="pamphlet_02.jpg" imageWidth="1075" imageHeight="1580">
+    <TextRegion id="eSc_textblock_50c6fa37"  custom="structure {type:text;}">
+      <Coords points="473,284 473,290 467,290 468,284"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_38d2e06f"  >
+      <Coords points="229,765 237,816 294,811 293,764"/>
+    </TextRegion>
+    <TextRegion id="eSc_dummyblock_">
+      <TextLine id="eSc_line_60b539ea" custom="structure {type:default;}">
+        <Coords points="719,481 706,481 695,481 687,483 663,481 653,481 640,481 627,481 613,481 611,481 604,485 587,483 579,481 574,481 567,481 563,484 557,487 529,485 487,483 486,483 484,483 483,483 476,488 475,489 471,488 459,484 458,484 457,484 455,484 438,489 434,491 424,491 370,487 368,487 326,495 324,499 325,521 325,534 646,530 648,530 649,530 658,522 658,521 733,518 733,508 729,481 719,481"/>
+        <Baseline points="326,522 734,509"/>
+        <TextEquiv>
+          <Unicode>AUTOBIOGRAPHY OF</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_f2eee833" custom="structure {type:default;}">
+        <Coords points="839,567 760,558 656,562 645,570 628,563 609,574 546,566 542,566 530,576 515,570 421,580 317,574 241,585 235,606 235,654 346,654 364,645 387,651 424,642 459,649 609,635 627,642 844,634 839,567"/>
+        <Baseline points="236,637 440,633 845,617"/>
+        <TextEquiv>
+          <Unicode>JOSEPH CAREY MERRICK.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_2f66c70c" custom="structure {type:default;}">
+        <Coords points="833,746 729,741 292,751 295,797 329,804 421,792 438,800 482,791 516,797 553,787 574,795 629,793 637,784 689,791 740,788 749,780 774,788 849,776 845,746 833,746"/>
+        <Baseline points="296,788 851,768"/>
+        <TextEquiv>
+          <Unicode>FIRST saw the light on the 5th of</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_e7cdeb36" >
+        <Coords points="234,865 281,865 281,847 280,824 262,817 260,817 259,817 258,817 233,824 234,850"/>
+        <Baseline points="235,851 243,851 251,849 282,849"/>
+        <TextEquiv>
+          <Unicode>I</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_9c1b35be" custom="structure {type:default;}">
+        <Coords points="341,828 341,838 650,834 656,828 678,833 852,820 853,808 851,783 793,780 774,788 748,782 740,790 720,784 702,791 670,786 602,795 575,790 571,790 565,796 483,792 436,801 354,797 338,804 341,828"/>
+        <Baseline points="342,829 854,809"/>
+        <TextEquiv>
+          <Unicode>August, 1860, I was born in Lee</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_16ea8018" custom="structure {type:default;}">
+        <Coords points="343,868 343,876 853,862 853,851 851,829 595,829 594,829 592,829 591,829 591,830 583,837 563,832 562,832 561,832 559,832 537,838 530,840 525,838 499,832 497,832 496,832 495,832 465,841 457,842 450,841 429,837 428,837 392,842 379,845 375,843 362,837 360,837 359,837 358,837 341,842 343,868"/>
+        <Baseline points="344,870 854,852"/>
+        <TextEquiv>
+          <Unicode>Street, Wharf Street, Leicester.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_0816fdb1" custom="structure {type:default;}">
+        <Coords points="242,913 242,924 853,911 853,895 849,866 584,879 569,872 567,872 566,872 565,872 542,880 508,874 501,872 500,872 492,874 455,883 424,875 421,875 420,875 418,875 417,875 416,875 403,884 358,880 357,880 316,887 241,880 242,913"/>
+        <Baseline points="243,915 854,896"/>
+        <TextEquiv>
+          <Unicode>The deformity which I am now exhibiting</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_d3624090" custom="structure {type:default;}">
+        <Coords points="241,955 241,967 745,957 856,945 856,933 851,905 836,912 770,909 741,908 740,908 719,912 686,917 665,913 652,912 650,912 617,916 578,921 570,919 562,915 561,915 559,915 558,915 537,920 520,924 470,922 388,921 387,921 385,921 384,921 378,928 375,929 349,929 277,926 276,926 239,933 241,955"/>
+        <Baseline points="242,957 548,949 857,934"/>
+        <TextEquiv>
+          <Unicode>was caused by my mother being frightened</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_df00e5ce" custom="structure {type:default;}">
+        <Coords points="239,996 239,1009 854,996 854,980 852,954 238,970 239,996"/>
+        <Baseline points="240,998 458,995 779,981 856,982"/>
+        <TextEquiv>
+          <Unicode>by an Elephant ; my mother was going along</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_704b02aa" custom="structure {type:default;}">
+        <Coords points="238,1040 238,1053 267,1059 316,1050 463,1052 482,1044 538,1049 679,1036 716,1041 724,1034 857,1034 858,1017 856,995 741,995 733,1003 710,996 692,1004 633,999 620,1008 501,1012 420,1008 403,1016 271,1013 237,1023 238,1040"/>
+        <Baseline points="239,1041 468,1037 859,1019"/>
+        <TextEquiv>
+          <Unicode>the street when a procession of Animals</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_32264a5e" custom="structure {type:default;}">
+        <Coords points="242,1080 242,1092 318,1098 320,1098 858,1073 858,1061 854,1034 239,1055 242,1080"/>
+        <Baseline points="243,1082 505,1077 860,1062"/>
+        <TextEquiv>
+          <Unicode>were passing by, there was a terrible crush</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_baf5e1d2" custom="structure {type:default;}">
+        <Coords points="241,1124 241,1134 591,1131 598,1124 636,1129 811,1117 832,1123 858,1115 858,1103 856,1082 708,1080 699,1090 665,1090 636,1083 629,1091 551,1094 513,1087 505,1096 391,1099 353,1092 342,1100 276,1095 239,1103 241,1124"/>
+        <Baseline points="242,1125 569,1119 859,1104"/>
+        <TextEquiv>
+          <Unicode>of people to see them, and unfortunately</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6344b209" custom="structure {type:default;}">
+        <Coords points="243,1166 243,1177 858,1162 858,1146 857,1127 832,1117 831,1117 829,1117 791,1125 778,1119 777,1119 775,1119 774,1119 750,1127 653,1123 652,1123 650,1123 631,1132 590,1127 588,1127 587,1127 567,1134 530,1128 529,1128 528,1128 526,1128 526,1129 525,1129 520,1137 480,1137 476,1137 461,1129 459,1129 458,1129 457,1129 436,1138 407,1131 405,1131 404,1131 403,1131 384,1140 324,1136 322,1136 276,1142 259,1136 258,1136 256,1136 255,1136 241,1142 243,1166"/>
+        <Baseline points="244,1167 555,1160 860,1147"/>
+        <TextEquiv>
+          <Unicode>she was pushed under the Elephant&#x27;s feet,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_849db656" custom="structure {type:default;}">
+        <Coords points="245,1207 245,1216 268,1224 269,1224 270,1224 338,1213 348,1213 350,1213 362,1220 363,1220 364,1220 365,1220 375,1215 400,1220 401,1220 430,1214 499,1216 500,1216 501,1216 502,1216 502,1215 508,1209 510,1207 514,1209 528,1215 529,1215 530,1215 556,1214 557,1214 576,1207 584,1205 598,1206 627,1212 628,1212 660,1211 661,1211 662,1211 662,1210 667,1205 670,1202 695,1205 736,1208 737,1208 763,1202 765,1202 766,1202 774,1206 775,1206 776,1206 777,1206 778,1206 785,1202 792,1198 807,1201 814,1203 815,1203 815,1203 860,1199 860,1188 858,1162 817,1161 816,1161 815,1161 815,1161 815,1162 812,1163 802,1173 768,1173 755,1166 749,1163 748,1163 747,1163 730,1167 695,1176 636,1172 635,1172 580,1180 545,1180 539,1177 530,1172 529,1172 528,1172 527,1172 526,1172 521,1177 515,1183 504,1183 497,1178 494,1175 493,1175 492,1175 491,1175 427,1181 400,1175 399,1175 398,1175 397,1175 397,1176 390,1181 358,1179 357,1179 356,1179 355,1179 355,1180 349,1185 346,1189 330,1189 326,1186 313,1178 312,1178 311,1178 310,1178 268,1179 267,1179 244,1189 245,1207"/>
+        <Baseline points="245,1207 502,1204 860,1188"/>
+        <TextEquiv>
+          <Unicode>which frightened her very much ; this</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_5e58c57c" custom="structure {type:default;}">
+        <Coords points="242,1248 242,1264 364,1267 376,1260 440,1265 484,1264 491,1256 545,1261 588,1253 681,1257 858,1244 858,1228 854,1202 795,1203 790,1210 723,1206 637,1215 617,1210 596,1216 528,1212 516,1220 241,1225 242,1248"/>
+        <Baseline points="243,1249 528,1244 860,1229"/>
+        <TextEquiv>
+          <Unicode>occuring during a time of pregnancy was</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_e99d759b" custom="structure {type:default;}">
+        <Coords points="242,1291 242,1306 628,1299 628,1283 624,1258 241,1266 242,1291"/>
+        <Baseline points="243,1292 629,1284"/>
+        <TextEquiv>
+          <Unicode>the cause of my deformity.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>

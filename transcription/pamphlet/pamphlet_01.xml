@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-11T17:50:11.064951+00:00</Created>
+        <LastChange>2026-12-11T22:46:53.151665+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="pamphlet_01.jpg" imageWidth="1065" imageHeight="1580">
+    <TextRegion id="eSc_textblock_a329bb2d"  custom="structure {type:text;}">
+      <Coords points="486,52 500,76 438,93 424,76 434,52"/>
+      <TextLine id="eSc_line_7234e635" custom="structure {type:default;}">
+        <Coords points="470,52 457,52 454,52 441,52 431,56 433,79 433,92 485,89 485,76 481,52 470,52"/>
+        <Baseline points="434,79 486,77"/>
+        <TextEquiv>
+          <Unicode>206</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_5cb55a11"  >
+      <Coords points="208,1173 196,408 261,414 269,1185"/>
+      <TextLine id="eSc_line_942248e6" >
+        <Coords points="239,423 196,423 201,443 196,448 197,571 199,632 204,638 200,667 200,707 205,712 200,742 201,776 206,795 201,828 202,878 206,890 202,915 204,947 209,958 209,1150 268,1149 268,1086 258,1074 267,1052 266,920 255,905 263,771 254,733 262,675 253,662 259,578 251,543 260,481 249,422 239,423"/>
+        <Baseline points="249,1151 241,424"/>
+        <TextEquiv>
+          <Unicode>THE GREAT FREAK OF NATURE!</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_0e80e09c"  custom="structure {type:text;}">
+      <Coords points="762,59 787,73 791,97 705,107 679,129 568,122 546,63 582,45"/>
+      <TextLine id="eSc_line_fc22f62d" custom="structure {type:default;}">
+        <Coords points="776,68 769,64 674,59 673,59 672,59 670,59 670,60 662,68 649,56 649,55 648,55 647,55 619,55 618,55 602,56 601,56 599,56 599,57 582,75 582,76 566,76 568,97 568,109 685,102 693,106 697,107 698,107 699,107 701,107 707,106 731,98 781,102 782,86 780,68 776,68"/>
+        <Baseline points="569,98 677,90 784,88"/>
+        <TextEquiv>
+          <Unicode>Lawrence</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_c0a93377"  >
+      <Coords points="848,395 848,1165 793,1165 793,395"/>
+      <TextLine id="eSc_line_d9aa1d68" >
+        <Coords points="846,973 846,865 838,858 846,849 846,689 838,680 846,670 846,518 839,508 846,501 846,420 789,421 797,501 790,537 790,668 797,675 790,776 800,849 800,891 792,897 798,920 792,953 800,1153 834,1152 834,1007 846,973"/>
+        <Baseline points="805,422 807,1155"/>
+        <TextEquiv>
+          <Unicode>THE GREAT FREAK OF NATURE!</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_48b6f779"  custom="structure {type:text;}">
+      <Coords points="665,1214 673,1232 718,1253 850,1256 871,1281 871,1298 867,1298 867,1309 866,1310 852,1310 852,1319 731,1322 196,1319 200,1271 214,1260 633,1253 617,1242 640,1238 406,1238 406,1218 427,1214 631,1211"/>
+      <TextLine id="eSc_line_a331f51e" custom="structure {type:default;}">
+        <Coords points="659,1213 645,1212 632,1211 619,1211 606,1211 593,1211 579,1211 566,1211 553,1212 540,1212 527,1212 514,1212 500,1212 487,1213 474,1213 461,1213 448,1213 434,1213 421,1215 408,1217 409,1228 409,1241 660,1240 661,1223 659,1213 659,1213"/>
+        <Baseline points="410,1229 662,1224"/>
+        <TextEquiv>
+          <Unicode>H. &amp; A. Cockshaw. Engs., Lester.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7bc3180b" custom="structure {type:default;}">
+        <Coords points="851,1260 772,1253 757,1253 744,1258 720,1253 711,1262 682,1253 655,1265 604,1265 593,1257 540,1264 489,1258 442,1269 395,1269 379,1258 347,1269 205,1265 206,1324 271,1331 346,1323 358,1332 365,1332 371,1324 411,1331 446,1320 461,1331 524,1331 586,1319 684,1327 858,1314 856,1266 851,1260"/>
+        <Baseline points="208,1307 459,1307 860,1297"/>
+        <TextEquiv>
+          <Unicode>Half a Man &amp; Half an Elephant.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_65c2c0ef"  custom="structure {type:text;}">
+      <Coords points="623,996 617,999 613,990 619,987"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_ffbd3fd7"  custom="structure {type:text;}">
+      <Coords points="126,237 127,234 150,234"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_d74d226a"  >
+      <Coords points="222,215 222,268 791,268 807,213"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_d32ddcfc"  >
+      <Coords points="487,274 487,293 538,299 536,274"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_bc70f1a8"  >
+      <Coords points="181,305 181,387 848,387 848,305"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_152ab091"  >
+      <Coords points="368,1207 368,1238 678,1238 678,1207"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_2ea1c156"  >
+      <Coords points="177,1263 177,1316 871,1316 871,1263"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_bc92acca"  custom="structure {type:text;}">
+      <Coords points="179,225 179,226 179,226"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_b95bf2b3"  >
+      <Coords points="489,296 489,306 487,306 487,296"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_ba9a4958"  custom="structure {type:text;}">
+      <Coords points="391,954 388,954 388,951 391,952"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_6431f5ac"  custom="structure {type:text;}">
+      <Coords points="213,1386 151,1386 151,1384 213,1384"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_19b2d91a"  custom="structure {type:text;}">
+      <Coords points="496,989 490,989 487,976 494,972"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_b9bc28af"  custom="structure {type:text;}">
+      <Coords points="609,1242 609,1249 589,1249 592,1242"/>
+    </TextRegion>
+    <TextRegion id="eSc_dummyblock_">
+      <TextLine id="eSc_line_78d7036b" custom="structure {type:default;}">
+        <Coords points="245,262 245,271 288,277 328,269 423,273 434,265 471,272 531,263 785,263 788,248 785,209 764,206 743,215 710,209 706,209 698,217 677,209 597,211 524,223 475,213 429,226 402,215 333,229 243,222 245,262"/>
+        <Baseline points="246,263 611,251 789,250"/>
+        <TextEquiv>
+          <Unicode>THE LIFE AND ADVENTURES</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_a10e3295" >
+        <Coords points="193,384 303,377 307,377 332,383 333,383 403,369 403,362 416,362 424,362 428,360 420,308 413,317 371,317 361,312 332,297 330,297 329,297 328,297 311,306 251,300 250,300 249,300 216,313 204,310 202,310 201,310 200,310 199,310 199,312 191,318 193,367"/>
+        <Baseline points="194,368 848,366"/>
+        <TextEquiv>
+          <Unicode>JOSEPH CAREY MERRICK</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_0d283b54" custom="structure {type:default;}">
+        <Coords points="498,290 499,304 528,298 528,287 523,265 494,268 498,290"/>
+        <Baseline points="499,291 529,288"/>
+        <TextEquiv>
+          <Unicode>of</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>
