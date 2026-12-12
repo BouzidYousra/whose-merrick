@@ -33,6 +33,11 @@
           <category xml:id="places"><catDesc>Places</catDesc></category>
           <category xml:id="self"><catDesc>Self</catDesc></category>
         </taxonomy>
+        <taxonomy xml:id="voice">
+          <category xml:id="merrick"><catDesc>Merrick’s voice</catDesc></category>
+          <category xml:id="reported"><catDesc>Reported by Treves</catDesc></category>
+          <category xml:id="other"><catDesc>Other voices</catDesc></category>
+        </taxonomy>
       </classDecl>
     </encodingDesc>
   </teiHeader>
