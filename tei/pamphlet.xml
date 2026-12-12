@@ -17,6 +17,24 @@
         <p>On the backcover, there is a library stamp which was not transcribed either. Only the printed imprint was included.</p>
       </sourceDesc>
     </fileDesc>
+    <encodingDesc>
+      <classDecl>
+        <taxonomy xml:id="themes">
+          <category xml:id="origins"><catDesc>Origins</catDesc></category>
+          <category xml:id="mother"><catDesc>Mother</catDesc></category>
+          <category xml:id="father"><catDesc>Father</catDesc></category>
+          <category xml:id="schooling"><catDesc>Schooling</catDesc></category>
+          <category xml:id="work"><catDesc>Work</catDesc></category>
+          <category xml:id="body"><catDesc>Body</catDesc></category>
+          <category xml:id="gaze"><catDesc>Gaze</catDesc></category>
+          <category xml:id="infirmary"><catDesc>Infirmary</catDesc></category>
+          <category xml:id="exhibition"><catDesc>Exhibition</catDesc></category>
+          <category xml:id="kindness"><catDesc>Kindness</catDesc></category>
+          <category xml:id="places"><catDesc>Places</catDesc></category>
+          <category xml:id="self"><catDesc>Self</catDesc></category>
+        </taxonomy>
+      </classDecl>
+    </encodingDesc>
   </teiHeader>
   <facsimile>
     <surface ulx="0" uly="0" lrx="1065" lry="1580" xml:id="pamphlet_01">
