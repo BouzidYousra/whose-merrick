@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-14T18:13:05.433104+00:00</Created>
+        <LastChange>2026-12-14T18:30:26.539612+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="pamphlet_01.jpg" imageWidth="1065" imageHeight="1580">
+    <TextRegion id="eSc_textblock_f1b2770d"  custom="structure {type:text;}">
+      <Coords points="434,52 486,52 500,76 438,93 424,76 434,52"/>
+      <TextLine id="eSc_line_e466a8b0" custom="structure {type:default;}">
+        <Coords points="467,52 458,52 449,52 444,52 431,57 434,79 435,93 486,86 486,76 483,54 474,52 467,52"/>
+        <Baseline points="434,79 486,76"/>
+        <TextEquiv conf="0.7946415146191915">
+          <Unicode>70b</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_b9b1b1e4"  custom="structure {type:text;}">
+      <Coords points="855,165 896,165 906,209 805,216 794,242 801,269 787,277 843,301 854,344 850,694 861,744 857,908 871,926 850,947 878,989 854,1000 864,1101 847,1136 826,1137 850,1150 805,1150 798,1004 767,996 777,982 767,976 788,971 767,955 787,936 536,933 518,912 784,909 777,897 469,897 466,909 500,909 493,964 480,964 480,937 466,929 465,985 445,989 399,948 440,944 448,930 388,929 385,898 360,883 359,894 287,895 291,912 329,912 308,943 332,961 322,978 284,978 273,1000 269,1168 221,1178 210,1164 189,308 242,301 238,231 252,224 815,210 841,199 855,165"/>
+      <TextLine id="eSc_line_650f7cb1" custom="structure {type:default;}">
+        <Coords points="246,263 246,274 315,275 316,275 316,275 317,275 317,274 323,269 340,269 357,276 358,276 359,276 392,272 406,275 407,275 408,275 409,275 440,265 466,273 467,273 467,273 536,263 567,267 568,267 790,265 790,250 787,215 574,218 573,218 554,228 536,228 508,218 507,218 506,218 470,219 469,219 468,219 453,230 437,231 426,231 413,221 412,221 411,221 410,221 351,227 350,227 338,233 272,225 271,225 244,229 246,263"/>
+        <Baseline points="246,263 611,251 790,250"/>
+        <TextEquiv conf="0.9977783249772113">
+          <Unicode>THE LIFE AND ADVENTURES</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_367f30d6" custom="structure {type:default;}">
+        <Coords points="499,291 500,302 530,299 530,288 527,266 496,266 499,291"/>
+        <Baseline points="499,291 530,288"/>
+        <TextEquiv conf="0.9480042159557343">
+          <Unicode>OE</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7a7eb54c" custom="structure {type:default;}">
+        <Coords points="839,304 822,296 624,296 597,312 578,312 561,297 554,297 546,305 521,298 470,306 433,297 415,313 278,302 274,302 267,312 249,304 192,317 193,383 297,377 338,383 373,371 500,380 607,367 685,372 800,364 811,375 847,373 846,323 839,304"/>
+        <Baseline points="194,368 848,358"/>
+        <TextEquiv conf="0.9459013059025719">
+          <Unicode>IOSEPH CAREV MERRICK,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_90eebc3b" >
+        <Coords points="249,418 192,420 199,439 192,450 192,462 195,563 202,633 197,683 199,703 204,709 199,733 200,755 205,771 201,833 202,874 208,891 204,915 204,944 209,958 206,1059 209,1158 263,1159 266,1158 253,417 249,418"/>
+        <Baseline points="264,1160 250,420"/>
+        <TextEquiv conf="0.9601567066632785">
+          <Unicode>CHE GREAT PREAK OF NATUREI</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6c0b36b1" >
+        <Coords points="801,1133 796,1015 790,1001 800,999 794,409 775,410 771,539 781,570 781,626 773,633 780,655 773,662 778,725 772,761 780,767 781,828 773,850 784,957 776,979 784,1013 776,1144 790,1146 801,1142 801,1133"/>
+        <Baseline points="784,411 791,1148"/>
+        <TextEquiv conf="0.5959137628475825">
+          <Unicode>----M&quot;</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_eb509956"  custom="structure {type:text;}">
+      <Coords points="582,45 762,59 787,73 791,97 705,107 679,129 568,122 546,63 582,45"/>
+      <TextLine id="eSc_line_3807bcf6" custom="structure {type:default;}">
+        <Coords points="777,68 776,67 767,64 766,64 765,64 764,64 737,71 712,64 712,64 711,64 710,64 698,70 683,58 683,58 682,58 681,58 680,58 679,58 663,70 648,57 648,57 647,57 647,57 646,57 622,57 602,59 601,59 600,59 600,60 583,79 567,79 568,98 568,111 599,111 600,111 601,111 601,110 608,104 781,102 781,88 779,70 777,68"/>
+        <Baseline points="568,98 677,90 781,88"/>
+        <TextEquiv conf="0.887220524251461">
+          <Unicode>Fairence</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_a42af67d"  custom="structure {type:text;}">
+      <Coords points="631,1211 665,1214 673,1232 718,1253 850,1256 871,1281 871,1305 857,1319 731,1322 196,1319 200,1271 214,1260 633,1253 617,1242 640,1238 406,1238 406,1218 427,1214 631,1211"/>
+      <TextLine id="eSc_line_ae37839e" custom="structure {type:default;}">
+        <Coords points="654,1213 646,1212 637,1211 628,1211 619,1211 611,1211 602,1211 593,1211 584,1211 575,1212 567,1212 558,1212 549,1212 540,1212 532,1212 523,1213 514,1213 505,1213 496,1213 488,1213 479,1213 470,1213 461,1213 453,1213 444,1213 435,1213 426,1213 417,1215 409,1217 410,1229 410,1241 437,1245 438,1245 438,1245 452,1241 480,1244 481,1244 482,1244 494,1240 662,1240 662,1224 660,1213 654,1213"/>
+        <Baseline points="410,1229 662,1224"/>
+        <TextEquiv conf="0.8176938869497355">
+          <Unicode>H. &amp; A., l&#x27;achhan. linxn.. Verleti</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_504df42b" custom="structure {type:default;}">
+        <Coords points="856,1264 854,1262 833,1255 832,1255 831,1255 805,1261 791,1255 790,1255 789,1255 752,1257 751,1257 750,1257 740,1265 727,1256 726,1256 726,1256 725,1256 724,1256 723,1256 712,1264 681,1257 680,1257 652,1258 651,1258 650,1258 636,1267 561,1259 560,1259 559,1259 544,1264 499,1260 498,1260 497,1260 496,1260 484,1270 463,1264 462,1264 461,1264 460,1264 447,1271 400,1271 376,1264 375,1264 374,1264 374,1264 347,1272 219,1265 218,1265 217,1265 216,1265 206,1273 207,1307 207,1322 308,1321 323,1328 323,1328 324,1328 359,1321 386,1329 387,1329 388,1329 439,1321 477,1328 478,1328 479,1328 480,1328 489,1321 508,1327 509,1327 510,1327 548,1321 571,1324 572,1324 573,1324 590,1317 619,1323 620,1323 621,1323 647,1315 661,1324 662,1324 662,1324 663,1325 692,1325 692,1324 741,1323 741,1323 762,1315 769,1321 769,1321 770,1321 771,1321 800,1314 834,1321 834,1321 835,1321 859,1314 859,1296 858,1267 856,1264"/>
+        <Baseline points="207,1307 520,1307 859,1296"/>
+        <TextEquiv conf="0.9980595668156942">
+          <Unicode>Half a Man &amp; Half an Elephant.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_971a6898"  custom="structure {type:text;}">
+      <Coords points="592,1242 609,1242 609,1249 589,1249 592,1242"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_0eceaecc"  custom="structure {type:text;}">
+      <Coords points="619,987 623,996 617,999 613,990 619,987"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_ac3e07cf"  custom="structure {type:text;}">
+      <Coords points="872,1362 882,1362 882,1371 869,1371 872,1362"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_0d9a854b"  custom="structure {type:text;}">
+      <Coords points="136,193 167,193 181,230 126,237 136,193"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_1acb5079"  custom="structure {type:text;}">
+      <Coords points="869,1320 899,1320 913,1333 876,1343 869,1320"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_3aa60c38"  custom="structure {type:text;}">
+      <Coords points="391,952 391,954 388,954 388,951 391,952"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_0e865346"  custom="structure {type:text;}">
+      <Coords points="192,1330 213,1337 213,1386 151,1386 151,1341 192,1330"/>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_a90c00cf"  custom="structure {type:text;}">
+      <Coords points="494,972 496,989 490,989 487,976 494,972"/>
+    </TextRegion>
+  </Page>
+</PcGts>
