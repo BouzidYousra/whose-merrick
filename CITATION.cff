@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this edition, please cite it as below."
+title: "Whose Merrick? Two accounts of one life, 1862–1884"
+type: dataset
+authors:
+  - family-names: Bouzid
+    given-names: Yousra
+license: CC-BY-4.0
+repository-code: "https://github.com/BouzidYousra/whose-merrick"
+version: 0.1.0
