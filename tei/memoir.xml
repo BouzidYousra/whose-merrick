@@ -412,7 +412,7 @@
   </facsimile>
   <text>
     <body>
-      <p><pb n="title" facs="#memoir_title"/>
+      <pb n="title" facs="#memoir_title"/><fw type="titlepage">
 <lb n="1" facs="#z_le_eSc_line_c5b5d482"/>The Elephant Man
 <lb n="2" facs="#z_le_eSc_line_ad4a5473"/>and
 <lb n="3" facs="#z_le_eSc_line_a03dbc54"/>Other Reminiscences
@@ -425,7 +425,7 @@
 <lb n="10" facs="#z_le_eSc_line_3372feff"/>Corniche Road," "The Lake of Geneva," etc. etc.
 <lb n="11" facs="#z_le_eSc_line_c1862e6d"/>CASSELL AND COMPANY, LTD
 <lb n="12" facs="#z_le_eSc_line_d804eb63"/>London, New York, Toronto and Melbourne
-<lb n="13" facs="#z_le_eSc_line_d5bb99a6"/>1923
+<lb n="13" facs="#z_le_eSc_line_d5bb99a6"/>1923</fw><p>
 <pb n="1" facs="#memoir_p01"/>
 <lb n="14" facs="#z_01_eSc_line_7bfbefc4"/>The Elephant Man
 <lb n="15" facs="#z_01_eSc_line_98f66114"/>And Other Reminiscences
