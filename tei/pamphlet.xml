@@ -216,18 +216,18 @@
 <lb n="3" facs="#z_01_eSc_line_78d7036b"/>THE LIFE AND ADVENTURES
 <lb n="4" facs="#z_01_eSc_line_0d283b54"/>of
 <lb n="5" facs="#z_01_eSc_line_a10e3295"/>JOSEPH CAREY MERRICK
-<seg ana="#exhibition #body #gaze"><lb n="6" facs="#z_01_eSc_line_942248e6"/>THE GREAT FREAK OF NATURE!
+<seg xml:id="p-cover" ana="#exhibition #body #gaze"><lb n="6" facs="#z_01_eSc_line_942248e6"/>THE GREAT FREAK OF NATURE!
 <lb n="7" facs="#z_01_eSc_line_d9aa1d68"/>THE GREAT FREAK OF NATURE!</seg>
 <lb n="8" facs="#z_01_eSc_line_a331f51e"/>H. &amp; A. Cockshaw<unclear>.</unclear> <choice><abbr>Engs.</abbr><expan>Engravers</expan></choice>, Lester.
-<seg ana="#exhibition #body #gaze"><lb n="9" facs="#z_01_eSc_line_7bc3180b"/>Half a Man &amp; Half an Elephant.</seg></fw>
-<pb n="1" facs="#pamphlet_02"/><head>
+<seg xml:id="p-halfman" ana="#exhibition #body #gaze"><lb n="9" facs="#z_01_eSc_line_7bc3180b"/>Half a Man &amp; Half an Elephant.</seg></fw>
+<pb n="1" facs="#pamphlet_02"/><head xml:id="p-name">
 <lb n="10" facs="#z_02_eSc_line_60b539ea"/>AUTOBIOGRAPHY OF
 <lb n="11" facs="#z_02_eSc_line_f2eee833"/>JOSEPH CAREY MERRICK.</head><p ana="#merrick">
-<seg ana = "#origins #places"><lb n="12" facs="#z_02_eSc_line_e7cdeb36"/><hi rend="initial">I</hi>
+<seg xml:id="p-birth" ana = "#origins #places"><lb n="12" facs="#z_02_eSc_line_e7cdeb36"/><hi rend="initial">I</hi>
 <lb n="13" facs="#z_02_eSc_line_2f66c70c"/>FIRST saw the light on the 5th of
 <lb n="14" facs="#z_02_eSc_line_9c1b35be"/>August, 1860, I was born in Lee
 <lb n="15" facs="#z_02_eSc_line_16ea8018"/>Street, Wharf Street, Leicester.</seg>
-<seg ana= "#origins #mother #body"><lb n="16" facs="#z_02_eSc_line_0816fdb1"/>The deformity which I am now exhibiting
+<seg xml:id="p-cause" ana= "#origins #mother #body"><lb n="16" facs="#z_02_eSc_line_0816fdb1"/>The deformity which I am now exhibiting
 <lb n="17" facs="#z_02_eSc_line_d3624090"/>was caused by my mother being frightened
 <lb n="18" facs="#z_02_eSc_line_df00e5ce"/>by an Elephant ; my mother was going along
 <lb n="19" facs="#z_02_eSc_line_704b02aa"/>the street when a procession of Animals
@@ -238,7 +238,7 @@
 <lb n="24" facs="#z_02_eSc_line_5e58c57c"/>occuring during a time of pregnancy was
 <lb n="25" facs="#z_02_eSc_line_e99d759b"/>the cause of my deformity.</seg>
 </p><pb n="2" facs="#pamphlet_03"/>
-<p ana="#merrick"><seg ana = "#body #gaze"><lb n="26" facs="#z_03_eSc_line_bcbe09f3"/>The measurement round my head is 36
+<p ana="#merrick"><seg xml:id="p-body" ana = "#body #gaze"><lb n="26" facs="#z_03_eSc_line_bcbe09f3"/>The measurement round my head is 36
 <lb n="27" facs="#z_03_eSc_line_5e8c00e6"/>inches, there is a large substance of flesh
 <lb n="28" facs="#z_03_eSc_line_9d53d72e"/>at the back as large as a breakfast cup, the
 <lb n="29" facs="#z_03_eSc_line_ee4f1074"/>other part in a manner of speaking is like
@@ -255,31 +255,31 @@
 <lb n="40" facs="#z_03_eSc_line_81274f6d"/>body, like that of an Elephant, and almost
 <lb n="41" facs="#z_03_eSc_line_468f87c9"/>the same colour, in fact, no one would
 <lb n="42" facs="#z_03_eSc_line_3cefc8f3"/>believe until they saw it, that such a thing
-<lb n="43" facs="#z_03_eSc_line_3e4aef87"/>could exist. </seg> <seg ana = "#body #origins"> It was not perceived much
+<lb n="43" facs="#z_03_eSc_line_3e4aef87"/>could exist. </seg> <seg xml:id="p-onset" ana = "#body #origins"> It was not perceived much
 <lb n="44" facs="#z_03_eSc_line_bfad88f6"/>at birth, but began to develop itself when
 <lb n="45" facs="#z_03_eSc_line_a3185a3a"/>at the age of 5 years.</seg></p>
-<p ana="#merrick"><seg ana="#schooling"><lb n="46" facs="#z_03_eSc_line_49ce4574"/>I went to school like other children until
-<lb n="47" facs="#z_03_eSc_line_e21cb07c"/>I was about 11 or 12 years of age,</seg> <seg ana="#mother">when the
+<p ana="#merrick"><seg xml:id="p-school" ana="#schooling"><lb n="46" facs="#z_03_eSc_line_49ce4574"/>I went to school like other children until
+<lb n="47" facs="#z_03_eSc_line_e21cb07c"/>I was about 11 or 12 years of age,</seg> <seg xml:id="p-mother" ana="#mother">when the
 <lb n="48" facs="#z_03_eSc_line_076d0563"/>greatest misfortune of my life occurred,
 <lb n="49" facs="#z_03_eSc_line_906f4eb4"/>namely —the death of my mother, peace
-<lb n="50" facs="#z_03_eSc_line_a379ef18"/>to her, she was a good mother to me ;</seg> <seg ana="#father">after
+<lb n="50" facs="#z_03_eSc_line_a379ef18"/>to her, she was a good mother to me ;</seg> <seg xml:id="p-father" ana="#father">after
 <pb n="3" facs="#pamphlet_04"/>
 <lb n="51" facs="#z_04_eSc_line_893f13e6"/>she died my father broke up his home and
 <lb n="52" facs="#z_04_eSc_line_6a61e22b"/>went to lodgings ; unfortunately for me he
-<lb n="53" facs="#z_04_eSc_line_fe607bc3"/>married his landlady ;</seg> <seg ana="#body #gaze">henceforth I never
+<lb n="53" facs="#z_04_eSc_line_fe607bc3"/>married his landlady ;</seg> <seg xml:id="p-stepmother" ana="#body #gaze">henceforth I never
 <lb n="54" facs="#z_04_eSc_line_b18150fe"/>had one moment’s comfort, she having
 <lb n="55" facs="#z_04_eSc_line_3eb599f9"/>children of her own, and I not being so
 <lb n="56" facs="#z_04_eSc_line_4ca8c255"/>handsome as they, together with my de-
 <lb n="57" facs="#z_04_eSc_line_6dc1b727"/>formity, she was the means of making my
-<lb n="58" facs="#z_04_eSc_line_cf92d025"/>life a perfect misery ;</seg> <seg ana="#body #father">lame and deformed
+<lb n="58" facs="#z_04_eSc_line_cf92d025"/>life a perfect misery ;</seg> <seg xml:id="p-runaway" ana="#body #father">lame and deformed
 <lb n="59" facs="#z_04_eSc_line_b35d6b4f"/>as I was, I ran, or rather walked away
 <lb n="60" facs="#z_04_eSc_line_a7b36588"/>from home two or three times, but suppose
 <lb n="61" facs="#z_04_eSc_line_12cc03c1"/>father had some spark of parental feeling
 <lb n="62" facs="#z_04_eSc_line_7618380b"/>left, so he induced me to return home again.</seg>
-<seg ana="#kindness #places"><lb n="63" facs="#z_04_eSc_line_301c03a4"/>The best friend I had in those days was
+<seg xml:id="p-kindness" ana="#kindness #places"><lb n="63" facs="#z_04_eSc_line_301c03a4"/>The best friend I had in those days was
 <lb n="64" facs="#z_04_eSc_line_9183f9a1"/>my father’s brother, Mr. Merrick, Hair
 <lb n="65" facs="#z_04_eSc_line_ae37a2ac"/>Dresser, Church Gate, Leicester.</seg></p>
-<p ana="#merrick"><seg ana="#work #body"><lb n="66" facs="#z_04_eSc_line_1beb89a7"/>When about 13 years old, nothing would
+<p ana="#merrick"><seg xml:id="p-cigar" ana="#work #body"><lb n="66" facs="#z_04_eSc_line_1beb89a7"/>When about 13 years old, nothing would
 <lb n="67" facs="#z_04_eSc_line_8bff186a"/>satisfy my step-mother until she got me
 <lb n="68" facs="#z_04_eSc_line_caa51e4a"/>out to work ; I obtained employment at
 <lb n="69" facs="#z_04_eSc_line_e434e469"/>Messrs. Freeman’s, Cigar Manufacturers.
@@ -299,36 +299,36 @@
 <lb n="82" facs="#z_05_eSc_line_d8cffca4"/>what few half-meals I did have, I was taunt-
 <lb n="83" facs="#z_05_eSc_line_128ce941"/>ed with the remark—<seg ana="#other">“That’s more than
 <lb n="84" facs="#z_05_eSc_line_0b96ec0f"/>you have earned.”</seg></seg></p>
-<p ana="#merrick"><seg ana="#work #father #gaze"><lb n="85" facs="#z_05_eSc_line_28d0f170"/>Being unable to get employment my
+<p ana="#merrick"><seg xml:id="p-hawking" ana="#work #father #gaze"><lb n="85" facs="#z_05_eSc_line_28d0f170"/>Being unable to get employment my
 <lb n="86" facs="#z_05_eSc_line_1d3e3a47"/>father got me a pedlar’s license<note type="gloss">pedlar’s license: a licence issued by the police, under the Pedlars Act of 1871, that allowed a person to travel and sell goods from door to door or in the street.</note> to hawk the
 <lb n="87" facs="#z_05_eSc_line_0b23b3b6"/>town, but being deformed, people would
 <lb n="88" facs="#z_05_eSc_line_3dd0c2a1"/>not come to the doors to buy my wares.</seg>
-<seg ana="#work #body #gaze"><lb n="89" facs="#z_05_eSc_line_59a14c50"/>In consequence of my ill luck my life
+<seg xml:id="p-crowds" ana="#work #body #gaze"><lb n="89" facs="#z_05_eSc_line_59a14c50"/>In consequence of my ill luck my life
 <lb n="90" facs="#z_05_eSc_line_ce81624e"/>was again made a misery to me, so that I
 <lb n="91" facs="#z_05_eSc_line_d9bf471c"/>again ran away and went hawking on my
 <lb n="92" facs="#z_05_eSc_line_dda82792"/>own account, but my deformity had grown
 <lb n="93" facs="#z_05_eSc_line_0462eceb"/>to such an extent, so that I could not move
 <lb n="94" facs="#z_05_eSc_line_73daeb84"/>about the town without having a crowd of
-<lb n="95" facs="#z_05_eSc_line_7e8f6ab4"/>people gather round me.</seg> <seg ana="#infirmary #body #places">I then went into
+<lb n="95" facs="#z_05_eSc_line_7e8f6ab4"/>people gather round me.</seg> <seg xml:id="p-infirmary" ana="#infirmary #body #places">I then went into
 <lb n="96" facs="#z_05_eSc_line_1211d6a5"/>the infirmary at Leicester, where I remain-
 <lb n="97" facs="#z_05_eSc_line_b5876e78"/>ed for two or three years, when I had to
 <lb n="98" facs="#z_05_eSc_line_a21f5f9c"/>undergo an operation on my face, having
-<lb n="99" facs="#z_05_eSc_line_ebc7f867"/>three or four ounces of flesh cut away ;</seg> <seg ana="#exhibition #self">so
+<lb n="99" facs="#z_05_eSc_line_ebc7f867"/>three or four ounces of flesh cut away ;</seg> <seg xml:id="p-exhibit" ana="#exhibition #self">so
 <lb n="100" facs="#z_05_eSc_line_43db96f0"/>thought I, I’ll get my living by being ex-
 <pb n="5" facs="#pamphlet_06"/>
-<lb n="101" facs="#z_06_eSc_line_71fbb8c7"/>hibited about the country.</seg> <seg ana="#exhibition #kindness #places">Knowing Mr.
+<lb n="101" facs="#z_06_eSc_line_71fbb8c7"/>hibited about the country.</seg> <seg xml:id="p-showmen" ana="#exhibition #kindness #places">Knowing Mr.
 <lb n="102" facs="#z_06_eSc_line_7b836665"/>Sam Torr, Gladstone Vaults<note type="gloss">Gladstone Vaults: a public house. "Vaults" was a common name for a bar or drinking house.</note>, Wharf Street,
 <lb n="103" facs="#z_06_eSc_line_040979ff"/>Leicester, went in for Novelties<note type="gloss">went in for Novelties: did business in "novelties", meaning shows of unusual or curious attractions put on for paying audiences.</note>, I wrote to
 <lb n="104" facs="#z_06_eSc_line_ed4f8dd9"/>him, he came to see me, and soon arranged
 <lb n="105" facs="#z_06_eSc_line_f036c21f"/>matters, recommending me to Mr. Ellis,
 <lb n="106" facs="#z_06_eSc_line_46f1fc10"/>Bee-hive Inn<note type="gloss">Bee-hive Inn: a public house in Nottingham</note>, Nottingham, from whom I
 <lb n="107" facs="#z_06_eSc_line_d43e2471"/>receive the greatest kindness and attention.</seg></p>
-<p ana="#merrick"><seg ana="#exhibition #gaze #kindness"><lb n="108" facs="#z_06_eSc_line_05936c96"/>In making my first appearance before the
+<p ana="#merrick"><seg xml:id="p-public" ana="#exhibition #gaze #kindness"><lb n="108" facs="#z_06_eSc_line_05936c96"/>In making my first appearance before the
 <lb n="109" facs="#z_06_eSc_line_edc8e011"/>public, who have treated me well—in fact
 <lb n="110" facs="#z_06_eSc_line_ca9ce66d"/>I may say I am as comfortable now as I
 <lb n="111" facs="#z_06_eSc_line_817800c1"/>was uncomfortable before.</seg> I must now
 <lb n="112" facs="#z_06_eSc_line_b11cd7e8"/>bid my kind readers adieu.</p>
-<p ana="#other"><seg ana="#self"><lb n="113" facs="#z_06_eSc_line_b76f63be"/>Was I so tall, could reach the pole,
+<p ana="#other"><seg xml:id="p-verse" ana="#self"><lb n="113" facs="#z_06_eSc_line_b76f63be"/>Was I so tall, could reach the pole,
 <lb n="114" facs="#z_06_eSc_line_fb72c799"/>Or grasp the ocean with a span ;
 <lb n="115" facs="#z_06_eSc_line_1ea0ec21"/>I would be measured by the soul,
 <lb n="116" facs="#z_06_eSc_line_48c82eb0"/>The mind’s the standard of the man.</seg><note type="gloss">Was I so tall…: these lines are adapted from Isaac Watts, “False Greatness”, in Horae Lyricae (1706).</note></p>
