@@ -389,12 +389,10 @@ def index_page(letters):
     links = ''.join(f'<li><a href="{l}.html">Witness {l}</a></li>' for l in letters)
     body = f'''<main class="intro">
   <h1>{TITLE}</h1>
-  <p>Handwritten copies of a page from Richard de Bury's <em>Philobiblon</em> (chapter XVII,
-     in E. C. Thomas's translation of 1888), made in October 2026 by the students of Text as Data,
-     each from another copy. Witnesses W, X and G were made by their teachers: W, the first copy, from the
-     printed text, and X and G from W. Every other copy descends from W, so W is the base of the comparison.</p>
-  <p>Read every witness next to its image, line by line or sentence by sentence, or compare them all
-     in the <a href="synopsis.html">synoptic view</a>.</p>
+  <p>In November 1884, a young man from Leicester was exhibited for twopence in an empty shop opposite the London Hospital. Visitors could buy a short pamphlet recounting his life. Among them was the surgeon Frederick Treves, who forty years later would write his own account of Joseph Merrick.</p>
+  <p>This edition sets the two accounts side by side, focusing on Merrick's life up to the day Treves first saw him. Neither is Merrick unmediated. The pamphlet was sold at his exhibition, and others may have had a hand in it; the memoir is Treves's own. But only one of them is told in the first person.</p>
+  <p>Read the two accounts together, follow the links between them, and explore how Merrick's voice is presented in each.</p>
+  <p>Merrick was exhibited as "the Elephant Man". The edition uses that name, and words such as "creature" and "specimen", only where the sources use them, as evidence of how he was seen.</p>
   <ul class="list">{links}</ul>
 </main>'''
     return page('Edition', body, letters)
