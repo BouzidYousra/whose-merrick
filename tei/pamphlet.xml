@@ -222,7 +222,7 @@
 <seg ana="#exhibition #body #gaze"><lb n="9" facs="#z_01_eSc_line_7bc3180b"/>Half a Man &amp; Half an Elephant.</seg></fw>
 <pb n="1" facs="#pamphlet_02"/><head>
 <lb n="10" facs="#z_02_eSc_line_60b539ea"/>AUTOBIOGRAPHY OF
-<lb n="11" facs="#z_02_eSc_line_f2eee833"/>JOSEPH CAREY MERRICK.</head><p>
+<lb n="11" facs="#z_02_eSc_line_f2eee833"/>JOSEPH CAREY MERRICK.</head><p ana="#merrick">
 <seg ana = "#origins #places"><lb n="12" facs="#z_02_eSc_line_e7cdeb36"/><hi rend="initial">I</hi>
 <lb n="13" facs="#z_02_eSc_line_2f66c70c"/>FIRST saw the light on the 5th of
 <lb n="14" facs="#z_02_eSc_line_9c1b35be"/>August, 1860, I was born in Lee
@@ -238,7 +238,7 @@
 <lb n="24" facs="#z_02_eSc_line_5e58c57c"/>occuring during a time of pregnancy was
 <lb n="25" facs="#z_02_eSc_line_e99d759b"/>the cause of my deformity.</seg>
 </p><pb n="2" facs="#pamphlet_03"/>
-<p><seg ana = "#body #gaze"><lb n="26" facs="#z_03_eSc_line_bcbe09f3"/>The measurement round my head is 36
+<p ana="#merrick"><seg ana = "#body #gaze"><lb n="26" facs="#z_03_eSc_line_bcbe09f3"/>The measurement round my head is 36
 <lb n="27" facs="#z_03_eSc_line_5e8c00e6"/>inches, there is a large substance of flesh
 <lb n="28" facs="#z_03_eSc_line_9d53d72e"/>at the back as large as a breakfast cup, the
 <lb n="29" facs="#z_03_eSc_line_ee4f1074"/>other part in a manner of speaking is like
@@ -258,7 +258,7 @@
 <lb n="43" facs="#z_03_eSc_line_3e4aef87"/>could exist. </seg> <seg ana = "#body #origins"> It was not perceived much
 <lb n="44" facs="#z_03_eSc_line_bfad88f6"/>at birth, but began to develop itself when
 <lb n="45" facs="#z_03_eSc_line_a3185a3a"/>at the age of 5 years.</seg></p>
-<p><seg ana="#schooling"><lb n="46" facs="#z_03_eSc_line_49ce4574"/>I went to school like other children until
+<p ana="#merrick"><seg ana="#schooling"><lb n="46" facs="#z_03_eSc_line_49ce4574"/>I went to school like other children until
 <lb n="47" facs="#z_03_eSc_line_e21cb07c"/>I was about 11 or 12 years of age,</seg> <seg ana="#mother">when the
 <lb n="48" facs="#z_03_eSc_line_076d0563"/>greatest misfortune of my life occurred,
 <lb n="49" facs="#z_03_eSc_line_906f4eb4"/>namely —the death of my mother, peace
@@ -279,14 +279,14 @@
 <seg ana="#kindness #places"><lb n="63" facs="#z_04_eSc_line_301c03a4"/>The best friend I had in those days was
 <lb n="64" facs="#z_04_eSc_line_9183f9a1"/>my father’s brother, Mr. Merrick, Hair
 <lb n="65" facs="#z_04_eSc_line_ae37a2ac"/>Dresser, Church Gate, Leicester.</seg></p>
-<p><seg ana="#work #body"><lb n="66" facs="#z_04_eSc_line_1beb89a7"/>When about 13 years old, nothing would
+<p ana="#merrick"><seg ana="#work #body"><lb n="66" facs="#z_04_eSc_line_1beb89a7"/>When about 13 years old, nothing would
 <lb n="67" facs="#z_04_eSc_line_8bff186a"/>satisfy my step-mother until she got me
 <lb n="68" facs="#z_04_eSc_line_caa51e4a"/>out to work ; I obtained employment at
 <lb n="69" facs="#z_04_eSc_line_e434e469"/>Messrs. Freeman’s, Cigar Manufacturers.
 <lb n="70" facs="#z_04_eSc_line_77522d5b"/>and worked there about two years, but my
 <lb n="71" facs="#z_04_eSc_line_841bc9aa"/>right hand got too heavy for making cigars,
 <lb n="72" facs="#z_04_eSc_line_b2dfc500"/>so I had to leave them.</seg></p>
-<p><seg ana="#work #body #gaze"><lb n="73" facs="#z_04_eSc_line_5b704272"/>I was sent about the town to see if I
+<p ana="#merrick"><seg ana="#work #body #gaze"><lb n="73" facs="#z_04_eSc_line_5b704272"/>I was sent about the town to see if I
 <lb n="74" facs="#z_04_eSc_line_f53d3146"/>could procure work, but being lame and
 <lb n="75" facs="#z_04_eSc_line_f24c5aef"/>deformed no one would employ me ;</seg> <seg ana="#work">when
 <pb n="4" facs="#pamphlet_05"/>
@@ -297,9 +297,9 @@
 <lb n="80" facs="#z_05_eSc_line_a632fdbe"/>used to stay in the streets with an hungry
 <lb n="81" facs="#z_05_eSc_line_a631a745"/>belly rather than return for anything to eat,
 <lb n="82" facs="#z_05_eSc_line_d8cffca4"/>what few half-meals I did have, I was taunt-
-<lb n="83" facs="#z_05_eSc_line_128ce941"/>ed with the remark—“That’s more than
-<lb n="84" facs="#z_05_eSc_line_0b96ec0f"/>you have earned.”</seg></p>
-<p><seg ana="#work #father #gaze"><lb n="85" facs="#z_05_eSc_line_28d0f170"/>Being unable to get employment my
+<lb n="83" facs="#z_05_eSc_line_128ce941"/>ed with the remark—<seg ana="#other">“That’s more than
+<lb n="84" facs="#z_05_eSc_line_0b96ec0f"/>you have earned.”</seg></seg></p>
+<p ana="#merrick"><seg ana="#work #father #gaze"><lb n="85" facs="#z_05_eSc_line_28d0f170"/>Being unable to get employment my
 <lb n="86" facs="#z_05_eSc_line_1d3e3a47"/>father got me a pedlar’s license<note type="gloss">pedlar’s license: a licence issued by the police, under the Pedlars Act of 1871, that allowed a person to travel and sell goods from door to door or in the street.</note> to hawk the
 <lb n="87" facs="#z_05_eSc_line_0b23b3b6"/>town, but being deformed, people would
 <lb n="88" facs="#z_05_eSc_line_3dd0c2a1"/>not come to the doors to buy my wares.</seg>
@@ -323,12 +323,12 @@
 <lb n="105" facs="#z_06_eSc_line_f036c21f"/>matters, recommending me to Mr. Ellis,
 <lb n="106" facs="#z_06_eSc_line_46f1fc10"/>Bee-hive Inn<note type="gloss">Bee-hive Inn: a public house in Nottingham</note>, Nottingham, from whom I
 <lb n="107" facs="#z_06_eSc_line_d43e2471"/>receive the greatest kindness and attention.</seg></p>
-<p><seg ana="#exhibition #gaze #kindness"><lb n="108" facs="#z_06_eSc_line_05936c96"/>In making my first appearance before the
+<p ana="#merrick"><seg ana="#exhibition #gaze #kindness"><lb n="108" facs="#z_06_eSc_line_05936c96"/>In making my first appearance before the
 <lb n="109" facs="#z_06_eSc_line_edc8e011"/>public, who have treated me well—in fact
 <lb n="110" facs="#z_06_eSc_line_ca9ce66d"/>I may say I am as comfortable now as I
 <lb n="111" facs="#z_06_eSc_line_817800c1"/>was uncomfortable before.</seg> I must now
 <lb n="112" facs="#z_06_eSc_line_b11cd7e8"/>bid my kind readers adieu.</p>
-<p><seg ana="#self"><lb n="113" facs="#z_06_eSc_line_b76f63be"/>Was I so tall, could reach the pole,
+<p ana="#other"><seg ana="#self"><lb n="113" facs="#z_06_eSc_line_b76f63be"/>Was I so tall, could reach the pole,
 <lb n="114" facs="#z_06_eSc_line_fb72c799"/>Or grasp the ocean with a span ;
 <lb n="115" facs="#z_06_eSc_line_1ea0ec21"/>I would be measured by the soul,
 <lb n="116" facs="#z_06_eSc_line_48c82eb0"/>The mind’s the standard of the man.</seg></p>
