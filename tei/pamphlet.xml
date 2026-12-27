@@ -279,16 +279,16 @@
 <seg ana="#kindness #places"><lb n="63" facs="#z_04_eSc_line_301c03a4"/>The best friend I had in those days was
 <lb n="64" facs="#z_04_eSc_line_9183f9a1"/>my father’s brother, Mr. Merrick, Hair
 <lb n="65" facs="#z_04_eSc_line_ae37a2ac"/>Dresser, Church Gate, Leicester.</seg></p>
-<p><lb n="66" facs="#z_04_eSc_line_1beb89a7"/>When about 13 years old, nothing would
+<p><seg ana="#work #body"><lb n="66" facs="#z_04_eSc_line_1beb89a7"/>When about 13 years old, nothing would
 <lb n="67" facs="#z_04_eSc_line_8bff186a"/>satisfy my step-mother until she got me
 <lb n="68" facs="#z_04_eSc_line_caa51e4a"/>out to work ; I obtained employment at
 <lb n="69" facs="#z_04_eSc_line_e434e469"/>Messrs. Freeman’s, Cigar Manufacturers.
 <lb n="70" facs="#z_04_eSc_line_77522d5b"/>and worked there about two years, but my
 <lb n="71" facs="#z_04_eSc_line_841bc9aa"/>right hand got too heavy for making cigars,
-<lb n="72" facs="#z_04_eSc_line_b2dfc500"/>so I had to leave them.</p>
-<p><lb n="73" facs="#z_04_eSc_line_5b704272"/>I was sent about the town to see if I
+<lb n="72" facs="#z_04_eSc_line_b2dfc500"/>so I had to leave them.</seg></p>
+<p><seg ana="#work #body #gaze"><lb n="73" facs="#z_04_eSc_line_5b704272"/>I was sent about the town to see if I
 <lb n="74" facs="#z_04_eSc_line_f53d3146"/>could procure work, but being lame and
-<lb n="75" facs="#z_04_eSc_line_f24c5aef"/>deformed no one would employ me ; when
+<lb n="75" facs="#z_04_eSc_line_f24c5aef"/>deformed no one would employ me ;</seg> <seg ana="#work">when
 <pb n="4" facs="#pamphlet_05"/>
 <lb n="76" facs="#z_05_eSc_line_f0f5e215"/>I went home for my meals, my step-mother
 <lb n="77" facs="#z_05_eSc_line_420c2363"/>used to say I had not been to seek for
@@ -298,7 +298,7 @@
 <lb n="81" facs="#z_05_eSc_line_a631a745"/>belly rather than return for anything to eat,
 <lb n="82" facs="#z_05_eSc_line_d8cffca4"/>what few half-meals I did have, I was taunt-
 <lb n="83" facs="#z_05_eSc_line_128ce941"/>ed with the remark—“That’s more than
-<lb n="84" facs="#z_05_eSc_line_0b96ec0f"/>you have earned.”</p>
+<lb n="84" facs="#z_05_eSc_line_0b96ec0f"/>you have earned.”</seg></p>
 <p><lb n="85" facs="#z_05_eSc_line_28d0f170"/>Being unable to get employment my
 <lb n="86" facs="#z_05_eSc_line_1d3e3a47"/>father got me a pedlar’s license to hawk the
 <lb n="87" facs="#z_05_eSc_line_0b23b3b6"/>town, but being deformed, people would
