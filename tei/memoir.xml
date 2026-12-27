@@ -454,7 +454,7 @@
 <lb n="15" facs="#z_01_eSc_line_98f66114"/>And Other Reminiscences</head>
 <head><lb n="16" facs="#z_01_eSc_line_5ec8ce77"/>I
 <lb n="17" facs="#z_01_eSc_line_c7c480d0"/>THE ELEPHANT MAN</head>
-<p><seg ana="#ehibition #places"><lb n="18" facs="#z_01_eSc_line_82dc93ab"/>IN the Mile End Road, opposite to the London
+<p><seg ana="#exhibition #places"><lb n="18" facs="#z_01_eSc_line_82dc93ab"/>IN the Mile End Road, opposite to the London
 <lb n="19" facs="#z_01_eSc_line_da86a559"/>Hospital, there was (and possibly still is) a
 <lb n="20" facs="#z_01_eSc_line_b571d275"/>line of small shops. Among them was a vacant
 <lb n="21" facs="#z_01_eSc_line_2789e971"/>greengrocer’s which was to let. The whole of
@@ -462,7 +462,7 @@
 <lb n="23" facs="#z_01_eSc_line_1b3a3190"/>door, was hidden by a hanging sheet of canvas
 <lb n="24" facs="#z_01_eSc_line_40fc44f7"/>on which was the announcement that the Elephant
 <lb n="25" facs="#z_01_eSc_line_036209fe"/>Man was to be seen within and that the price of
-<lb n="26" facs="#z_01_eSc_line_02cc19aa"/>admission was twopence.<note type="gloss">twopence: two pennies, a small sum (there were twelve pence in a shilling).</note></seg> <seg ana="#ehbition #body #gaze">Painted on the canvas
+<lb n="26" facs="#z_01_eSc_line_02cc19aa"/>admission was twopence.<note type="gloss">twopence: two pennies, a small sum (there were twelve pence in a shilling).</note></seg> <seg ana="#exhibition #body #gaze">Painted on the canvas
 <lb n="27" facs="#z_01_eSc_line_dc598598"/>in primitive colours was a life-size portrait of
 <lb n="28" facs="#z_01_eSc_line_f268a416"/>the Elephant Man. This very crude production
 <lb n="29" facs="#z_01_eSc_line_d6d19209"/>depicted a frightful creature that could only have
@@ -517,7 +517,7 @@
 <lb n="76" facs="#z_03_eSc_line_5d834a90"/>of the passers-by, a tune whistled by a boy
 <lb n="77" facs="#z_03_eSc_line_c04de93f"/>and the companionable hum of traffic in the
 <lb n="78" facs="#z_03_eSc_line_50a26243"/>road.</seg></p>
-<p><lb n="79" facs="#z_03_eSc_line_2b659f9b"/><seg ana="#ehbition">The showman—speaking as if to a dog—called
+<p><lb n="79" facs="#z_03_eSc_line_2b659f9b"/><seg ana="#exhibition">The showman—speaking as if to a dog—called
 <lb n="80" facs="#z_03_eSc_line_7d9baa0a"/>out harshly: “Stand up !”</seg> <seg ana="#body #gaze">The thing arose
 <lb n="81" facs="#z_03_eSc_line_e5e800a1"/>slowly and let the blanket that covered its head
 <lb n="82" facs="#z_03_eSc_line_4d79acf4"/>and back fall to the ground. There stood re-
@@ -536,7 +536,7 @@
 <fw type="header" place="top-centre"><lb n="94" facs="#z_04_eSc_line_ea7a45cb"/>The Elephant Man</fw>
 <lb n="95" facs="#z_04_eSc_line_77c0cf84"/>once belonged to some fat gentleman’s dress
 <lb n="96" facs="#z_04_eSc_line_dcc69917"/>suit.</seg></p>
-<p><lb n="97" facs="#z_04_eSc_line_af2e66ce"/>From the intensified painting in the street I
+<p><seg ana="#body #gaze"><lb n="97" facs="#z_04_eSc_line_af2e66ce"/>From the intensified painting in the street I
 <lb n="98" facs="#z_04_eSc_line_a99f110a"/>had imagined the Elephant Man to be of gigantic
 <lb n="99" facs="#z_04_eSc_line_7fa5bd20"/>size. This, however, was a little man below the
 <lb n="100" facs="#z_04_eSc_line_e292f4d2"/>average height and made to look shorter by the
@@ -566,8 +566,8 @@
 <fw type="pageNum" place="top-right"><lb n="123" facs="#z_05_eSc_line_838fcbae"/>5</fw>
 <lb n="124" facs="#z_05_eSc_line_71eccdb6"/>from it hung, as far down as the middle of the
 <lb n="125" facs="#z_05_eSc_line_6acea904"/>thigh, huge, sack-like masses of flesh covered by
-<lb n="126" facs="#z_05_eSc_line_e37559e6"/>the same loathsome cauliflower skin.</p>
-<p><lb n="127" facs="#z_05_eSc_line_e97f143e"/>The right arm was of enormous size and shape-
+<lb n="126" facs="#z_05_eSc_line_e37559e6"/>the same loathsome cauliflower skin.</seg></p>
+<p><seg ana="#body #gaze"><lb n="127" facs="#z_05_eSc_line_e97f143e"/>The right arm was of enormous size and shape-
 <lb n="128" facs="#z_05_eSc_line_1c64fe3f"/>less. It suggested the limb of the subject of
 <lb n="129" facs="#z_05_eSc_line_a3a6e2a6"/>elephantiasis. It was overgrown also with pendent
 <lb n="130" facs="#z_05_eSc_line_0c6a63e0"/>masses of the same cauliflower-like skin. The
@@ -585,8 +585,8 @@
 <lb n="142" facs="#z_05_eSc_line_3b142f97"/>was like a dewlap suspended from the neck of
 <lb n="143" facs="#z_05_eSc_line_182b389a"/>a lizard. The lower limbs had the characters of
 <lb n="144" facs="#z_05_eSc_line_27cee806"/>the deformed arm. They were unwieldy, dropsical
-<lb n="145" facs="#z_05_eSc_line_02ddc34c"/>looking and grossly misshapened.</p>
-<p><lb n="146" facs="#z_05_eSc_line_93f37315"/>To add a further burden to his trouble the
+<lb n="145" facs="#z_05_eSc_line_02ddc34c"/>looking and grossly misshapened.</seg></p>
+<p><lb n="146" facs="#z_05_eSc_line_93f37315"/><seg ana="#body">To add a further burden to his trouble the
 <lb n="147" facs="#z_05_eSc_line_dd864824"/>wretched man, when a boy, developed hip disease,
 <lb n="148" facs="#z_05_eSc_line_1a39cbe8"/>which had left him permanently lame, so that
 <lb n="149" facs="#z_05_eSc_line_59af2d4f"/>he could only walk with a stick. He was thus
@@ -594,8 +594,8 @@
 <pb n="6" facs="#memoir_p06"/>
 <fw type="pageNum" place="top-left"><lb n="151" facs="#z_06_eSc_line_b6e369ea"/>6</fw>
 <fw type="header" place="top-centre"><lb n="152" facs="#z_06_eSc_line_84b6b42b"/>The Elephant Man</fw>
-<lb n="153" facs="#z_06_eSc_line_12ce3610"/>As he told me later, he could never run away.
-<lb n="154" facs="#z_06_eSc_line_d20935c5"/>One other feature must be mentioned to emphasize
+<lb n="153" facs="#z_06_eSc_line_12ce3610"/>As he told me later, he could never run away.</seg>
+<seg ana="#origins #exhibition"><lb n="154" facs="#z_06_eSc_line_d20935c5"/>One other feature must be mentioned to emphasize
 <lb n="155" facs="#z_06_eSc_line_a3b30c02"/>his isolation from his kind. Although he was
 <lb n="156" facs="#z_06_eSc_line_7fc740b0"/>already repellent enough, there arose from the
 <lb n="157" facs="#z_06_eSc_line_6658a59d"/>fungous skin-growth with which he was almost
@@ -603,7 +603,7 @@
 <lb n="159" facs="#z_06_eSc_line_97933049"/>to tolerate. From the showman I learnt nothing
 <lb n="160" facs="#z_06_eSc_line_bcb52e00"/>about the Elephant Man, except that he was
 <lb n="161" facs="#z_06_eSc_line_29d08203"/>English, that his name was John Merrick and
-<lb n="162" facs="#z_06_eSc_line_47a26bff"/>that he was twenty-one years of age.</p>
+<lb n="162" facs="#z_06_eSc_line_47a26bff"/>that he was twenty-one years of age.</seg></p>
 <p><lb n="163" facs="#z_06_eSc_line_7a5cafb7"/>As at the time of my discovery of the Elephant
 <lb n="164" facs="#z_06_eSc_line_19ed621e"/>Man I was the Lecturer on Anatomy at the
 <lb n="165" facs="#z_06_eSc_line_c39a694a"/>Medical College opposite, I was anxious to examine
