@@ -238,7 +238,7 @@
 <lb n="24" facs="#z_02_eSc_line_5e58c57c"/>occuring during a time of pregnancy was
 <lb n="25" facs="#z_02_eSc_line_e99d759b"/>the cause of my deformity.</seg>
 </p><pb n="2" facs="#pamphlet_03"/>
-<p><lb n="26" facs="#z_03_eSc_line_bcbe09f3"/>The measurement round my head is 36
+<p><seg ana = "#body #gaze"><lb n="26" facs="#z_03_eSc_line_bcbe09f3"/>The measurement round my head is 36
 <lb n="27" facs="#z_03_eSc_line_5e8c00e6"/>inches, there is a large substance of flesh
 <lb n="28" facs="#z_03_eSc_line_9d53d72e"/>at the back as large as a breakfast cup, the
 <lb n="29" facs="#z_03_eSc_line_ee4f1074"/>other part in a manner of speaking is like
@@ -255,9 +255,9 @@
 <lb n="40" facs="#z_03_eSc_line_81274f6d"/>body, like that of an Elephant, and almost
 <lb n="41" facs="#z_03_eSc_line_468f87c9"/>the same colour, in fact, no one would
 <lb n="42" facs="#z_03_eSc_line_3cefc8f3"/>believe until they saw it, that such a thing
-<lb n="43" facs="#z_03_eSc_line_3e4aef87"/>could exist. It was not perceived much
+<lb n="43" facs="#z_03_eSc_line_3e4aef87"/>could exist. </seg> <seg ana = "#body #origins"> It was not perceived much
 <lb n="44" facs="#z_03_eSc_line_bfad88f6"/>at birth, but began to develop itself when
-<lb n="45" facs="#z_03_eSc_line_a3185a3a"/>at the age of 5 years.</p>
+<lb n="45" facs="#z_03_eSc_line_a3185a3a"/>at the age of 5 years.</seg></p>
 <p><lb n="46" facs="#z_03_eSc_line_49ce4574"/>I went to school like other children until
 <lb n="47" facs="#z_03_eSc_line_e21cb07c"/>I was about 11 or 12 years of age, when the
 <lb n="48" facs="#z_03_eSc_line_076d0563"/>greatest misfortune of my life occurred,
