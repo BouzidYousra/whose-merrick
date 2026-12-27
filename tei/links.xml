@@ -20,5 +20,85 @@
       <desc>Merrick gives an exact date and street; Treves offers only a hedged guess, “in or about Leicester”.</desc>
       <link target="pamphlet.xml#p-birth memoir.xml#m-birth"/>
     </linkGrp>
+    <linkGrp type="silence">
+      <desc>Merrick explains his condition through his mother’s fright by an elephant; Treves gives no cause.</desc>
+      <ptr target="pamphlet.xml#p-cause"/>
+    </linkGrp>
+    <linkGrp type="divergence">
+      <desc>Merrick reports that his condition began to show at the age of five; Treves supposes that as an infant he “must have been repellent”.</desc>
+      <link target="pamphlet.xml#p-onset memoir.xml#m-onset"/>
+    </linkGrp>
+    <linkGrp type="convergence">
+      <desc>Both single out the contrast between his enlarged right arm and his small, well-formed left hand; Merrick measures, Treves compares.</desc>
+      <link target = "pamphlet.xml#p-body memoir.xml#m-body1 memoir.xml#m-body2"/>
+    </linkGrp>
+    <linkGrp type = "contradiction" subtype="factual">
+      <desc>Merrick mourns a good mother who died; Treves says she deserted him.</desc>
+      <link target = "pamphlet.xml#p-mother memoir.xml#m-mother1 memoir.xml#m-mother2 memoir.xml#m-mother3"/>
+    </linkGrp>
+    <linkGrp type = "contradiction" subtype="factual">
+      <desc>Merrick tells what his father did after his mother’s death; Treves says he knew nothing of his father.</desc>
+      <link target = "pamphlet.xml#p-father memoir.xml#m-father"/>
+    </linkGrp>
+    <linkGrp type = "silence">
+      <desc>Merrick describes his stepmother and quotes her words; Treves does not mention her.</desc>
+      <ptr target = "pamphlet.xml#p-stepmother"/>
+    </linkGrp>
+    <linkGrp type = "contradiction" subtype="factual">
+      <desc>Merrick names people who were kind to him; Treves says no one had been kind to him.</desc>
+      <link target = "pamphlet.xml#p-kindness pamphlet.xml#p-showmen memoir.xml#m-kindness"/>
+    </linkGrp>
+    <linkGrp type = "silence">
+      <desc>Merrick went to school “like other children”; Treves never mentions school, only, in passing, “the tales he had read”.</desc>
+      <ptr target = "pamphlet.xml#p-school"/>
+    </linkGrp>
+    <linkGrp type = "convergence">
+      <desc>Both tie his lameness to running away, and here Treves reports Merrick’s own words.</desc>
+      <link target = "pamphlet.xml#p-runaway memoir.xml#m-runaway"/>
+    </linkGrp>
+    <linkGrp type = "silence">
+      <desc>Merrick worked for about two years in a cigar factory; Treves never shows him working.</desc>
+      <ptr target = "pamphlet.xml#p-cigar"/>
+    </linkGrp>
+    <linkGrp type = "silence">
+      <desc>Merrick earned his living as a licensed pedlar; Treves does not mention it.</desc>
+      <ptr target = "pamphlet.xml#p-hawking"/>
+    </linkGrp>
+    <linkGrp type = "convergence">
+      <desc>Both describe crowds gathering around him: in Merrick’s account while he works, in Treves’s as part of the show.</desc>
+      <link target = "pamphlet.xml#p-crowds memoir.xml#m-streets memoir.xml#m-exhibit2"/>
+    </linkGrp>
+    <linkGrp type = "divergence">
+      <desc>Merrick speaks of the infirmary; Treves speaks of the workhouse and the poor law infirmary</desc>
+      <link target = "pamphlet.xml#p-infirmary memoir.xml#m-workhouse memoir.xml#m-infirmary"/>
+    </linkGrp>
+    <linkGrp type = "silence">
+      <desc>Merrick records an operation on his face; Treves does not mention it.</desc>
+      <ptr target = "pamphlet.xml#p-infirmary"/>
+    </linkGrp>
+    <linkGrp type = "contradiction" subtype="representational">
+      <desc>Merrick decides to be exhibited and writes to a showman; Treves says he was taken about the country.</desc>
+      <link target = "pamphlet.xml#p-exhibit memoir.xml#m-exhibit1 memoir.xml#m-exhibit2"/>
+    </linkGrp>
+    <linkGrp type = "contradiction" subtype="representational">
+      <desc>Merrick thanks his showmen for their kindness; Treves shows a showman speaking to him “as if to a dog”.</desc>
+      <link target = "pamphlet.xml#p-showmen memoir.xml#m-showmen"/>
+    </linkGrp>
+    <linkGrp type = "divergence">
+      <desc>Merrick says the public treated him well; Treves describes a life without pleasure or hope.</desc>
+      <link target = "pamphlet.xml#p-public memoir.xml#m-public"/>
+    </linkGrp>
+    <linkGrp type = "convergence">
+      <desc>Both describe how he was advertised: half man, half elephant.</desc>
+      <link target = "pamphlet.xml#p-cover pamphlet.xml#p-halfman memoir.xml#m-canvas"/>
+    </linkGrp>
+    <linkGrp type = "contradiction" subtype="factual">
+      <desc>The pamphlet names him Joseph Carey Merrick; Treves calls him John, a name he learnt from the showman.</desc>
+      <link target = "pamphlet.xml#p-name memoir.xml#m-name"/>
+    </linkGrp>
+    <linkGrp type = "contradiction" subtype="representational">
+      <desc>Merrick asks to be measured by the mind; Treves first takes him for an imbecile, then revises his view.</desc>
+      <link target = "pamphlet.xml#p-verse memoir.xml#m-speech memoir.xml#m-mind1 memoir.xml#m-mind2"/>
+    </linkGrp>
   </standOff>
 </TEI>
