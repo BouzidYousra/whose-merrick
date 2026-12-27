@@ -518,7 +518,7 @@
 <lb n="77" facs="#z_03_eSc_line_c04de93f"/>and the companionable hum of traffic in the
 <lb n="78" facs="#z_03_eSc_line_50a26243"/>road.</seg></p>
 <p><lb n="79" facs="#z_03_eSc_line_2b659f9b"/><seg ana="#exhibition">The showman—speaking as if to a dog—called
-<lb n="80" facs="#z_03_eSc_line_7d9baa0a"/>out harshly: “Stand up !”</seg> <seg ana="#body #gaze">The thing arose
+<lb n="80" facs="#z_03_eSc_line_7d9baa0a"/>out harshly: <seg ana="#other">“Stand up !”</seg></seg> <seg ana="#body #gaze">The thing arose
 <lb n="81" facs="#z_03_eSc_line_e5e800a1"/>slowly and let the blanket that covered its head
 <lb n="82" facs="#z_03_eSc_line_4d79acf4"/>and back fall to the ground. There stood re-
 <lb n="83" facs="#z_03_eSc_line_63e696e5"/>vealed the most disgusting specimen of humanity
@@ -594,7 +594,7 @@
 <pb n="6" facs="#memoir_p06"/>
 <fw type="pageNum" place="top-left"><lb n="151" facs="#z_06_eSc_line_b6e369ea"/>6</fw>
 <fw type="header" place="top-centre"><lb n="152" facs="#z_06_eSc_line_84b6b42b"/>The Elephant Man</fw>
-<lb n="153" facs="#z_06_eSc_line_12ce3610"/>As he told me later, he could never run away.</seg>
+<lb n="153" facs="#z_06_eSc_line_12ce3610"/><seg ana="#reported">As he told me later, he could never run away.</seg></seg>
 <seg ana="#body #gaze"><lb n="154" facs="#z_06_eSc_line_d20935c5"/>One other feature must be mentioned to emphasize
 <lb n="155" facs="#z_06_eSc_line_a3b30c02"/>his isolation from his kind. Although he was
 <lb n="156" facs="#z_06_eSc_line_7fc740b0"/>already repellent enough, there arose from the
@@ -696,8 +696,8 @@
 <p><lb n="276" facs="#z_15_eSc_line_c094b8e6"/><seg ana="#origins #places">Of his early days I could learn but little. He
 <lb n="277" facs="#z_15_eSc_line_73e57e4d"/>was very loath to talk about the past. It was a
 <lb n="278" facs="#z_15_eSc_line_4a53bdbb"/>nightmare, the shudder of which was still upon
-<lb n="279" facs="#z_15_eSc_line_47fdee1d"/>him. He was born, he believed, in or about
-<lb n="280" facs="#z_15_eSc_line_3f7455fc"/>Leicester.</seg> <seg ana="#father">Of his father he knew absolutely
+<lb n="279" facs="#z_15_eSc_line_47fdee1d"/>him. <seg ana="#reported">He was born, he believed, in or about
+<lb n="280" facs="#z_15_eSc_line_3f7455fc"/>Leicester.</seg></seg> <seg ana="#father">Of his father he knew absolutely
 <lb n="281" facs="#z_15_eSc_line_6d5d49a5"/>nothing.</seg> <seg ana="#mother">Of his mother he had some memory.
 <lb n="282" facs="#z_15_eSc_line_658c3413"/>It was very faint and had, I think, been elaborated
 <lb n="283" facs="#z_15_eSc_line_64e1e766"/>in his mind into something definite. Mothers
@@ -712,8 +712,8 @@
 <lb n="292" facs="#z_15_eSc_line_14e7dfad"/>to him.</seg> <seg ana="#body #origins">As an infant he must have been repellent,
 <lb n="293" facs="#z_15_eSc_line_6929225b"/>although his deformities did not become gross
 <lb n="294" facs="#z_15_eSc_line_a97fac53"/>until he had attained his full stature.</seg></p>
-<p><lb n="295" facs="#z_15_eSc_line_df86c958"/><seg ana="#mother">It was a favourite belief of his that his mother
-<lb n="296" facs="#z_15_eSc_line_d3dea9ca"/>was beautiful. The fiction was, I am aware, one
+<p><lb n="295" facs="#z_15_eSc_line_df86c958"/><seg ana="#mother"><seg ana="#reported">It was a favourite belief of his that his mother
+<lb n="296" facs="#z_15_eSc_line_d3dea9ca"/>was beautiful.</seg> The fiction was, I am aware, one
 <pb n="16" facs="#memoir_p16"/>
 <fw type="pageNum" place="top-left"><lb n="297" facs="#z_16_eSc_line_69319217"/>16</fw>
 <fw type="header" place="top-centre"><lb n="298" facs="#z_16_eSc_line_bc865922"/>The Elephant Man</fw>
@@ -725,8 +725,8 @@
 <lb n="304" facs="#z_16_eSc_line_8c7df004"/>and inhuman as this mother was, he spoke of her
 <lb n="305" facs="#z_16_eSc_line_54c7d6ee"/>with pride and even with reverence. Once,
 <lb n="306" facs="#z_16_eSc_line_67dbf3cc"/>when referring to his own appearance, he said:
-<lb n="307" facs="#z_16_eSc_line_5f11115e"/>“It is very strange, for, you see, mother was so
-<lb n="308" facs="#z_16_eSc_line_8a89fe50"/>beautiful.”</seg></p>
+<lb n="307" facs="#z_16_eSc_line_5f11115e"/><seg ana="#reported">“It is very strange, for, you see, mother was so
+<lb n="308" facs="#z_16_eSc_line_8a89fe50"/>beautiful.”</seg></seg></p>
 <p><lb n="309" facs="#z_16_eSc_line_0ac2b68e"/><seg ana="#exhibition #gaze">The rest of Merrick’s life up to the time that
 <lb n="310" facs="#z_16_eSc_line_822e5f57"/>I met him at Liverpool Street Station was one
 <lb n="311" facs="#z_16_eSc_line_e1d1ea8c"/>dull record of degradation and squalor. He was
@@ -734,8 +734,8 @@
 <lb n="313" facs="#z_16_eSc_line_a58deb1a"/>as if he were a strange beast in a cage. A dozen
 <lb n="314" facs="#z_16_eSc_line_53dbf725"/>times a day he would have to expose his nakedness
 <lb n="315" facs="#z_16_eSc_line_d221d72e"/>and his piteous deformities before a gaping crowd
-<lb n="316" facs="#z_16_eSc_line_8beb0488"/>who greeted him with such mutterings as “Oh!
-<lb n="317" facs="#z_16_eSc_line_6ab5334b"/>what a horror! What a beast!”</seg> <seg ana="#self">He had had
+<lb n="316" facs="#z_16_eSc_line_8beb0488"/>who greeted him with such mutterings as <seg ana="#other">“Oh!
+<lb n="317" facs="#z_16_eSc_line_6ab5334b"/>what a horror! What a beast!”</seg></seg> <seg ana="#self">He had had
 <lb n="318" facs="#z_16_eSc_line_ddcdace5"/>no childhood. He had had no boyhood. He had
 <lb n="319" facs="#z_16_eSc_line_0e8fb05c"/>never experienced pleasure. He knew nothing of
 <lb n="320" facs="#z_16_eSc_line_1f47f483"/>the joy of living nor of the fun of things. His
