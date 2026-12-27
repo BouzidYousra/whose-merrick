@@ -462,7 +462,7 @@
 <lb n="23" facs="#z_01_eSc_line_1b3a3190"/>door, was hidden by a hanging sheet of canvas
 <lb n="24" facs="#z_01_eSc_line_40fc44f7"/>on which was the announcement that the Elephant
 <lb n="25" facs="#z_01_eSc_line_036209fe"/>Man was to be seen within and that the price of
-<lb n="26" facs="#z_01_eSc_line_02cc19aa"/>admission was twopence.<note type="gloss">twopence: two pennies, a small sum (there were twelve pence in a shilling).</note></seg> <seg ana="#exhibition #body #gaze">Painted on the canvas
+<lb n="26" facs="#z_01_eSc_line_02cc19aa"/>admission was twopence.<note type="gloss">twopence: two pennies, a small sum (there were twelve pence in a shilling).</note></seg> <seg xml:id="m-canvas" ana="#exhibition #body #gaze">Painted on the canvas
 <lb n="27" facs="#z_01_eSc_line_dc598598"/>in primitive colours was a life-size portrait of
 <lb n="28" facs="#z_01_eSc_line_f268a416"/>the Elephant Man. This very crude production
 <lb n="29" facs="#z_01_eSc_line_d6d19209"/>depicted a frightful creature that could only have
@@ -517,7 +517,7 @@
 <lb n="76" facs="#z_03_eSc_line_5d834a90"/>of the passers-by, a tune whistled by a boy
 <lb n="77" facs="#z_03_eSc_line_c04de93f"/>and the companionable hum of traffic in the
 <lb n="78" facs="#z_03_eSc_line_50a26243"/>road.</seg></p>
-<p><lb n="79" facs="#z_03_eSc_line_2b659f9b"/><seg ana="#exhibition">The showman—speaking as if to a dog—called
+<p><lb n="79" facs="#z_03_eSc_line_2b659f9b"/><seg xml:id="m-showmen" ana="#exhibition">The showman—speaking as if to a dog—called
 <lb n="80" facs="#z_03_eSc_line_7d9baa0a"/>out harshly: <seg ana="#other">“Stand up !”</seg></seg> <seg ana="#body #gaze">The thing arose
 <lb n="81" facs="#z_03_eSc_line_e5e800a1"/>slowly and let the blanket that covered its head
 <lb n="82" facs="#z_03_eSc_line_4d79acf4"/>and back fall to the ground. There stood re-
@@ -536,7 +536,7 @@
 <fw type="header" place="top-centre"><lb n="94" facs="#z_04_eSc_line_ea7a45cb"/>The Elephant Man</fw>
 <lb n="95" facs="#z_04_eSc_line_77c0cf84"/>once belonged to some fat gentleman’s dress
 <lb n="96" facs="#z_04_eSc_line_dcc69917"/>suit.</seg></p>
-<p><seg ana="#body #gaze"><lb n="97" facs="#z_04_eSc_line_af2e66ce"/>From the intensified painting in the street I
+<p><seg xml:id="m-body1" ana="#body #gaze"><lb n="97" facs="#z_04_eSc_line_af2e66ce"/>From the intensified painting in the street I
 <lb n="98" facs="#z_04_eSc_line_a99f110a"/>had imagined the Elephant Man to be of gigantic
 <lb n="99" facs="#z_04_eSc_line_7fa5bd20"/>size. This, however, was a little man below the
 <lb n="100" facs="#z_04_eSc_line_e292f4d2"/>average height and made to look shorter by the
@@ -567,7 +567,7 @@
 <lb n="124" facs="#z_05_eSc_line_71eccdb6"/>from it hung, as far down as the middle of the
 <lb n="125" facs="#z_05_eSc_line_6acea904"/>thigh, huge, sack-like masses of flesh covered by
 <lb n="126" facs="#z_05_eSc_line_e37559e6"/>the same loathsome cauliflower skin.</seg></p>
-<p><seg ana="#body #gaze"><lb n="127" facs="#z_05_eSc_line_e97f143e"/>The right arm was of enormous size and shape-
+<p><seg xml:id="m-body2" ana="#body #gaze"><lb n="127" facs="#z_05_eSc_line_e97f143e"/>The right arm was of enormous size and shape-
 <lb n="128" facs="#z_05_eSc_line_1c64fe3f"/>less. It suggested the limb of the subject of
 <lb n="129" facs="#z_05_eSc_line_a3a6e2a6"/>elephantiasis. It was overgrown also with pendent
 <lb n="130" facs="#z_05_eSc_line_0c6a63e0"/>masses of the same cauliflower-like skin. The
@@ -586,7 +586,7 @@
 <lb n="143" facs="#z_05_eSc_line_182b389a"/>a lizard. The lower limbs had the characters of
 <lb n="144" facs="#z_05_eSc_line_27cee806"/>the deformed arm. They were unwieldy, dropsical
 <lb n="145" facs="#z_05_eSc_line_02ddc34c"/>looking and grossly misshapened.</seg></p>
-<p><lb n="146" facs="#z_05_eSc_line_93f37315"/><seg ana="#body">To add a further burden to his trouble the
+<p><lb n="146" facs="#z_05_eSc_line_93f37315"/><seg xml:id="m-runaway" ana="#body">To add a further burden to his trouble the
 <lb n="147" facs="#z_05_eSc_line_dd864824"/>wretched man, when a boy, developed hip disease,
 <lb n="148" facs="#z_05_eSc_line_1a39cbe8"/>which had left him permanently lame, so that
 <lb n="149" facs="#z_05_eSc_line_59af2d4f"/>he could only walk with a stick. He was thus
@@ -600,7 +600,7 @@
 <lb n="156" facs="#z_06_eSc_line_7fc740b0"/>already repellent enough, there arose from the
 <lb n="157" facs="#z_06_eSc_line_6658a59d"/>fungous skin-growth with which he was almost
 <lb n="158" facs="#z_06_eSc_line_ba95910e"/>covered a very sickening stench which was hard
-<lb n="159" facs="#z_06_eSc_line_97933049"/>to tolerate.</seg> <seg ana="#origins #exhibition">From the showman I learnt nothing
+<lb n="159" facs="#z_06_eSc_line_97933049"/>to tolerate.</seg> <seg xml:id="m-name" ana="#origins #exhibition">From the showman I learnt nothing
 <lb n="160" facs="#z_06_eSc_line_bcb52e00"/>about the Elephant Man, except that he was
 <lb n="161" facs="#z_06_eSc_line_29d08203"/>English, that his name was John Merrick and
 <lb n="162" facs="#z_06_eSc_line_47a26bff"/>that he was twenty-one years of age.</seg></p>
@@ -610,7 +610,7 @@
 <lb n="166" facs="#z_06_eSc_line_1d511f99"/>him in detail and to prepare an account of his
 <lb n="167" facs="#z_06_eSc_line_df877e65"/>abnormalities. I therefore arranged with the
 <lb n="168" facs="#z_06_eSc_line_5717c2b5"/>showman that I should interview his strange
-<lb n="169" facs="#z_06_eSc_line_60e7cbd4"/>exhibit in my room at the college.</seg> <seg ana="#gaze">I became
+<lb n="169" facs="#z_06_eSc_line_60e7cbd4"/>exhibit in my room at the college.</seg> <seg xml:id="m-streets" ana="#gaze">I became
 <lb n="170" facs="#z_06_eSc_line_4838ebbe"/>at once conscious of a difficulty. The Elephant
 <lb n="171" facs="#z_06_eSc_line_6ba6ebe5"/>Man could not show himself in the streets. He
 <lb n="172" facs="#z_06_eSc_line_0b710ea6"/>would have been mobbed by the crowd and seized
@@ -644,7 +644,7 @@
 <lb n="199" facs="#z_07_eSc_line_a11090d0"/>insure his immediate admission to the college I
 <lb n="200" facs="#z_07_eSc_line_5859c4fd"/>gave him my card. This card was destined to
 <lb n="201" facs="#z_07_eSc_line_f71341a6"/>play a critical part in Merrick’s life.</seg></p>
-<p><seg ana="#body #self"><lb n="202" facs="#z_07_eSc_line_9aac2791"/>I made a careful examination of my visitor
+<p><seg xml:id="m-speech" ana="#body #self"><lb n="202" facs="#z_07_eSc_line_9aac2791"/>I made a careful examination of my visitor
 <lb n="203" facs="#z_07_eSc_line_494cb30b"/>the result of which I embodied in a paper.¹ I
 <lb n="204" facs="#z_07_eSc_line_e586c621"/>made little of the man himself. He was shy,
 <lb n="205" facs="#z_07_eSc_line_6cc4865d"/>confused, not a little frightened and evidently
@@ -661,7 +661,7 @@
 <lb n="215" facs="#z_08_eSc_line_a35d47b3"/>especially as I found next day that the show had
 <lb n="216" facs="#z_08_eSc_line_b166de98"/>been forbidden by the police and that the shop
 <lb n="217" facs="#z_08_eSc_line_2ca7e7d8"/>was empty.</seg></p>
-<p><lb n="218" facs="#z_08_eSc_line_fde0e816"/><seg ana="#self">I supposed that Merrick was imbecile<note type="gloss">imbecile: a term used by doctors at the time for a person thought to have a serious intellectual disability. It is no longer used.</note> and had
+<p><lb n="218" facs="#z_08_eSc_line_fde0e816"/><seg xml:id="m-mind1" ana="#self">I supposed that Merrick was imbecile<note type="gloss">imbecile: a term used by doctors at the time for a person thought to have a serious intellectual disability. It is no longer used.</note> and had
 <lb n="219" facs="#z_08_eSc_line_eb3ecde6"/>been imbecile from birth. The fact that his face
 <lb n="220" facs="#z_08_eSc_line_caef7855"/>was incapable of expression, that his speech was
 <lb n="221" facs="#z_08_eSc_line_89c0c53f"/>a mere spluttering and his attitude that of one
@@ -670,7 +670,7 @@
 <lb n="224" facs="#z_08_eSc_line_2092ee71"/>no doubt encouraged by the hope that his intellect
 <lb n="225" facs="#z_08_eSc_line_6a1f4f53"/>was the blank I imagined it to be. That he
 <lb n="226" facs="#z_08_eSc_line_cd87d201"/>could appreciate his position was unthinkable.</seg>
-<seg ana="#exhibition #gaze #body"><lb n="227" facs="#z_08_eSc_line_e997a9e7"/>Here was a man in the heyday of youth who was
+<seg xml:id="m-exhibit1" ana="#exhibition #gaze #body"><lb n="227" facs="#z_08_eSc_line_e997a9e7"/>Here was a man in the heyday of youth who was
 <lb n="228" facs="#z_08_eSc_line_1039b9f1"/>so vilely deformed that everyone he met con-
 <lb n="229" facs="#z_08_eSc_line_159f721b"/>fronted him with a look of horror and disgust.
 <lb n="230" facs="#z_08_eSc_line_b119e9c2"/>He was taken about the country to be exhibited
@@ -679,7 +679,7 @@
 <lb n="233" facs="#z_08_eSc_line_6ff009f4"/>and got his only view of the world from a peep-
 <lb n="234" facs="#z_08_eSc_line_9ec2c50d"/>hole in a showman’s cart. He was, moreover,
 <lb n="235" facs="#z_08_eSc_line_af7310ce"/>lame, had but one available arm, and could hardly
-<lb n="236" facs="#z_08_eSc_line_1e9a1e6e"/>make his utterances understood.</seg> <seg ana="#self">It was not
+<lb n="236" facs="#z_08_eSc_line_1e9a1e6e"/>make his utterances understood.</seg> <seg xml:id="m-mind2" ana="#self">It was not
 <lb n="237" facs="#z_08_eSc_line_5900d429"/>until I came to know that Merrick was highly
 <pb n="9" facs="#memoir_p09"/>
 <fw type="header" place="top-centre"><lb n="238" facs="#z_09_eSc_line_9d999356"/>The Elephant Man</fw>
@@ -693,12 +693,12 @@
 <pb n="15" facs="#memoir_p15"/>
 <fw type="header" place="top-centre"><lb n="268" facs="#z_15_eSc_line_e19203ef"/>The Elephant Man</fw>
 <fw type="pageNum" place="top-right"><lb n="269" facs="#z_15_eSc_line_6789a414"/>15</fw>
-<p><lb n="276" facs="#z_15_eSc_line_c094b8e6"/><seg ana="#origins #places">Of his early days I could learn but little. He
+<p><lb n="276" facs="#z_15_eSc_line_c094b8e6"/><seg xml:id="m-birth" ana="#origins #places">Of his early days I could learn but little. He
 <lb n="277" facs="#z_15_eSc_line_73e57e4d"/>was very loath to talk about the past. It was a
 <lb n="278" facs="#z_15_eSc_line_4a53bdbb"/>nightmare, the shudder of which was still upon
 <lb n="279" facs="#z_15_eSc_line_47fdee1d"/>him. <seg ana="#reported">He was born, he believed, in or about
-<lb n="280" facs="#z_15_eSc_line_3f7455fc"/>Leicester.</seg></seg> <seg ana="#father">Of his father he knew absolutely
-<lb n="281" facs="#z_15_eSc_line_6d5d49a5"/>nothing.</seg> <seg ana="#mother">Of his mother he had some memory.
+<lb n="280" facs="#z_15_eSc_line_3f7455fc"/>Leicester.</seg></seg> <seg xml:id="m-father" ana="#father">Of his father he knew absolutely
+<lb n="281" facs="#z_15_eSc_line_6d5d49a5"/>nothing.</seg> <seg xml:id="m-mother1" ana="#mother">Of his mother he had some memory.
 <lb n="282" facs="#z_15_eSc_line_658c3413"/>It was very faint and had, I think, been elaborated
 <lb n="283" facs="#z_15_eSc_line_64e1e766"/>in his mind into something definite. Mothers
 <lb n="284" facs="#z_15_eSc_line_50179991"/>figured in the tales he had read, and he wanted
@@ -707,27 +707,27 @@
 <lb n="287" facs="#z_15_eSc_line_1c38fa2f"/>conscious mind there was apparently a germ of
 <lb n="288" facs="#z_15_eSc_line_3a3025f1"/>recollection in which someone figured who had
 <lb n="289" facs="#z_15_eSc_line_96ea085c"/>been kind to him. He clung to this conception
-<lb n="290" facs="#z_15_eSc_line_031c03e1"/>and made it more real by invention,</seg> <seg ana="#kindness">for since the
+<lb n="290" facs="#z_15_eSc_line_031c03e1"/>and made it more real by invention,</seg> <seg xml:id="m-kindness" ana="#kindness">for since the
 <lb n="291" facs="#z_15_eSc_line_48647f56"/>day when he could toddle no one had been kind
-<lb n="292" facs="#z_15_eSc_line_14e7dfad"/>to him.</seg> <seg ana="#body #origins">As an infant he must have been repellent,
+<lb n="292" facs="#z_15_eSc_line_14e7dfad"/>to him.</seg> <seg xml:id="m-onset" ana="#body #origins">As an infant he must have been repellent,
 <lb n="293" facs="#z_15_eSc_line_6929225b"/>although his deformities did not become gross
 <lb n="294" facs="#z_15_eSc_line_a97fac53"/>until he had attained his full stature.</seg></p>
-<p><lb n="295" facs="#z_15_eSc_line_df86c958"/><seg ana="#mother"><seg ana="#reported">It was a favourite belief of his that his mother
+<p><lb n="295" facs="#z_15_eSc_line_df86c958"/><seg xml:id="m-mother2" ana="#mother"><seg ana="#reported">It was a favourite belief of his that his mother
 <lb n="296" facs="#z_15_eSc_line_d3dea9ca"/>was beautiful.</seg> The fiction was, I am aware, one
 <pb n="16" facs="#memoir_p16"/>
 <fw type="pageNum" place="top-left"><lb n="297" facs="#z_16_eSc_line_69319217"/>16</fw>
 <fw type="header" place="top-centre"><lb n="298" facs="#z_16_eSc_line_bc865922"/>The Elephant Man</fw>
 <lb n="299" facs="#z_16_eSc_line_d3bb83d3"/>of his own making, but it was a great joy to him.
 <lb n="300" facs="#z_16_eSc_line_8a5de33c"/>His mother, lovely as she may have been, basely
-<lb n="301" facs="#z_16_eSc_line_19177310"/>deserted him when he was very small,</seg> <seg ana="#infirmary">so small
+<lb n="301" facs="#z_16_eSc_line_19177310"/>deserted him when he was very small,</seg> <seg xml:id="m-workhouse" ana="#infirmary">so small
 <lb n="302" facs="#z_16_eSc_line_7ae572ba"/>that his earliest clear memories were of the work-
-<lb n="303" facs="#z_16_eSc_line_39371725"/>house<note type="gloss">work-house: an institution, run under the Poor Law, where people with no means of support got food and shelter in return for work.</note> to which he had been taken.</seg> <seg ana="#mother">Worthless
+<lb n="303" facs="#z_16_eSc_line_39371725"/>house<note type="gloss">work-house: an institution, run under the Poor Law, where people with no means of support got food and shelter in return for work.</note> to which he had been taken.</seg> <seg xml:id="m-mother3" ana="#mother">Worthless
 <lb n="304" facs="#z_16_eSc_line_8c7df004"/>and inhuman as this mother was, he spoke of her
 <lb n="305" facs="#z_16_eSc_line_54c7d6ee"/>with pride and even with reverence. Once,
 <lb n="306" facs="#z_16_eSc_line_67dbf3cc"/>when referring to his own appearance, he said:
 <lb n="307" facs="#z_16_eSc_line_5f11115e"/><seg ana="#reported">“It is very strange, for, you see, mother was so
 <lb n="308" facs="#z_16_eSc_line_8a89fe50"/>beautiful.”</seg></seg></p>
-<p><lb n="309" facs="#z_16_eSc_line_0ac2b68e"/><seg ana="#exhibition #gaze">The rest of Merrick’s life up to the time that
+<p><lb n="309" facs="#z_16_eSc_line_0ac2b68e"/><seg xml:id="m-exhibit2" ana="#exhibition #gaze">The rest of Merrick’s life up to the time that
 <lb n="310" facs="#z_16_eSc_line_822e5f57"/>I met him at Liverpool Street Station was one
 <lb n="311" facs="#z_16_eSc_line_e1d1ea8c"/>dull record of degradation and squalor. He was
 <lb n="312" facs="#z_16_eSc_line_5c4d74c6"/>dragged from town to town and from fair to fair
@@ -735,7 +735,7 @@
 <lb n="314" facs="#z_16_eSc_line_53dbf725"/>times a day he would have to expose his nakedness
 <lb n="315" facs="#z_16_eSc_line_d221d72e"/>and his piteous deformities before a gaping crowd
 <lb n="316" facs="#z_16_eSc_line_8beb0488"/>who greeted him with such mutterings as <seg ana="#other">“Oh!
-<lb n="317" facs="#z_16_eSc_line_6ab5334b"/>what a horror! What a beast!”</seg></seg> <seg ana="#self">He had had
+<lb n="317" facs="#z_16_eSc_line_6ab5334b"/>what a horror! What a beast!”</seg></seg> <seg xml:id="m-public" ana="#self">He had had
 <lb n="318" facs="#z_16_eSc_line_ddcdace5"/>no childhood. He had had no boyhood. He had
 <lb n="319" facs="#z_16_eSc_line_0e8fb05c"/>never experienced pleasure. He knew nothing of
 <lb n="320" facs="#z_16_eSc_line_1f47f483"/>the joy of living nor of the fun of things. His
@@ -749,7 +749,7 @@
 <fw type="pageNum" place="top-right"><lb n="327" facs="#z_17_eSc_line_66701b2c"/>17</fw>
 <lb n="328" facs="#z_17_eSc_line_ed0883d0"/>He had no past to look back upon and no future
 <lb n="329" facs="#z_17_eSc_line_e01ca044"/>to look forward to. At the age of twenty he
-<lb n="330" facs="#z_17_eSc_line_b49a7ea9"/>was a creature without hope.</seg> <seg ana="#exhibition #gaze #infirmary">There was nothing
+<lb n="330" facs="#z_17_eSc_line_b49a7ea9"/>was a creature without hope.</seg> <seg xml:id="m-infirmary" ana="#exhibition #gaze #infirmary">There was nothing
 <lb n="331" facs="#z_17_eSc_line_7c88ef56"/>in front of him but a vista of caravans creeping
 <lb n="332" facs="#z_17_eSc_line_1deca751"/>along a road, of rows of glaring show tents and
 <lb n="333" facs="#z_17_eSc_line_7a52171e"/>of circles of staring eyes with, at the end, the
