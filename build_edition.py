@@ -135,7 +135,9 @@ def note(el):
     state['line'] = line
     # Whose Merrick: an author's footnote keeps its own number (n="1"); our glosses get a dagger
     mark = el.get('n') or ('†' if el.get('type') == 'gloss' else k)
-    state['notes'].append((mark, content))
+    # in the list at the bottom: no line numbers, and no extra mark if the note carries its own (¹)
+    plain = re.sub(r'<span class="lb"><span class="ln[^"]*">[^<]*</span></span>', '', content)
+    state['notes'].append(('' if el.get('n') else mark, plain))
     return (f'<button class="note-ref" popovertarget="note-{k}">{mark}</button>'
             f'<span class="note-pop" id="note-{k}" popover>{content}</span>')
 
@@ -240,7 +242,7 @@ def witness_page(letter, tree, letters, figures=''):
     """The page of one witness: the facsimile left, the text right."""
     state['line'], state['notes'] = None, []
     text_html = convert(tree.find('.//tei:body', NS))
-    notes = ''.join(f'<li style="list-style: none">{mark} {n}</li>' for mark, n in state['notes'])
+    notes = ''.join(f'<li style="list-style: none">{mark} {n}</li>'.replace('> ', '>') for mark, n in state['notes'])
     body = f'''<main class="witness lines">
   <section class="facs-col">
     {figures}
