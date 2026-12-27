@@ -223,11 +223,11 @@
 <pb n="1" facs="#pamphlet_02"/><head>
 <lb n="10" facs="#z_02_eSc_line_60b539ea"/>AUTOBIOGRAPHY OF
 <lb n="11" facs="#z_02_eSc_line_f2eee833"/>JOSEPH CAREY MERRICK.</head><p>
-<lb n="12" facs="#z_02_eSc_line_e7cdeb36"/><hi rend="initial">I</hi>
+<seg ana = "#origins #places"><lb n="12" facs="#z_02_eSc_line_e7cdeb36"/><hi rend="initial">I</hi>
 <lb n="13" facs="#z_02_eSc_line_2f66c70c"/>FIRST saw the light on the 5th of
 <lb n="14" facs="#z_02_eSc_line_9c1b35be"/>August, 1860, I was born in Lee
-<lb n="15" facs="#z_02_eSc_line_16ea8018"/>Street, Wharf Street, Leicester.
-<lb n="16" facs="#z_02_eSc_line_0816fdb1"/>The deformity which I am now exhibiting
+<lb n="15" facs="#z_02_eSc_line_16ea8018"/>Street, Wharf Street, Leicester.</seg>
+<seg ana= "#origins #mother #body"><lb n="16" facs="#z_02_eSc_line_0816fdb1"/>The deformity which I am now exhibiting
 <lb n="17" facs="#z_02_eSc_line_d3624090"/>was caused by my mother being frightened
 <lb n="18" facs="#z_02_eSc_line_df00e5ce"/>by an Elephant ; my mother was going along
 <lb n="19" facs="#z_02_eSc_line_704b02aa"/>the street when a procession of Animals
@@ -236,7 +236,7 @@
 <lb n="22" facs="#z_02_eSc_line_6344b209"/>she was pushed under the Elephant’s feet,
 <lb n="23" facs="#z_02_eSc_line_849db656"/>which frightened her very much ; this
 <lb n="24" facs="#z_02_eSc_line_5e58c57c"/>occuring during a time of pregnancy was
-<lb n="25" facs="#z_02_eSc_line_e99d759b"/>the cause of my deformity.
+<lb n="25" facs="#z_02_eSc_line_e99d759b"/>the cause of my deformity.</seg>
 </p><pb n="2" facs="#pamphlet_03"/>
 <p><lb n="26" facs="#z_03_eSc_line_bcbe09f3"/>The measurement round my head is 36
 <lb n="27" facs="#z_03_eSc_line_5e8c00e6"/>inches, there is a large substance of flesh
