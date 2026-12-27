@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Links between the pamphlet (1884) and the memoir (1923)</title>
+        <editor>Yousra Bouzid</editor>
+      </titleStmt>
+      <publicationStmt>
+        <p>Whose Merrick? Two accounts of one life, 1862–1884. Text as Data, University of Antwerp, 2026.</p>
+      </publicationStmt>
+      <sourceDesc>
+        <p>Born digital. Each link joins passages of pamphlet.xml and memoir.xml by their xml:id.</p>
+      </sourceDesc>
+    </fileDesc>
+  </teiHeader>
+  <standOff>
+    <linkGrp type="divergence">
+      <desc>Merrick gives an exact date and street; Treves offers only a hedged guess, “in or about Leicester”.</desc>
+      <link target="pamphlet.xml#p-birth memoir.xml#m-birth"/>
+    </linkGrp>
+  </standOff>
+</TEI>
