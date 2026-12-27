@@ -1,4 +1,4 @@
-// The Class Tradition: everything the pages do, in plain JavaScript.
+// Whose Merrick? Everything the pages do, in plain JavaScript (the week 9 script of Text as Data).
 
 // 1. Point at a line (in the text or on the image): light up both. (Week 7, part 3, steps 5 and 6.)
 function highlight(line, on) {

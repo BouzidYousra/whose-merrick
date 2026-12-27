@@ -1,42 +1,48 @@
-/* The Class Tradition: one stylesheet for every page. */
+/* Whose Merrick? One stylesheet for every page: the week 9 stylesheet in the edition's own look. */
 
 :root {
-  --ink: #222;
-  --muted: #777;
-  --line: #ddd;
-  --accent: #8a3b12;
-  --glow: rgba(255, 196, 0, 0.35);
+  --ink: #1a1a1a;          /* ink */
+  --muted: #4a4a4a;
+  --line: #7a7a7a;         /* slate rules */
+  --accent: #8b2e24;       /* the red underline of the menu */
+  --paper: #f4f3ef;        /* paper */
+  --glow: rgba(168, 118, 31, 0.28);   /* ochre, for the line you point at */
 }
 
 body {
   margin: 0;
-  font-family: Georgia, 'Times New Roman', serif;
+  font: 18px/1.65 'Newsreader', Georgia, serif;
   color: var(--ink);
-  background: #fdfcf9;
+  background: var(--paper);
 }
+h1, h2, h3, .brand { font-family: 'IM Fell English', Georgia, serif; font-weight: normal; }
 
 /* --- the menu at the top ------------------------------------------------------ */
 header {
+  position: sticky; top: 0; z-index: 10;
   display: flex;
   flex-wrap: wrap;
-  gap: 1rem 2rem;
+  gap: 0.6rem 2rem;
   align-items: baseline;
-  padding: 0.6rem 1.5rem;
+  padding: 0.7rem 1.5rem;
+  background: var(--paper);
   border-bottom: 1px solid var(--line);
-  font-family: system-ui, sans-serif;
-  font-size: 0.9rem;
 }
 header a {
-  color: var(--accent);
+  color: var(--muted);
   text-decoration: none;
-  padding: 0.2rem 0.45rem;
-  border-radius: 4px;
+  font-variant: small-caps;
+  letter-spacing: 0.07em;
+  padding-bottom: 2px;
+  border-bottom: 1px solid transparent;
 }
-header a:hover, header a.current { background: var(--accent); color: white; }
-.tabs a { font-weight: 600; }
+header nav { display: flex; gap: 1.4rem; }
+header a:hover { color: var(--ink); }
+header a.current { color: var(--ink); border-bottom-color: var(--accent); }
+header .brand { font-variant: normal; letter-spacing: 0; font-size: 1.35rem; color: var(--ink); }
 
 main { padding: 1rem 1.5rem 3rem; }
-h1 { font-weight: normal; margin-top: 0.5rem; }
+h1 { font-size: 1.9rem; margin: 0.5rem 0 0.4rem; }
 
 /* --- witness view: image left, text right (week 7, part 2) ---------------------- */
 .witness {
@@ -46,22 +52,25 @@ h1 { font-weight: normal; margin-top: 0.5rem; }
 }
 .facs-col {           /* the images stay in view while the text scrolls */
   position: sticky;
-  top: 0;
-  height: 100vh;
+  top: 3.4rem;
+  height: calc(100vh - 3.4rem);
   overflow-y: auto;
 }
 .facs { position: relative; margin: 0 0 1rem; }
 .facs img { display: block; width: 100%; height: auto; }
 .facs svg { position: absolute; top: 0; left: 0; width: 100%; height: auto; }   /* as high as the image, not the figure: the caption is in the figure too */
-.facs figcaption { font: 0.8rem system-ui, sans-serif; color: var(--muted); }
+.facs figcaption { font-size: 0.85rem; font-style: italic; color: var(--muted); }
 polygon { fill: transparent; }
 polygon.hl { fill: var(--glow); }
 
 .text { position: relative; padding-left: 3.5rem; line-height: 1.9; font-size: 1.05rem; }
 .t.hl { background: var(--glow); cursor: pointer; }
-.hint { font: 0.8rem system-ui, sans-serif; color: var(--muted); }
+.hint { font-style: italic; color: var(--muted); margin: 0 0 1.5rem; }
 #switch { font: 0.9rem system-ui, sans-serif; padding: 0.3rem 0.7rem; cursor: pointer; }
-.tei-head { font-style: italic; margin-bottom: 1rem; }
+.tei-head { font-family: 'IM Fell English', Georgia, serif; margin-bottom: 1rem; }
+.tei-fw { color: var(--muted); }
+.tei-gap { color: var(--muted); margin: 0.6rem 0; }   /* lines outside the scope of the edition: […] */
+.tei-hi { font-style: normal; }
 
 /* line numbers and sentence numbers sit in the left margin, on the same baseline as the text.
    Each number is in a box (.lb, .sb) that is one line of text high but takes no room (height: 0),
@@ -71,7 +80,7 @@ polygon.hl { fill: var(--glow); }
   width: 2.5rem;
   margin-left: -3.5rem;
   text-align: right;
-  font: 0.75rem system-ui, sans-serif;
+  font-size: 0.75rem;
   color: var(--muted);
 }
 
@@ -88,7 +97,7 @@ ins { text-decoration: none; color: var(--accent); }
 .lines .sb { display: none; }
 .lines .tei-expan { display: none; }
 .lines ins { vertical-align: super; font-size: 0.75em; }
-.lines .pb { display: block; margin: 1rem 0 0.2rem; font: 0.75rem system-ui, sans-serif; color: var(--muted); }
+.lines .pb { display: block; margin: 1.6rem 0 0.3rem; font-variant: small-caps; letter-spacing: 0.07em; font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 0.4rem; }
 
 /* SENTENCES: the text, sentence by sentence, as the scribe meant it */
 .sentences .s { display: block; margin: 0 0 0.8rem; }
@@ -103,7 +112,7 @@ ins { text-decoration: none; color: var(--accent); }
 
 /* notes: a numbered button that opens a popover, and footnotes at the bottom */
 .note-ref {
-  font: 0.7rem system-ui, sans-serif;
+  font: 0.75rem 'Newsreader', Georgia, serif;
   vertical-align: super;
   border: none;
   background: none;
@@ -115,12 +124,13 @@ ins { text-decoration: none; color: var(--accent); }
   max-width: 28rem;
   padding: 1rem 1.2rem;
   border: 1px solid var(--line);
-  border-radius: 6px;
+  border-radius: 0;
+  background: var(--paper);
   font-size: 0.95rem;
   line-height: 1.5;
   box-shadow: 0 4px 18px rgba(0, 0, 0, 0.15);
 }
-.footnotes { margin-top: 2rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: 0.85rem; color: #444; }
+.footnotes { margin-top: 2rem; padding: 1rem 0 0; border-top: 1px solid var(--line); font-size: 0.85rem; color: var(--muted); }
 
 /* --- synoptic view: a table of sentences by witness ------------------------------ */
 .table-wrap { overflow-x: auto; }
@@ -169,5 +179,10 @@ mark { background: #f6d8c8; padding: 0 0.1rem; }
 .dipl .pb::before { content: '['; }
 .dipl .pb::after { content: ']'; }
 
-.intro { max-width: 42rem; line-height: 1.6; }
-.list { columns: 4; }
+.intro { max-width: 42rem; margin: 0 auto; padding-top: 2rem; text-align: center; }
+.intro h1 { font-size: 3rem; }
+
+.intro p:not(.motto) { text-align: justify; hyphens: auto; }
+.motto { font-variant: small-caps; letter-spacing: 0.08em; color: var(--muted); }
+.list { list-style: none; padding: 0; display: flex; justify-content: center; gap: 2rem; font-variant: small-caps; letter-spacing: 0.07em; font-size: 1.15rem; }
+.list a { color: var(--accent); }

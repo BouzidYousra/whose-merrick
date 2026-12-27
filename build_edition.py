@@ -1,15 +1,10 @@
-"""Build the edition of the Class Tradition: TEI in, plain HTML out.
+"""Build the edition "Whose Merrick? Two accounts of one life, 1862-1884": TEI in, plain HTML out.
 
-Text as Data, week 9. building_the_edition.ipynb walks through this script step by step. It turns every
-witness into a page of its own (the facsimile and the text, linked line by line),
-adds a synoptic view of all witnesses (and, with CollateX, one that aligns them a
-sentence at a time) and an index page, and writes them to SITE
-with the stylesheet, the script and the images. The result needs no server, no
-library and no build step: open SITE/index.html in a browser.
-
-Adapted for "Whose Merrick?" (27 Dec 2026): reads tei/pamphlet.xml and tei/memoir.xml,
-the images from sources/*/pages, and writes the edition to edition/. No synoptic or
-sentence-by-sentence view (one witness per text, no <s> sentences: tutorial section 2).
+Adapted from the week 9 script of Text as Data (build_edition.py, the Class Tradition edition).
+It turns each text, the pamphlet (1884) and the memoir (1923), into a page of its own:
+the facsimile and the transcription, linked line by line. It reads tei/pamphlet.xml and
+tei/memoir.xml, the images from sources/*/pages, and writes the edition to edition/ with the
+stylesheet, the script and the images. The result needs no server: open edition/index.html.
 
 Run:  python build_edition.py
 """
@@ -39,7 +34,9 @@ TITLE = 'Whose Merrick? Two accounts of one life, 1862–1884'
 
 NS = {'tei': 'http://www.tei-c.org/ns/1.0'}
 XML_ID = '{http://www.w3.org/XML/1998/namespace}id'
-SIDES = {'r': 'recto', 'v': 'verso'}
+SIDES = {'r': 'recto', 'v': 'verso',
+         'cover': 'cover', 'advert': 'advertisement', 'back': 'back cover', 'title': 'title page'}
+NAMES = {'pamphlet': 'The pamphlet', 'memoir': 'The memoir'}   # Whose Merrick: the menu names of the two texts
 
 
 def name(el):
@@ -216,20 +213,23 @@ def page(title, body, letters, current=''):
     tabs = ''
     for l in letters:
         here = ' class="current"' if l == current else ''
-        tabs += f'<a href="{l}.html"{here}>{l}</a>'
-    aligned = '<a href="alignment.html">Sentence by sentence</a>' if ALIGNMENT else ''
+        tabs += f'<a href="{l}.html"{here}>{NAMES.get(l, l)}</a>'
+    home = ' current' if current == 'index' else ''
     return f'''<!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>{title} · {TITLE}</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 <header>
-  <nav class="tabs"><a href="index.html">Edition</a>{aligned}</nav>
-  <nav class="witnesses">Witnesses: {tabs}</nav>
+  <a class="brand{home}" href="index.html">Whose Merrick?</a>
+  <nav class="witnesses">{tabs}</nav>
 </header>
 {body}
 <script src="edition.js"></script>
@@ -248,14 +248,13 @@ def witness_page(letter, tree, letters, figures=''):
     {figures}
   </section>
   <section class="text-col">
-    <h1>Witness {letter}</h1>
-    <p><button id="switch">Show the sentences (the text)</button>
-       <span class="hint">Point at a line to find it on the page; click it to scroll the image there.</span></p>
+    <h1>{NAMES.get(letter, letter)}</h1>
+    <p class="hint">Point at a line to find it on the page; click it to scroll the image there.</p>
     <div class="text">{text_html}</div>
     <ol class="footnotes">{notes}</ol>
   </section>
 </main>'''
-    return page(f'Witness {letter}', body, letters, current=letter)
+    return page(NAMES.get(letter, letter), body, letters, current=letter)
 
 
 def synopsis_page(trees, base=BASE, marks=MARKS):
@@ -386,16 +385,18 @@ def alignment_page(trees, base=BASE):
 
 
 def index_page(letters):
-    links = ''.join(f'<li><a href="{l}.html">Witness {l}</a></li>' for l in letters)
+    links = ''.join(f'<li><a href="{l}.html">{NAMES.get(l, l)}</a></li>' for l in letters)
     body = f'''<main class="intro">
-  <h1>{TITLE}</h1>
+  <h1>Whose Merrick?</h1>
+  <p class="motto">Two accounts of one life, 1862–1884</p>
+  <p class="motto">One life, two tellers</p>
   <p>In November 1884, a young man from Leicester was exhibited for twopence in an empty shop opposite the London Hospital. Visitors could buy a short pamphlet recounting his life. Among them was the surgeon Frederick Treves, who forty years later would write his own account of Joseph Merrick.</p>
   <p>This edition sets the two accounts side by side, focusing on Merrick's life up to the day Treves first saw him. Neither is Merrick unmediated. The pamphlet was sold at his exhibition, and others may have had a hand in it; the memoir is Treves's own. But only one of them is told in the first person.</p>
   <p>Read the two accounts together, follow the links between them, and explore how Merrick's voice is presented in each.</p>
   <p>Merrick was exhibited as "the Elephant Man". The edition uses that name, and words such as "creature" and "specimen", only where the sources use them, as evidence of how he was seen.</p>
   <ul class="list">{links}</ul>
 </main>'''
-    return page('Edition', body, letters)
+    return page('Edition', body, letters, current='index')
 
 
 def copy_assets(trees):
@@ -413,7 +414,7 @@ if __name__ == '__main__':
     trees = load_witnesses()
     if not trees:
         raise SystemExit(f'No witnesses in {WITNESSES}: every witness needs a folder K/ with K.xml in it.')
-    letters = list(trees)
+    letters = sorted(trees, key=lambda l: list(NAMES).index(l) if l in NAMES else 99)   # the pamphlet first
     if ALIGNMENT:
         try:
             import collatex   # only checks that it is there: the sentence-by-sentence page needs it
@@ -428,4 +429,4 @@ if __name__ == '__main__':
     if ALIGNMENT:
         (SITE / 'alignment.html').write_text(alignment_page(trees), encoding='utf-8')
     (SITE / 'index.html').write_text(index_page(letters), encoding='utf-8')
-    print(f'{len(letters)} witnesses, the synoptic views and an index written to {SITE}')
+    print(f'{len(letters)} texts and an index written to {SITE}')
