@@ -1163,8 +1163,8 @@ ABOUT = '''<div class="aboutpage">
       <div class="abp abr">
     <h3>Sources and rights</h3>
     <p>Both texts are in the public domain; the facsimiles remain under the terms of their holders.</p>
-    <p><b class="sc">The pamphlet.</b> <i>The Life and Adventures of Joseph Carey Merrick</i> (Leicester, 1884). Facsimiles: Queen Mary University of London Library Services, WZ308.E1 MER, a facsimile of the British Library copy. Transcription: based on the Public Domain Review text, corrected against the facsimiles.</p>
-    <p><b class="sc">The memoir.</b> Frederick Treves, <i>The Elephant Man and Other Reminiscences</i> (London: Cassell and Company, 1923). Facsimiles: Internet Archive. Transcription: based on the Project Gutenberg text, corrected against the facsimiles.</p>
+    <p><b class="sc">The pamphlet.</b> <i>The Life and Adventures of Joseph Carey Merrick</i> (Leicester, 1884). Facsimiles: Queen Mary University of London Library Services, WZ308.E1 MER, a facsimile of the British Library copy. Transcription: by hand, from the facsimiles.</p>
+    <p><b class="sc">The memoir.</b> Frederick Treves, <i>The Elephant Man and Other Reminiscences</i> (London: Cassell and Company, 1923). Facsimiles: Internet Archive. Transcription: automatic text recognition in eScriptorium (McCATMuS model), corrected by hand against the facsimiles.</p>
     <p>What this edition adds, its encoding, links and notes, is shared under CC BY 4.0; the code under MIT. Third-party material keeps its own licence: the typefaces IM Fell English and Newsreader (SIL Open Font License) and the page-turning library StPageFlip (MIT).</p>
     <h3>Acknowledgements</h3>
     <p>With thanks to Queen Mary University of London Library Services for the scan of the pamphlet and permission to show it, and to the British Library, whose copy it reproduces.</p>
