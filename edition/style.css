@@ -697,3 +697,6 @@ main a:focus-visible,main button:focus-visible,.btn:focus-visible{outline:1px do
 .allnotes li{padding:.25rem 0;cursor:pointer;color:var(--muted)}
 .allnotes li:hover,.allnotes li:focus-visible{color:var(--ink)}
 .allnotes .pg{font-variant:small-caps;letter-spacing:.05em;color:var(--ink);margin-right:.4rem}
+/* thumbnails: one height for all, so the captions line up (the photos have slightly different shapes) */
+.thumbs img{width:auto;height:115px;max-width:78px;object-fit:contain;display:block;margin:0 auto}
+@media (max-width:620px){.thumbs img{height:94px;max-width:64px}}
