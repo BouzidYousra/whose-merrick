@@ -33,7 +33,8 @@
       <div class="bookwrap"><div id="book"></div></div>
       <div class="leaf"><button id="prev" aria-label="Previous page">‹</button><span id="plabel"></span><button id="next" aria-label="Next page">›</button></div>
     </div>
-    <div class="tcol" id="tcol"><div class="lines" id="lines"></div><ol class="pnotes" id="pnotes"></ol></div>
+    <div><div class="teirow"><a href="../tei/memoir.xml" download><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg>Download the TEI (XML)</a></div>
+    <div class="tcol" id="tcol"><div class="lines" id="lines"></div><ol class="pnotes" id="pnotes"></ol></div></div>
   </div>
   <div class="thumbs" id="thumbs"></div>
   <details class="allnotes"><summary>All notes <span id="allcount"></span></summary><ol id="allnotes"></ol></details>
@@ -126,13 +127,17 @@ function goLine(i) { const n = DOC.pages[cur].notes[i]; if (!n) return;
   const L = document.createElement('div'); L.className = 'loupe'; document.body.append(L); const Z = 2.6, R = 95;
   b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true';
     b.setAttribute('aria-pressed', on); document.body.classList.toggle('magnify', on); if (!on) L.style.display = 'none'; });
-  document.addEventListener('mousemove', e => { if (!document.body.classList.contains('magnify')) return;
+  // while Magnify is on, the page does not curl or turn under the mouse: its events stop here, before the page-flip script sees them
+  const onBook = e => document.body.classList.contains('magnify') && e.target.closest && e.target.closest('#book');
+  ['mousedown', 'touchstart'].forEach(t => window.addEventListener(t, e => { if (onBook(e)) e.stopPropagation(); }, true));
+  window.addEventListener('mousemove', e => { if (!document.body.classList.contains('magnify')) return;
+    if (onBook(e)) e.stopPropagation();
     const img = e.target.closest && e.target.closest('#book .fit') && e.target.closest('.fit').querySelector('img');
     if (!img) { L.style.display = 'none'; return; }
     const r = img.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
     Object.assign(L.style, {display: 'block', left: (e.clientX - R) + 'px', top: (e.clientY - R) + 'px',
       backgroundImage: `url("${img.src}")`, backgroundSize: `${r.width * Z}px ${r.height * Z}px`,
-      backgroundPosition: `${R - x * Z}px ${R - y * Z}px`}); });
+      backgroundPosition: `${R - x * Z}px ${R - y * Z}px`}); }, true);
 })();
 
 // abbreviations: the full form in a small card while the mouse is over the word (or it has keyboard focus)
