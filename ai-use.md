@@ -20,7 +20,7 @@ I used Claude (Anthropic) throughout and ChatGPT (OpenAI) for a smaller part. Th
 
 **TEI (advice and checks only)**
 - Claude wrote no TEI. It named the lesson element for each step and checked my file afterwards.
-- Not in the lessons, suggested by Claude: `<note place="foot">` (Treves's footnote, p. 7), `standOff`, `linkGrp`, `link` and `ptr` (links file), and `rend="smallcaps"` (small capitals in two advert lines). All other elements come from the lessons and the week 9 tutorial.
+- Not in the lessons, suggested by Claude: `<note place="foot">` (Treves's footnote, p. 7), `standOff`, `linkGrp`, `link` and `ptr` (links file), `rend="smallcaps"` (small capitals in two advert lines) and `rend="indent"` (paragraphs indented in print). All other elements come from the lessons and the week 9 tutorial.
 - Pointed out the 18 words split across lines (marked with `break="no"` on their `<lb>`). I encoded them.
 
 **Glosses, link notes and editor's notes**

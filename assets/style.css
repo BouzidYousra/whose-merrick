@@ -679,3 +679,6 @@ abbr{text-decoration:none}
 .hero h1{font-size:min(5.2rem,21vw);line-height:.95}
 .hero h1 .print .sp{display:block;height:0;overflow:hidden}
 nav{gap:.3rem .8rem;flex-wrap:nowrap}nav a{font-size:min(1.02rem,4.1vw);letter-spacing:.04em;white-space:nowrap}}
+/* paragraphs indented in print (<p rend="indent">): Side by side indents the first line, Page by page its first line */
+.col p.indent{text-indent:1.6em}
+#docs .lines div.indent .ln{margin-right:1.4em}

@@ -587,6 +587,8 @@ def read(el, links_of, side):
         themes = ' '.join(a for a in ana if a not in VOICES)
         links = links_of.get(el.get(XML_ID), [])
         cls = (['sc'] if tag == 'head' else []) + ([voice] if voice else []) + (['seg'] if tag == 'seg' else [])
+        if tag == 'p' and 'indent' in (el.get('rend') or '').split():     # first line indented, as printed
+            cls.append('indent')
         attrs = f' class="{" ".join(cls)}"' if cls else ''
         if themes:
             attrs += f' data-themes="{themes}"'
@@ -825,6 +827,8 @@ def page_lines(tree, letter):
     state = {'line': None, 'open': []}      # the line being written, and the inline elements still open
 
     def new_line(lb, cls):
+        if state.pop('indent', False):          # the first line of a <p rend="indent">
+            cls = (cls + ' indent').strip()
         line = {'n': lb.get('n'), 'facs': (lb.get('facs') or '').lstrip('#'), 'cls': cls, 'html': ''}
         pages[-1]['lines'].append(line)
         state['line'] = line
@@ -870,6 +874,8 @@ def page_lines(tree, letter):
         wrap = {'hi': ('<span class="cap">', '</span>') if el.get('rend') == 'initial' else ('<span class="sc">', '</span>') if el.get('rend') == 'smallcaps' else ('<em>', '</em>'),
                 'add': ('<ins title="Added later by hand">', '</ins>'),
                 'unclear': ('<span class="unclear" title="Unclear in the print">', '</span>')}.get(tag)
+        if tag == 'p' and 'indent' in (el.get('rend') or '').split():
+            state['indent'] = True
         inner_cls = cls
         if tag == 'fw':
             inner_cls = 'fw'
