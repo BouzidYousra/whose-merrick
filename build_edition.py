@@ -868,7 +868,7 @@ def page_lines(tree, letter):
         if tag == 'choice':
             abbr, expan = el.find('tei:abbr', NS), el.find('tei:expan', NS)
             title = html.escape(''.join(expan.itertext())) if expan is not None else ''
-            write(f'<abbr title="{title}">{html.escape("".join(abbr.itertext())) if abbr is not None else ""}</abbr>')
+            write(f'<abbr data-full="{title}" tabindex="0">{html.escape("".join(abbr.itertext())) if abbr is not None else ""}</abbr>')   # the full form shows in a small card on hover or focus
             write(tail)
             return
         wrap = {'hi': ('<span class="cap">', '</span>') if el.get('rend') == 'initial' else ('<span class="sc">', '</span>') if el.get('rend') == 'smallcaps' else ('<em>', '</em>'),
@@ -927,6 +927,7 @@ def book_page(tree, letter, letters):
   <p class="srcline">{SOURCES.get(letter, '')}</p>
   <div class="docs">
     <div>
+      <div class="magrow"><button class="mag" id="mag" aria-pressed="false" aria-label="Magnify the page" title="Magnify the page"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><circle cx="10" cy="10" r="6"/><path d="M14.5 14.5 20 20"/></svg></button></div>
       <div class="bookwrap"><div id="book"></div></div>
       <div class="leaf"><button id="prev" aria-label="Previous page">‹</button><span id="plabel"></span><button id="next" aria-label="Next page">›</button></div>
     </div>
@@ -1020,6 +1021,33 @@ function goLine(i) { const n = DOC.pages[cur].notes[i]; if (!n) return;
     ol.append(li); }));
   document.getElementById('allcount').textContent = '(' + ol.children.length + ')';
   if (!ol.children.length) ol.closest('details').hidden = true;
+})();
+
+// Magnify (off by default): a round lens follows the mouse over the page and shows that spot 2.6 times larger
+(() => { const b = document.getElementById('mag'); if (!b) return;
+  const L = document.createElement('div'); L.className = 'loupe'; document.body.append(L); const Z = 2.6, R = 95;
+  b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true';
+    b.setAttribute('aria-pressed', on); document.body.classList.toggle('magnify', on); if (!on) L.style.display = 'none'; });
+  document.addEventListener('mousemove', e => { if (!document.body.classList.contains('magnify')) return;
+    const img = e.target.closest && e.target.closest('#book .fit') && e.target.closest('.fit').querySelector('img');
+    if (!img) { L.style.display = 'none'; return; }
+    const r = img.getBoundingClientRect(), x = e.clientX - r.left, y = e.clientY - r.top;
+    Object.assign(L.style, {display: 'block', left: (e.clientX - R) + 'px', top: (e.clientY - R) + 'px',
+      backgroundImage: `url("${img.src}")`, backgroundSize: `${r.width * Z}px ${r.height * Z}px`,
+      backgroundPosition: `${R - x * Z}px ${R - y * Z}px`}); });
+})();
+
+// abbreviations: the full form in a small card while the mouse is over the word (or it has keyboard focus)
+(() => { const T = document.createElement('div'); T.className = 'abtip'; T.setAttribute('role', 'tooltip'); document.body.append(T);
+  const show = a => { T.textContent = a.dataset.full; T.style.display = 'block';
+    const r = a.getBoundingClientRect(), w = T.offsetWidth;
+    T.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + 'px';
+    T.style.top = (r.top - T.offsetHeight - 6) + 'px'; };
+  const hide = () => { T.style.display = 'none'; };
+  const ab = e => e.target.closest && e.target.closest('#lines abbr[data-full]');
+  document.addEventListener('mouseover', e => { const a = ab(e); a ? show(a) : hide(); });
+  document.addEventListener('focusin', e => { const a = ab(e); a ? show(a) : hide(); });
+  document.addEventListener('focusout', hide); addEventListener('scroll', hide, true);
 })();
 
 function toZone(line) {

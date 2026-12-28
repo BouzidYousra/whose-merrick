@@ -703,3 +703,13 @@ main a:focus-visible,main button:focus-visible,.btn:focus-visible{outline:1px do
 /* the memoir's 13 thumbnails on one row on a laptop: each slot as wide as its picture */
 .thumbs{gap:.9rem .75rem}
 .thumbs figure{width:auto;min-width:64px}
+/* Page by page: Magnify switch above the page (outlined = off, black = on) and its lens */
+.magrow{display:flex;justify-content:flex-end;margin:0 0 .4rem}
+.mag{all:unset;box-sizing:border-box;cursor:pointer;width:32px;height:32px;border:1.4px solid var(--ink);border-radius:50%;display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.mag[aria-pressed="true"]{background:var(--ink);color:var(--paper)}
+.mag:focus-visible{outline:1px dotted var(--ink);outline-offset:3px}
+body.magnify #book .fit img{cursor:zoom-in}
+.loupe{position:fixed;width:190px;height:190px;border-radius:50%;pointer-events:none;z-index:30;border:1px solid var(--ink);box-shadow:0 2px 10px rgba(0,0,0,.25);background-repeat:no-repeat;display:none}
+@media (max-width:620px),(hover:none){.magrow{display:none}}
+/* abbreviations: the full form in a small paper card */
+.abtip{position:fixed;z-index:60;background:#fbfaf6;border:1px solid #c9c6bc;box-shadow:0 2px 8px rgba(0,0,0,.14);padding:.25rem .6rem;font:italic .88rem/1.4 "Newsreader",Georgia,serif;color:var(--ink);pointer-events:none;max-width:22rem;display:none}
