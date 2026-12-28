@@ -800,7 +800,7 @@ def sbs_page(trees, letters):
 
 
 # --- 4c. Page by page: the book (StPageFlip) and the lines of each page --------------------------
-PAGE_LABELS = {'cover': ('Cover', 'Cover'), 'advert': ('Advertisement', 'Advertisement'),
+PAGE_LABELS = {'cover': ('Cover', 'Cover'), 'advert': ('Advertisement', 'Advert'),
                'back': ('Back cover', 'Back cover'), 'title': ('Title page', 'Title page')}
 SOURCES = {
     'pamphlet': 'The pamphlet: <i>The Life and Adventures of Joseph Carey Merrick</i> (Leicester, 1884), 8 pages. '
