@@ -110,7 +110,7 @@ function goLine(i) { const n = DOC.pages[cur].notes[i]; if (!n) return;
 (() => { const ol = document.getElementById('allnotes'); if (!ol) return;
   DOC.pages.forEach((P, pi) => P.notes.forEach((n, i) => {
     const li = document.createElement('li'); li.tabIndex = 0;
-    li.innerHTML = `<span class="pg">${P.label}</span> ${n.text}`;
+    li.innerHTML = `<span class="pg">${P.label}</span> ${n.text.replace(/^([^:]+):/, '<b>$1</b>:')}`;   // the word in bold, the definition as it is
     const go = () => { const same = pi === cur; turn(pi); document.getElementById('docs').scrollIntoView({behavior: RM ? 'auto' : 'smooth'});
       setTimeout(() => goLine(i), RM || same ? 60 : 1000); };
     li.addEventListener('click', go);
