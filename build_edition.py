@@ -484,9 +484,9 @@ def index_page(letters):
 HOME_SCRIPT = r'''
 function titleAnim() {
   const pr = document.querySelector('.hero h1 .print'); if (!pr) return;
+  const title = pr.textContent;      // one span per letter; the space gets class "sp" so phones can break the title there
+  pr.innerHTML = [...title].map(c => c === ' ' ? '<span class="sp">&nbsp;</span>' : `<span>${c}</span>`).join('');
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) { pr.style.opacity = 1; return; }
-  const title = pr.textContent;
-  pr.innerHTML = [...title].map(c => `<span>${c === ' ' ? '&nbsp;' : c}</span>`).join('');
   const ch = [...pr.children], per = 2.2 / ch.length; let s = 11;
   const r = () => (s = (s * 9301 + 49297) % 233280) / 233280;
   ch.forEach((el, i) => { const o = (0.72 + r() * 0.22).toFixed(2), d = i * per + r() * 0.05;

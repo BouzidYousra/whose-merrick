@@ -674,3 +674,8 @@ abbr{text-decoration:none}
 /* phones: the title stays on one line ("Merrick?" must not break before the k) */
 .hero h1 .print{white-space:nowrap}
 @media (max-width:620px){.hero h1{font-size:min(3.6rem,12vw)}}
+/* phones: "Whose" and "Merrick?" on two lines, larger; the four page names on one line */
+@media (max-width:620px){
+.hero h1{font-size:min(5.2rem,21vw);line-height:.95}
+.hero h1 .print .sp{display:block;height:0;overflow:hidden}
+nav{gap:.3rem .8rem;flex-wrap:nowrap}nav a{font-size:min(1.02rem,4.1vw);letter-spacing:.04em;white-space:nowrap}}
