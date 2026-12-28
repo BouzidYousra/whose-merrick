@@ -35,6 +35,7 @@
     <div class="tcol" id="tcol"><div class="lines" id="lines"></div><ol class="pnotes" id="pnotes"></ol></div>
   </div>
   <div class="thumbs" id="thumbs"></div>
+  <details class="allnotes"><summary>All notes <span id="allcount"></span></summary><ol id="allnotes"></ol></details>
   <div class="note" id="note" role="dialog"><span class="x" id="noteX">close</span><div class="rel" id="noteRel"></div><div id="noteTxt"></div><div class="share" id="noteTheme"></div></div>
 </section>
 <script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
@@ -105,6 +106,20 @@ function goLine(i) { const n = DOC.pages[cur].notes[i]; if (!n) return;
   document.querySelectorAll('#book polygon[data-l="' + n.line + '"]').forEach(flash); }
 
 // a line -> its outline on the page: outlined, and scrolled into view (level with the line) if it is out of sight
+// All notes (folded by default): every editor's note of this text; a click turns to its page and shows its line
+(() => { const ol = document.getElementById('allnotes'); if (!ol) return;
+  DOC.pages.forEach((P, pi) => P.notes.forEach((n, i) => {
+    const li = document.createElement('li'); li.tabIndex = 0;
+    li.innerHTML = `<span class="pg">${P.label}</span> ${n.text}`;
+    const go = () => { const same = pi === cur; turn(pi); document.getElementById('docs').scrollIntoView({behavior: RM ? 'auto' : 'smooth'});
+      setTimeout(() => goLine(i), RM || same ? 60 : 1000); };
+    li.addEventListener('click', go);
+    li.addEventListener('keydown', e => { if (e.key === 'Enter') { e.preventDefault(); go(); } });
+    ol.append(li); }));
+  document.getElementById('allcount').textContent = '(' + ol.children.length + ')';
+  if (!ol.children.length) ol.closest('details').hidden = true;
+})();
+
 function toZone(line) {
   const z = [...document.querySelectorAll('#book polygon[data-l="' + line.dataset.l + '"]')]
     .find(p => { const r = p.getBoundingClientRect(); return r.width > 0 && r.height > 0; });

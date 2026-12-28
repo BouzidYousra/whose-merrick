@@ -685,3 +685,15 @@ nav{gap:.3rem .8rem;flex-wrap:nowrap}nav a{font-size:min(1.02rem,4.1vw);letter-s
 /* keyboard: a visible outline on everything reached with Tab (the menu on the black bar in paper colour) */
 header a:focus-visible{outline:1px dotted var(--paper);outline-offset:4px}
 main a:focus-visible,main button:focus-visible,.btn:focus-visible{outline:1px dotted var(--ink);outline-offset:3px}
+/* All notes in Page by page: folded by default, every editor's note of the open text */
+.allnotes{margin:2.5rem 0 0;border-top:1px solid var(--rule);padding-top:1rem;max-width:46rem}
+.allnotes summary{font-family:"IM Fell English SC",Georgia,serif;letter-spacing:.06em;font-size:1.15rem;cursor:pointer;list-style:none;display:inline-flex;align-items:center;gap:.5rem}
+.allnotes summary::-webkit-details-marker{display:none}
+.allnotes summary::before{content:"▸";font-size:.9em;transition:transform .2s;display:inline-block}
+.allnotes[open] summary::before{transform:rotate(90deg)}
+.allnotes summary #allcount{color:var(--muted);font-size:.85em}
+.allnotes summary:focus-visible{outline:1px dotted var(--ink);outline-offset:3px}
+.allnotes ol{list-style:none;padding:0;margin:.7rem 0 0;font-size:.92rem}
+.allnotes li{padding:.25rem 0;cursor:pointer;color:var(--muted)}
+.allnotes li:hover,.allnotes li:focus-visible{color:var(--ink)}
+.allnotes .pg{font-variant:small-caps;letter-spacing:.05em;color:var(--ink);margin-right:.4rem}
