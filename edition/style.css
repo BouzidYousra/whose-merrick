@@ -671,3 +671,6 @@ abbr{text-decoration:none}
 .facing .between{white-space:nowrap}
 @media (max-width:620px){.facing{grid-template-columns:1fr;justify-items:center}.facing .between{white-space:normal}}
 .facing figure{width:fit-content}
+/* phones: the title stays on one line ("Merrick?" must not break before the k) */
+.hero h1 .print{white-space:nowrap}
+@media (max-width:620px){.hero h1{font-size:min(3.6rem,12vw)}}
