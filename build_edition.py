@@ -1157,15 +1157,16 @@ ABOUT = '''<div class="aboutpage">
     <p><b class="sc">The pamphlet.</b> <i>The Life and Adventures of Joseph Carey Merrick</i> (1884): the whole work, from its cover to its back pages.</p>
     <p><b class="sc">The memoir.</b> <i>The Elephant Man and Other Reminiscences</i> (1923): the first chapter, pages 1 to 17, with some passages omitted. The rest of the chapter and of the memoir is excluded.</p>
     <h3>Editorial principles</h3>
-    <p>Both texts are transcribed diplomatically: spelling, punctuation and errors as printed. Nothing in the texts is corrected or checked against outside sources: the edition shows what each teller says, and within it dates follow the pamphlet.</p>
+    <p>Both texts are transcribed diplomatically: spelling, punctuation, spacing and errors as printed, with small capitals and italics marked. Nothing in the texts is corrected or checked against outside sources: the edition shows what each teller says, and within it dates follow the pamphlet.</p>
     <p id="dates">Merrick's birth was registered in 1862, but the texts and the timeline keep the pamphlet's 1860; only the title uses the registered year.</p>
     <p id="voice">The pamphlet's first-person narrator, its voice, is attributed to Merrick; whether he wrote or dictated the text cannot be confirmed, and this edition reads it as his.</p>
+    <p>Later handwritten marks are recorded as additions; the library stamp and the pointing hand in the advertisement are described, not transcribed. Ornaments, rules, frames and display type faces are not encoded; the facsimiles show them.</p>
     <h3>Use of AI</h3>
-    <p>Claude (Anthropic) wrote the interface code, based on the design brief and choices set by the editor. The transcription, encoding, annotation, links, notes and argument are the editor's own. A dated record of what the model did is kept in <a class="qlink" href="https://github.com/BouzidYousra/whose-merrick/blob/main/ai-use.md">ai-use.md</a>.</p>
+    <p>Claude (Anthropic) wrote the interface code to the editor's design, and drafted the glosses and notes, which the editor checked. The transcription, encoding, links and argument are the editor's own. Details in <a class="qlink" href="https://github.com/BouzidYousra/whose-merrick/blob/main/ai-use.md">ai-use.md</a>.</p>
       </div>
       <div class="abp abr">
     <h3>Sources and rights</h3>
-    <p>Both texts are in the public domain; the facsimiles remain under the terms of their holders.</p>
+    <p>Both texts are in the public domain. The pamphlet facsimiles are shown with permission of Queen Mary University of London Library Services; the memoir facsimiles are in the public domain.</p>
     <p><b class="sc">The pamphlet.</b> <i>The Life and Adventures of Joseph Carey Merrick</i> (Leicester, 1884). Facsimiles: Queen Mary University of London Library Services, WZ308.E1 MER, a facsimile of the British Library copy. Transcription: by hand, from the facsimiles.</p>
     <p><b class="sc">The memoir.</b> Frederick Treves, <i>The Elephant Man and Other Reminiscences</i> (London: Cassell and Company, 1923). Facsimiles: Internet Archive. Transcription: automatic text recognition in eScriptorium (McCATMuS model), corrected by hand against the facsimiles.</p>
     <p>What this edition adds, its encoding, links and notes, is shared under CC BY 4.0; the code under MIT. Third-party material keeps its own licence: the typefaces IM Fell English and Newsreader (SIL Open Font License) and the page-turning library StPageFlip (MIT).</p>

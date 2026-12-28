@@ -5,7 +5,7 @@ I used Claude (Anthropic) throughout and ChatGPT (OpenAI) for a smaller part. Th
 ## Tools
 
 - **Claude (Anthropic)**, Opus models, in a Claude project with a shared memory and separate threads (setup, build). December 2026.
-- **ChatGPT (OpenAI)**: second opinions on the interface mock-up and on the idea of some annotation layers (not on the encoding).
+- **ChatGPT (OpenAI)**: second opinions on the interface mock-up and on the idea of some annotation layers.
 - **McCATMuS** (HTR model, Zenodo 13788177, CC BY) in eScriptorium. See *HTR* below.
 
 ## What AI did
@@ -30,7 +30,7 @@ I used Claude (Anthropic) throughout and ChatGPT (OpenAI) for a smaller part. Th
 
 **Interface**
 - Claude wrote `build_edition.py` (adapted from the week 9 script), `assets/style.css` and the JavaScript. Page-turning (my idea) uses StPageFlip (MIT).
-- More than 60 versions and about a dozen option sheets. Claude built the previews; I chose, rejected or asked for changes. My ideas include the letterpress-style title, the tick boxes for each layer and the black-and-white timeline symbols.
+- More than 60 versions and about a dozen option sheets. Claude built the previews; I chose, rejected or asked for changes. My ideas include, among others, the letterpress-style title, the tick boxes for each layer and the black-and-white timeline symbols.
 - Claude tested in a headless browser at laptop and phone width; I checked every page in my browser and on my phone.
 
 **Reflection**
