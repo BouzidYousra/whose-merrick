@@ -864,7 +864,7 @@ def page_lines(tree, letter):
             write(f'<abbr title="{title}">{html.escape("".join(abbr.itertext())) if abbr is not None else ""}</abbr>')
             write(tail)
             return
-        wrap = {'hi': ('<span class="cap">', '</span>') if el.get('rend') == 'initial' else ('<em>', '</em>'),
+        wrap = {'hi': ('<span class="cap">', '</span>') if el.get('rend') == 'initial' else ('<span class="sc">', '</span>') if el.get('rend') == 'smallcaps' else ('<em>', '</em>'),
                 'add': ('<ins title="Added later by hand">', '</ins>'),
                 'unclear': ('<span class="unclear" title="Unclear in the print">', '</span>')}.get(tag)
         inner_cls = cls
