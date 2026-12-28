@@ -599,7 +599,10 @@ def read(el, links_of, side):
         if tag == 'seg':
             return f'<span{attrs}>{inside()}{marks}</span>' + tail
         return f'<p{attrs}>{inside()}{marks}</p>' + tail
-    return inside() + tail      # hi, unclear, and anything else: its text
+    if tag == 'hi' and el.get('rend') in ('italic', 'smallcaps'):     # printed italics and small caps
+        tags = ('<em>', '</em>') if el.get('rend') == 'italic' else ('<span class="sc">', '</span>')
+        return tags[0] + inside() + tags[1] + tail
+    return inside() + tail      # unclear, the drop-cap initial, and anything else: its text
 
 
 def reading_text(tree, links_of, side):

@@ -443,11 +443,11 @@
 <lb n="3a" facs="#z_le_by"/>By
 <lb n="4" facs="#z_le_eSc_line_f64d5fab"/>Sir Frederick Treves, Bart.<note type="gloss">Bart.: short for Baronet, a hereditary title ranking below a baron.</note>
 <lb n="5" facs="#z_le_eSc_line_273309a1"/><choice><abbr>G.C.V.O.</abbr><expan>Knight Grand Cross of the Royal Victorian Order</expan></choice>, <choice><abbr>C.B.</abbr><expan>Companion of the Order of the Bath</expan></choice>, <choice><abbr>LL.D</abbr><expan>Doctor of Laws</expan></choice>.
-<lb n="6" facs="#z_le_eSc_line_b7d6c5b7"/>Serjeant-Surgeon<note type="gloss">Serjeant-Surgeon: the senior surgeon of the royal household.</note> to His Majesty the King.
-<lb n="7" facs="#z_le_eSc_line_62fddcac"/>Author of “The Other Side of the Lantern,” “The Cradle
+<lb n="6" facs="#z_le_eSc_line_b7d6c5b7"/><hi rend="italic">Serjeant-Surgeon<note type="gloss">Serjeant-Surgeon: the senior surgeon of the royal household.</note> to His Majesty the King.</hi>
+<lb n="7" facs="#z_le_eSc_line_62fddcac"/><hi rend="italic">Author of “The Other Side of the Lantern,” “The Cradle
 <lb n="8" facs="#z_le_eSc_line_e45b1f18"/>of the Deep,” “The Country of the Ring and the Book,”
 <lb n="9" facs="#z_le_eSc_line_855c9717"/>“Highways and Byways of Dorset,” “The Riviera of the
-<lb n="10" facs="#z_le_eSc_line_3372feff"/>Corniche Road,” “The Lake of Geneva,” etc. etc.
+<lb n="10" facs="#z_le_eSc_line_3372feff"/>Corniche Road,” “The Lake of Geneva,” etc. etc.</hi>
 <lb n="11" facs="#z_le_eSc_line_c1862e6d"/>CASSELL AND COMPANY, LTD
 <lb n="12" facs="#z_le_eSc_line_d804eb63"/>London, New York, Toronto and Melbourne
 <lb n="13" facs="#z_le_eSc_line_d5bb99a6"/>1923</fw>
@@ -652,7 +652,7 @@
 <lb n="205" facs="#z_07_eSc_line_6cc4865d"/>confused, not a little frightened and evidently
 <lb n="206" facs="#z_07_eSc_line_11cb1205"/>much cowed. Moreover, his speech was almost
 <lb n="207" facs="#z_07_eSc_line_7eac0274"/>unintelligible. The great bony mass that pro-
-<note place="foot" n="1"><lb n="208" facs="#z_07_eSc_line_28064272"/>¹ British Medical Journal, Dec., 1886, and April, 1890.</note>
+<note place="foot" n="1"><lb n="208" facs="#z_07_eSc_line_28064272"/>¹ <hi rend="italic">British Medical Journal</hi>, Dec., 1886, and April, 1890.</note>
 <pb n="8" facs="#memoir_p08"/>
 <fw type="pageNum" place="top-left"><lb n="209" facs="#z_08_eSc_line_39c0ba41"/>8</fw>
 <fw type="header" place="top-centre"><lb n="210" facs="#z_08_eSc_line_fb8c1683"/>The Elephant Man</fw>
@@ -728,7 +728,7 @@
 <lb n="304" facs="#z_16_eSc_line_8c7df004"/>and inhuman as this mother was, he spoke of her
 <lb n="305" facs="#z_16_eSc_line_54c7d6ee"/>with pride and even with reverence. Once,
 <lb n="306" facs="#z_16_eSc_line_67dbf3cc"/>when referring to his own appearance, he said:
-<lb n="307" facs="#z_16_eSc_line_5f11115e"/><seg ana="#reported">“It is very strange, for, you see, mother was so
+<lb n="307" facs="#z_16_eSc_line_5f11115e"/><seg ana="#reported">“It <hi rend="italic">is</hi> very strange, for, you see, mother was so
 <lb n="308" facs="#z_16_eSc_line_8a89fe50"/>beautiful.”</seg></seg></p>
 <p><lb n="309" facs="#z_16_eSc_line_0ac2b68e"/><seg xml:id="m-exhibit2" ana="#exhibition #gaze">The rest of Merrick’s life up to the time that
 <lb n="310" facs="#z_16_eSc_line_822e5f57"/>I met him at Liverpool Street Station was one
