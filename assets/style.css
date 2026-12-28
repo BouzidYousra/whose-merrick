@@ -682,3 +682,6 @@ nav{gap:.3rem .8rem;flex-wrap:nowrap}nav a{font-size:min(1.02rem,4.1vw);letter-s
 /* paragraphs indented in print (<p rend="indent">): Side by side indents the first line, Page by page its first line */
 .col p.indent{text-indent:1.6em}
 #docs .lines div.indent .ln{margin-right:1.4em}
+/* keyboard: a visible outline on everything reached with Tab (the menu on the black bar in paper colour) */
+header a:focus-visible{outline:1px dotted var(--paper);outline-offset:4px}
+main a:focus-visible,main button:focus-visible,.btn:focus-visible{outline:1px dotted var(--ink);outline-offset:3px}
