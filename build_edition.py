@@ -978,6 +978,9 @@ function render() {
   ln.querySelectorAll('[data-l]').forEach(x => {
     x.addEventListener('mouseenter', () => lite(x.dataset.l, true));
     x.addEventListener('mouseleave', () => lite(x.dataset.l, false));
+    x.tabIndex = 0;                                   // a click or Enter on a line takes the eye to its outline
+    x.addEventListener('click', e => { if (!e.target.closest('.ed, .slp')) toZone(x); });
+    x.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target === x) { e.preventDefault(); toZone(x); } });
   });
   const notes = document.getElementById('pnotes');
   notes.innerHTML = P.notes.map((n, i) => `<li id="note-${i + 1}" data-n="${i}"><a class="mk" href="#" data-n="${i}">${n.mark}</a> ${n.text}</li>`).join('');
@@ -996,6 +999,22 @@ function goLine(i) { const n = DOC.pages[cur].notes[i]; if (!n) return;
   const line = document.querySelector('#lines [data-l="' + n.line + '"]');
   if (line) { line.scrollIntoView({block: 'center', behavior: RM ? 'auto' : 'smooth'}); flash(line); }
   document.querySelectorAll('#book polygon[data-l="' + n.line + '"]').forEach(flash); }
+
+// a line -> its outline on the page: outlined, and scrolled into view (level with the line) if it is out of sight
+function toZone(line) {
+  const z = [...document.querySelectorAll('#book polygon[data-l="' + line.dataset.l + '"]')]
+    .find(p => { const r = p.getBoundingClientRect(); return r.width > 0 && r.height > 0; });
+  if (!z) return;
+  document.querySelectorAll('#book polygon.flash').forEach(p => p.classList.remove('flash'));
+  z.classList.add('flash');
+  const top = document.querySelector('header').getBoundingClientRect().bottom, vh = innerHeight, r = z.getBoundingClientRect();
+  if (r.top >= top && r.bottom <= vh) return;
+  const how = RM ? 'auto' : 'smooth', zc = (r.top + r.bottom) / 2;
+  let dy = zc - (top + vh) / 2;
+  dy = Math.max(-scrollY, Math.min(dy, document.documentElement.scrollHeight - vh - scrollY));
+  scrollBy({top: dy, behavior: how});
+  if (innerWidth > 620) { const lr = line.getBoundingClientRect(); tcol.scrollBy({top: (lr.top + lr.bottom) / 2 - zc, behavior: how}); }
+}
 
 function turn(j) {
   if (j < 0 || j >= DOC.pages.length || j === cur) return;
