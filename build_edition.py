@@ -924,15 +924,13 @@ def book_page(tree, letter, letters):
   <h2>Page by page</h2>
   <p class="question">Each account can also be read on its own, page by page: the pamphlet in Merrick's voice, or the memoir in Treves's.</p>
   <div class="doctabs">{tabs}</div>
-  <p class="srcline">{SOURCES.get(letter, '')}</p>
+  <p class="srcline">{SOURCES.get(letter, '')} <a class="teilink" href="../tei/{letter}.xml" download><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg>TEI (XML)</a></p>
   <div class="docs">
     <div>
-      <div class="magrow"><button class="mag" id="mag" aria-pressed="false" aria-label="Magnify the page" title="Magnify the page"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="10" cy="9.5" r="6.2"/><circle cx="10" cy="9.5" r="4.9" stroke-width=".7"/><path d="M14.4 13.9l1.6 1.6"/><path d="M15.6 15.1l1.1-1.1 4.4 4.4a1.3 1.3 0 0 1 0 1.8l-.4.4a1.3 1.3 0 0 1-1.8 0l-4.4-4.4z" fill="currentColor"/></svg></button></div>
-      <div class="bookwrap"><div id="book"></div></div>
+      <div class="bookwrap"><div id="book"></div><button class="mag" id="mag" aria-pressed="false" aria-label="Magnify the page" title="Magnify the page"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.8"/><path d="M15 15l4.5 4.5"/></svg></button></div>
       <div class="leaf"><button id="prev" aria-label="Previous page">‹</button><span id="plabel"></span><button id="next" aria-label="Next page">›</button></div>
     </div>
-    <div><div class="teirow"><a href="../tei/{letter}.xml" download><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg>Download the TEI (XML)</a></div>
-    <div class="tcol" id="tcol"><div class="lines" id="lines"></div><ol class="pnotes" id="pnotes"></ol></div></div>
+    <div class="tcol" id="tcol"><div class="lines" id="lines"></div><ol class="pnotes" id="pnotes"></ol></div>
   </div>
   <div class="thumbs" id="thumbs"></div>
   <details class="allnotes"><summary>All notes <span id="allcount"></span></summary><ol id="allnotes"></ol></details>
@@ -998,6 +996,7 @@ function render() {
   document.querySelectorAll('#thumbs figure').forEach((f, i) => f.classList.toggle('on', i === cur));
   document.getElementById('prev').disabled = cur === 0;
   document.getElementById('next').disabled = cur === DOC.pages.length - 1;
+  alignStart();
   history.replaceState(null, '', '#page=' + encodeURIComponent(P.short));
 }
 // a mark in a line -> its note; a note -> the line it belongs to (in the text and on the page)
@@ -1086,9 +1085,19 @@ document.getElementById('thumbs').innerHTML = DOC.pages.map((p, i) => `<figure d
 document.querySelectorAll('#thumbs figure').forEach(f => f.onclick = () => turn(+f.dataset.p));
 document.addEventListener('keydown', e => { if (e.target.closest('input, select, textarea')) return;
   if (e.key === 'ArrowRight') turn(cur + 1); if (e.key === 'ArrowLeft') turn(cur - 1); });
+// the transcription starts level with the first written line on the scan (laptops only): its zone says how far down it is
+function alignStart() {
+  const ln = document.getElementById('lines'); ln.style.paddingTop = '';
+  if (innerWidth <= 620) return;
+  const P = DOC.pages[cur], first = P.lines.find(l => l.facs), z = first && P.zones.find(z => z.id === first.facs);
+  const fit = [...document.querySelectorAll('#book .fit')].find(f => f.getBoundingClientRect().width > 0);
+  if (!z || !fit) return;
+  const top = Math.min(...z.points.split(' ').map(pt => +pt.split(',')[1])) / P.h, r = fit.getBoundingClientRect();
+  ln.style.paddingTop = Math.max(0, r.top + top * r.height - ln.getBoundingClientRect().top - 4) + 'px';
+}
 // the transcription is as tall as the page beside it, and scrolls inside
 const tcol = document.getElementById('tcol');
-const fitHeight = () => { const h = host.getBoundingClientRect().height; if (h > 100 && innerWidth > 620) tcol.style.height = h + 'px'; else tcol.style.height = ''; };
+const fitHeight = () => { const h = host.getBoundingClientRect().height; if (h > 100 && innerWidth > 620) tcol.style.height = h + 'px'; else tcol.style.height = ''; alignStart(); };
 new ResizeObserver(fitHeight).observe(host);
 addEventListener('resize', fitHeight);
 render();
