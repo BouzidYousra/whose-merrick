@@ -1,27 +1,65 @@
 # Whose Merrick? Two accounts of one life, 1862–1884
 
-<!-- What the edition is, who made it, for which course and university -->
+A digital edition that sets two accounts of Joseph Carey Merrick's life side by side: the pamphlet sold at his exhibition in 1884, told in the first person, and the first chapter of the surgeon Frederick Treves's memoir (1923). It asks whose voice tells the life, and what each teller leaves out.
 
-## Edition
+Edited by Yousra Bouzid, final project for Text as Data (Prof. Mike Kestemont and Dr. Sofie Moors), MA in Digital Text Analysis, University of Antwerp, 2026–2027.
 
-<!-- Link to the online edition (add after GitHub Pages is live) -->
+**Read the edition:** [link after GitHub Pages is live]
 
-## Folders
+## What is in this repository
 
-<!-- One line per folder: scripts/, sources/, transcription/, tei/, reflection/ -->
+| Folder or file | What it holds |
+|---|---|
+| `sources/` | Page images of both texts (`pages/`), cropped or rendered from the scans |
+| `transcription/` | PAGE XML exported from eScriptorium: the pamphlet by hand, the memoir HTR output (`_htr`) and its correction (see `transcription/README.txt`) |
+| `tei/` | The TEI of both texts (`pamphlet.xml`, `memoir.xml`) and the links between them (`links.xml`) |
+| `scripts/` | Notebooks: crop the pamphlet scans, render the memoir pages, prepare the eScriptorium import, PAGE to TEI, CER and WER |
+| `build_edition.py`, `assets/` | The script that builds the website from the TEI, and its stylesheet and JavaScript |
+| `edition/` | The generated website. Never edited by hand: rebuild it instead |
+| `reflection/` | The reflection, in LaTeX (DTA template) |
+| `ai-use.md` | How AI was used, and how its output was checked |
+
+## Pipeline
+
+| Step | Tool | Result |
+|---|---|---|
+| 1. Images | `scripts/crop_pamphlet.ipynb`, `scripts/extract_memoir.ipynb` | `sources/*/pages/` |
+| 2. Segment and transcribe | eScriptorium; pamphlet by hand, memoir with the McCATMuS model, then corrected | `transcription/` |
+| 3. Measure the model | `scripts/cer.ipynb` | Pamphlet text pages CER 1.9 %; memoir CER 1.1 % |
+| 4. Convert to TEI | `scripts/page_to_tei.ipynb` | `tei/*.xml` (then encoded by hand) |
+| 5. Annotate | by hand in the TEI | themes, voice, words explained, `tei/links.xml` |
+| 6. Build the site | `python build_edition.py` | `edition/` |
 
 ## How to run
 
-<!-- conda env create -f environment.yml / conda activate whose-merrick / which notebooks, in what order -->
+In the Anaconda Prompt, from the repository folder:
+
+```
+conda env create -f environment.yml
+conda activate whose-merrick
+python build_edition.py
+```
+
+Then open `edition/index.html` in a browser. The notebooks in `scripts/` run in the same environment.
 
 ## Sources
 
-<!-- Pamphlet: BL shelfmark + QMUL facsimile credit. Memoir: Treves 1923, Internet Archive -->
+| | Text | Facsimiles |
+|---|---|---|
+| Pamphlet | *The Life and Adventures of Joseph Carey Merrick* (Leicester, 1884) | Queen Mary University of London Library Services, WZ308.E1 MER, a facsimile of the British Library copy (1878.d.12.(50.)) |
+| Memoir | Frederick Treves, *The Elephant Man and Other Reminiscences* (London: Cassell, 1923), chapter 1, pp. 1–17 with passages omitted | Internet Archive |
 
 ## Licence
 
-<!-- Code MIT (see LICENSE); transcriptions, TEI, links, notes CC BY 4.0; texts public domain; facsimiles under holders' terms -->
+| What | Licence |
+|---|---|
+| Both texts | Public domain |
+| Pamphlet facsimiles | Copyright expired; reproduced with permission and credit, Queen Mary University of London Library Services (WZ308.E1 MER) |
+| Memoir facsimiles | Public domain; scan by the Internet Archive from a University of Toronto copy |
+| Transcriptions, TEI encoding, links and notes | CC BY 4.0 |
+| Code | MIT (see `LICENSE`) |
+| Fonts and libraries | IM Fell English and Newsreader (SIL Open Font License), StPageFlip (MIT) |
 
 ## How to cite
 
-<!-- Point to CITATION.cff; DOI badge after Zenodo -->
+See `CITATION.cff`. DOI to follow after the Zenodo deposit.
