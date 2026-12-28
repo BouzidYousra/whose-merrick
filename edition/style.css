@@ -82,7 +82,7 @@ figcaption b{display:block;color:var(--ink);font-weight:400;font-variant:small-c
 .note.show{display:block}
 .note .rel{font-variant:small-caps;letter-spacing:.06em}
 .endnote{color:var(--muted);font-style:italic;border-top:1px solid var(--rule);padding-top:.7rem;margin-top:1.4rem}
-.note .x{float:right;cursor:pointer;color:var(--muted)}
+.note .x{float:right;cursor:pointer;color:var(--ink);font-weight:700}
 .ed{color:var(--muted);cursor:pointer;font-size:.75rem;margin-left:.15rem;font-style:normal}
 .ed:hover{color:var(--ink)}
 .share{font-size:.85rem;color:var(--muted);margin-top:.6rem}
@@ -552,7 +552,7 @@ mark { background: #f6d8c8; padding: 0 0.1rem; }
 #sbs[data-f] .key .kf{opacity:.45}
 #sbs[data-f] .key .kf.on{opacity:1;color:var(--ink);border-bottom-color:var(--ink)}
 .col p.sc{text-align:center}
-abbr{text-decoration:none}
+abbr{text-decoration:none}abbr[data-full]{text-decoration:underline dotted var(--rule)}
 .lk{color:var(--muted);font-size:.65rem;margin-left:.1rem;font-family:Georgia,serif;cursor:pointer}
 .links-on .lk{font-weight:bold}
 .links-on .lk[data-rel="convergence"]{color:var(--conv)}
@@ -627,7 +627,7 @@ abbr{text-decoration:none}
 #sbs .ed{color:var(--ink);font-size:.95rem;line-height:0;margin-left:.08rem;font-family:Georgia,serif}
 #sbs .ed:hover{color:var(--muted)}
 .gw{position:relative;cursor:pointer}
-.gw:hover::after{content:attr(data-tip);position:absolute;left:0;top:1.8em;width:19rem;z-index:30;background:var(--paper);border:1px solid var(--rule);padding:.5rem .7rem;font:.85rem/1.45 "Newsreader",Georgia,serif;color:var(--ink);box-shadow:0 3px 12px rgba(0,0,0,.12);text-align:left;text-indent:0;font-style:normal;font-variant:normal;letter-spacing:0;white-space:normal}
+.gtip{display:none;position:fixed;width:19rem;z-index:60;pointer-events:none;background:var(--paper);border:1px solid var(--rule);padding:.5rem .7rem;font:.85rem/1.45 "Newsreader",Georgia,serif;color:var(--ink);box-shadow:0 3px 12px rgba(0,0,0,.12);text-align:left;text-indent:0;font-style:normal;font-variant:normal;letter-spacing:0;white-space:normal}
 .gw{padding:0 .2em;background:linear-gradient(#1a1a1a,#1a1a1a) left top/.36em 1.6px no-repeat,linear-gradient(#1a1a1a,#1a1a1a) left top/1.6px .36em no-repeat,linear-gradient(#1a1a1a,#1a1a1a) right bottom/.36em 1.6px no-repeat,linear-gradient(#1a1a1a,#1a1a1a) right bottom/1.6px .36em no-repeat} .gw:hover{background-color:#e6e4dc}
 /* the transcription column: as tall as the page, scrolling inside */
 #docs .tcol{overflow-y:auto;padding-right:.6rem}

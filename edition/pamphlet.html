@@ -88,7 +88,7 @@ function render() {
     x.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target === x) { e.preventDefault(); toZone(x); } });
   });
   const notes = document.getElementById('pnotes');
-  notes.innerHTML = P.notes.map((n, i) => `<li id="note-${i + 1}" data-n="${i}"><a class="mk" href="#" data-n="${i}">${n.mark}</a> ${n.text}</li>`).join('');
+  notes.innerHTML = P.notes.map((n, i) => `<li id="note-${i + 1}" data-n="${i}"><a class="mk" href="#" data-n="${i}">${n.mark}</a> ${n.text.replace(/^([^:]+):/, '<b>$1</b>:')}</li>`).join('');
   ln.querySelectorAll('.ed').forEach(a => a.addEventListener('click', e => { e.preventDefault(); goNote(+a.dataset.note); }));
   notes.querySelectorAll('li').forEach(li => li.addEventListener('click', e => { e.preventDefault(); goLine(+li.dataset.n); }));
   document.querySelectorAll('#thumbs figure').forEach((f, i) => f.classList.toggle('on', i === cur));
@@ -151,7 +151,7 @@ function goLine(i) { const n = DOC.pages[cur].notes[i]; if (!n) return;
     T.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + 'px';
     T.style.top = (r.top - T.offsetHeight - 6) + 'px'; };
   const hide = () => { T.style.display = 'none'; };
-  const ab = e => e.target.closest && e.target.closest('#lines abbr[data-full]');
+  const ab = e => e.target.closest && e.target.closest('abbr[data-full]');
   document.addEventListener('mouseover', e => { const a = ab(e); a ? show(a) : hide(); });
   document.addEventListener('focusin', e => { const a = ab(e); a ? show(a) : hide(); });
   document.addEventListener('focusout', hide); addEventListener('scroll', hide, true);

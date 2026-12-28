@@ -575,7 +575,7 @@ def read(el, links_of, side):
         return tail
     if tag == 'choice':
         abbr, expan = el.find('tei:abbr', NS), el.find('tei:expan', NS)
-        return (f'<abbr title="{html.escape("".join(expan.itertext()), quote=True)}">'
+        return (f'<abbr data-full="{html.escape("".join(expan.itertext()), quote=True)}" tabindex="0">'
                 f'{html.escape("".join(abbr.itertext()))}</abbr>' + tail)
     if tag == 'note':
         return ed_mark(el, el.get('n') or '†') + tail
@@ -694,7 +694,9 @@ document.querySelectorAll('.lk').forEach(s => s.addEventListener('click', e => {
 document.querySelectorAll('.ed').forEach(d => d.addEventListener('click', e => {
   e.stopPropagation(); clear();
   const r = document.getElementById('noteRel'); r.textContent = d.dataset.label; r.dataset.rel = '';
-  document.getElementById('noteTxt').textContent = d.dataset.note;
+  const nt = document.getElementById('noteTxt'), c = d.dataset.note.indexOf(':');
+  if (d.dataset.label === 'Word explained' && c > 0) { nt.textContent = ''; const b = document.createElement('b'); b.textContent = d.dataset.note.slice(0, c);
+    nt.append(b, d.dataset.note.slice(c)); } else nt.textContent = d.dataset.note;
   document.getElementById('noteTheme').textContent = ''; note.classList.add('show');
 }));
 // 3. Themes: a tag after every passage, and a menu that shows only one theme
@@ -719,6 +721,7 @@ document.querySelectorAll('#colT .pg').forEach(p => { p.title = 'See this page o
   p.addEventListener('click', () => { location.href = 'memoir.html#page=' + encodeURIComponent(p.textContent.trim()); }); });
 // a word explained: the word before the mark (the gloss starts with it, "pedlar's license: ...") is marked too,
 // shows the start of the note when you point at it, and opens the card when you click it
+{ const G = document.createElement('div'); G.id = 'gtip'; G.className = 'gtip'; G.setAttribute('aria-hidden', 'true'); document.body.append(G); }
 document.querySelectorAll('.ed[data-label="Word explained"]').forEach(m => {
   const term = (m.dataset.note.split(':')[0] || '').trim(), prev = m.previousSibling;
   if (!term || !prev || prev.nodeType !== 3) return;
@@ -728,10 +731,26 @@ document.querySelectorAll('.ed[data-label="Word explained"]').forEach(m => {
   const start = end - term.length;
   if (start < 0 || t.slice(start, end) !== term) return;
   const w = document.createElement('span'); w.className = 'gw'; w.textContent = t.slice(start, end);
-  w.dataset.tip = m.dataset.note.length > 90 ? m.dataset.note.slice(0, 88).trimEnd() + '…' : m.dataset.note;
+  const tip = m.dataset.note.length > 90 ? m.dataset.note.slice(0, 88).trimEnd() + '…' : m.dataset.note;
+  w.addEventListener('mouseenter', () => { const G = document.getElementById('gtip'), b = document.createElement('b'); b.textContent = term;
+    G.replaceChildren(b, tip.slice(term.length)); G.style.display = 'block';           // on the page body, so no column cuts it off
+    const r = w.getClientRects()[0]; G.style.left = Math.max(8, Math.min(innerWidth - G.offsetWidth - 8, r.left)) + 'px'; G.style.top = (r.bottom + 6) + 'px'; });
+  w.addEventListener('mouseleave', () => { document.getElementById('gtip').style.display = 'none'; });
   prev.textContent = t.slice(0, start); prev.after(w, document.createTextNode(t.slice(end)));
   w.addEventListener('click', e => { e.stopPropagation(); m.click(); });
 });
+// abbreviations: the full form in a small card while the mouse is over the word (or it has keyboard focus)
+(() => { const T = document.createElement('div'); T.className = 'abtip'; T.setAttribute('role', 'tooltip'); document.body.append(T);
+  const show = a => { T.textContent = a.dataset.full; T.style.display = 'block';
+    const r = a.getBoundingClientRect(), w = T.offsetWidth;
+    T.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + 'px';
+    T.style.top = (r.top - T.offsetHeight - 6) + 'px'; };
+  const hide = () => { T.style.display = 'none'; };
+  const ab = e => e.target.closest && e.target.closest('abbr[data-full]');
+  document.addEventListener('mouseover', e => { const a = ab(e); a ? show(a) : hide(); });
+  document.addEventListener('focusin', e => { const a = ab(e); a ? show(a) : hide(); });
+  document.addEventListener('focusout', hide); addEventListener('scroll', hide, true);
+})();
 // sidebyside.html#L3 (from the timeline): switch on Links and open link 3
 if (/^#L\d+$/.test(location.hash)) {
   const tg = document.getElementById('tgLinks');
@@ -990,7 +1009,7 @@ function render() {
     x.addEventListener('keydown', e => { if (e.key === 'Enter' && e.target === x) { e.preventDefault(); toZone(x); } });
   });
   const notes = document.getElementById('pnotes');
-  notes.innerHTML = P.notes.map((n, i) => `<li id="note-${i + 1}" data-n="${i}"><a class="mk" href="#" data-n="${i}">${n.mark}</a> ${n.text}</li>`).join('');
+  notes.innerHTML = P.notes.map((n, i) => `<li id="note-${i + 1}" data-n="${i}"><a class="mk" href="#" data-n="${i}">${n.mark}</a> ${n.text.replace(/^([^:]+):/, '<b>$1</b>:')}</li>`).join('');
   ln.querySelectorAll('.ed').forEach(a => a.addEventListener('click', e => { e.preventDefault(); goNote(+a.dataset.note); }));
   notes.querySelectorAll('li').forEach(li => li.addEventListener('click', e => { e.preventDefault(); goLine(+li.dataset.n); }));
   document.querySelectorAll('#thumbs figure').forEach((f, i) => f.classList.toggle('on', i === cur));
@@ -1053,7 +1072,7 @@ function goLine(i) { const n = DOC.pages[cur].notes[i]; if (!n) return;
     T.style.left = Math.max(8, Math.min(innerWidth - w - 8, r.left + r.width / 2 - w / 2)) + 'px';
     T.style.top = (r.top - T.offsetHeight - 6) + 'px'; };
   const hide = () => { T.style.display = 'none'; };
-  const ab = e => e.target.closest && e.target.closest('#lines abbr[data-full]');
+  const ab = e => e.target.closest && e.target.closest('abbr[data-full]');
   document.addEventListener('mouseover', e => { const a = ab(e); a ? show(a) : hide(); });
   document.addEventListener('focusin', e => { const a = ab(e); a ? show(a) : hide(); });
   document.addEventListener('focusout', hide); addEventListener('scroll', hide, true);
