@@ -4,7 +4,7 @@ A digital edition that sets two accounts of Joseph Carey Merrick's life side by 
 
 Edited by Yousra Bouzid, final project for Text as Data (Prof. Mike Kestemont and Dr. Sofie Moors), MA in Digital Text Analysis, University of Antwerp, 2026–2027.
 
-**Read the edition:** [link after GitHub Pages is live]
+**Read the edition:** https://bouzidyousra.github.io/whose-merrick/edition/
 
 ## What is in this repository
 
