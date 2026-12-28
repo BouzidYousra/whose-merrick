@@ -29,7 +29,7 @@
   <p class="srcline">The pamphlet: <i>The Life and Adventures of Joseph Carey Merrick</i> (Leicester, 1884), 8 pages. British Library copy, photographed from the facsimile held by Queen Mary University of London (200 dpi). Point at a line to find it on the page. <a class="teilink" href="../tei/pamphlet.xml" download><svg viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M12 4v11M7 10.5l5 5 5-5M5 19.5h14"/></svg>TEI (XML)</a></p>
   <div class="docs">
     <div>
-      <div class="bookwrap"><div id="book"></div><button class="mag" id="mag" aria-pressed="false" aria-label="Magnify the page" title="Magnify the page"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.8"/><path d="M15 15l4.5 4.5"/></svg></button></div>
+      <div class="bookwrap"><div id="book"></div><button class="mag" id="mag" aria-pressed="false" aria-label="Magnify the scan"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="5.8"/><path d="M15 15l4.5 4.5"/></svg></button><span class="magtip" id="magtip" aria-hidden="true">Magnify the scan</span></div>
       <div class="leaf"><button id="prev" aria-label="Previous page">‹</button><span id="plabel"></span><button id="next" aria-label="Next page">›</button></div>
     </div>
     <div class="tcol" id="tcol"><div class="lines" id="lines"></div><ol class="pnotes" id="pnotes"></ol></div>
@@ -125,7 +125,12 @@ function goLine(i) { const n = DOC.pages[cur].notes[i]; if (!n) return;
 (() => { const b = document.getElementById('mag'); if (!b) return;
   const L = document.createElement('div'); L.className = 'loupe'; document.body.append(L); const Z = 2.6, R = 95;
   b.addEventListener('click', () => { const on = b.getAttribute('aria-pressed') !== 'true';
-    b.setAttribute('aria-pressed', on); document.body.classList.toggle('magnify', on); if (!on) L.style.display = 'none'; });
+    b.setAttribute('aria-pressed', on); document.body.classList.toggle('magnify', on); if (!on) L.style.display = 'none';
+    document.getElementById('magtip').textContent = on ? 'Stop magnifying' : 'Magnify the scan'; });
+  // a click anywhere off the page (and off the button) turns Magnify off
+  document.addEventListener('click', e => { if (b.getAttribute('aria-pressed') === 'true' && !(e.target.closest && (e.target.closest('#book') || e.target.closest('#mag')))) b.click(); });
+  // pointing at the lens button never curls the page corner under it
+  ['mousemove', 'mousedown', 'touchstart'].forEach(t => window.addEventListener(t, e => { if (e.target.closest && e.target.closest('#mag')) e.stopPropagation(); }, true));
   // while Magnify is on, the page does not curl or turn under the mouse: its events stop here, before the page-flip script sees them
   const onBook = e => document.body.classList.contains('magnify') && e.target.closest && e.target.closest('#book');
   ['mousedown', 'touchstart'].forEach(t => window.addEventListener(t, e => { if (onBook(e)) e.stopPropagation(); }, true));
