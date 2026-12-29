@@ -579,6 +579,9 @@ abbr{text-decoration:none}abbr[data-full]{text-decoration:underline dotted var(-
 .note .rel[data-rel="contradiction"]{color:var(--contra)} .note .rel[data-rel="silence"]{color:var(--sil)}
 @media (max-width:760px){.witness{grid-template-columns:1fr}}
 .col p.share{text-align:left;hyphens:manual}
+.about p.share,.abp p.share{text-align:left;hyphens:manual} /* citation line: left-aligned, long links would stretch it */
+.about p.citehead,.abp p.citehead{font-variant:small-caps;letter-spacing:.07em;color:var(--muted);margin:1rem 0 .1rem;text-align:left} /* How to cite label, on its own line */
+.about p.citehead+p.share,.abp p.citehead+p.share{margin-top:0}
 .facs{cursor:default}
 .facs img{max-width:none;width:100%;margin:0;box-shadow:none;transform:none!important}
 .facs figcaption{margin-top:.3rem}
