@@ -35,8 +35,60 @@
 \NewCommandCopy{\endcnumdef}{\endnumdef}
 \let\numdef\relax \let\endnumdef\relax
 
+% readable size and width (the template's journal layout is 10pt on a narrow block)
+\usepackage[a4paper,top=2.8cm,bottom=2.8cm,left=2.7cm,right=2.7cm,headsep=0.8cm,footskip=1.2cm]{geometry}
+\addtolength{\oddsidemargin}{17.5pt}\setlength{\evensidemargin}{\oddsidemargin}% centred, same on left and right pages
+\makeatletter
+\renewcommand\normalsize{\@setfontsize\normalsize{12}{19}\abovedisplayskip 10pt\belowdisplayskip 10pt}
+\renewcommand\small{\@setfontsize\small{11}{14}}
+\renewcommand\footnotesize{\@setfontsize\footnotesize{10}{13.5}}
+\makeatother
+\normalsize
 \usepackage{graphicx}
-\usepackage{xcolor}
+\usepackage[table]{xcolor}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage[section]{placeins}
+\usepackage{indentfirst}
+\usepackage{float}
+\usepackage{longtable}
+\usepackage{tablefootnote}
+\AtBeginDocument{\setlength{\parskip}{7pt plus 1pt}}% space between paragraphs
+\raggedbottom % keep paragraph gaps even when a page ends early
+\makeatletter\let\keepfntext\@makefntext\let\keepfnrule\footnoterule\makeatother\usepackage[bottom]{footmisc}\makeatletter\let\@makefntext\keepfntext\let\footnoterule\keepfnrule\makeatother% footnotes always at the foot of the page
+\hyphenpenalty=10000 \exhyphenpenalty=10000 \emergencystretch=3em % no words split across lines
+\setlength{\intextsep}{10pt plus 2pt minus 2pt}
+\usepackage{fontspec}
+\setmainfont{TeX Gyre Pagella}
+\setsansfont{TeX Gyre Heros}
+% menu font of the edition (IM Fell English SC, SIL Open Font License, in fonts/)
+\newfontfamily\uifont{IMFeENsc28P.ttf}[Path=fonts/,LetterSpace=4]
+\newcommand{\ui}[1]{{\uifont #1}}
+% link types in their edition colours (assets/style.css)
+\definecolor{conv}{HTML}{4F6B4A}
+\definecolor{div}{HTML}{4A6A8A}
+\definecolor{contra}{HTML}{8B2E24}
+\definecolor{sil}{HTML}{7D7D7D}
+\definecolor{empty}{HTML}{EEEEEE}
+\newcommand{\conv}[1]{\textcolor{conv}{\ui{#1}}}
+\newcommand{\diver}[1]{\textcolor{div}{\ui{#1}}}
+\newcommand{\contra}[1]{\textcolor{contra}{\ui{#1}}}
+\newcommand{\sil}[1]{\textcolor{sil}{\ui{#1}}}
+% Arabic, right to left
+\TeXXeTstate=1
+\newfontfamily\arabicfont{Amiri-Regular.ttf}[Path=fonts/,Script=Arabic]
+\newcommand{\arab}[1]{{\arabicfont\beginR #1\endR}}
+% table captions: no heavy full-width rule above them (template default)
+\makeatletter
+\def\@maketablecaption#1#2{\vskip6pt{\tablecaptionnumfont#1\par}{\tablecaptionfont#2\vphantom{y}\par}}
+\g@addto@macro\ps@headings{\def\@oddfoot{\hfill\folio\hfill}\let\@evenfoot\@oddfoot\let\@evenhead\@oddhead}\g@addto@macro\ps@pageonly{\def\@oddfoot{\hfill\folio\hfill}\let\@evenfoot\@oddfoot}\pagestyle{headings}% page numbers centred, same header on every page
+\renewcommand\section{\@startsection{section}{1}{\z@}{-12pt \@plus -2pt}{0.1pt}{\def\@afterhead{}\sectionfont}}% gap under section titles = gap between paragraphs
+\def\figcaptionfont{\footnotesize\raggedright}\def\figcaptionnumfont{\footnotesize\bfseries}\def\tablecaptionfont{\footnotesize\raggedright}\def\tablecaptionnumfont{\footnotesize\bfseries}% smaller figure and table captions
+\def\LT@makecaption#1#2#3{\LT@mcol\LT@cols{@{}l@{}}{\parbox{\linewidth}{\normalsize\vskip6pt{\tablecaptionnumfont#2\par}{\tablecaptionfont#3\vphantom{y}\par}}}}% Table 2 caption like Table 1
+\makeatother
+% references heading spaced like the section headings
+\renewcommand{\bibsection}{\section*{References}}
+\setlength{\bibsep}{8pt}% space between references
 \usepackage{hyperref}
 
 \definecolor{darkblue}{rgb}{0, 0, 0.5}
@@ -47,7 +99,7 @@
 \let\emptyset\varnothing
 
 
-\title{Whose Merrick? Two accounts of one life, 1862--1884}
+\title{Whose Merrick? Two Accounts of One Life}
 \author{Yousra Bouzid \\ University of Antwerp}
 
 \runningauthor{Bouzid}
@@ -60,25 +112,143 @@
 \include{plagiarism_statement}
 \include{generative_ai_statement}
 
-\maketitle % print the title and author information on the document
+{\makeatletter
+\g@addto@macro\titlefont{\centering}\g@addto@macro\authorfont{\centering}% centre the title block
+\def\@maketitle{\cleardoublepage\thispagestyle{titlepage}\parindent\z@\vspace*{-24pt}{\titlefont\@title\vphantom{y}\par}\vskip 16pt\printauthors{\authorfont\@authors\par}\par\addvspace{14pt}}% smaller gaps around the title block
+\makeatother
+\maketitle} % print the title and author information on the document
 
 % Adding page numbers to the document
 % \pagenumbering{style}
 % Possible styles: arabic (1,2,3), roman (i, ii, iii), Roman (I, II, III), alph (a, b, c), Alph (A, B, C)
 \pagenumbering{arabic}
 
-\section{The object} \label{sec:object}
+\section{The Object and Why It Matters}\label{sec:object}
 
-\section{The argument} \label{sec:argument}
+When the topic of digital editions was introduced in class, I immediately knew what I wanted mine to be about: shedding light on someone whose story is already widely documented but often misinterpreted. Joseph Merrick is frequently remembered through the medical photographs and stories produced by those who observed, exhibited or wrote about him. Even the epithet by which he’s known, “the Elephant Man”, places his physical appearance before anything else. I wanted my edition to look beyond that familiar image, and in a way, I saw it as a tribute to him, and to all the marginalized people whose lives are told through others’ perspectives.
 
-\section{Digital, not digitised} \label{sec:digital}
+My edition sets two accounts of his life side by side: \emph{The Life and Adventures of Joseph Carey Merrick} (1884), a short pamphlet sold at his exhibition and written in his name, and Treves’s retrospective memoir: \emph{The Elephant Man and Other Reminiscences} (1923). To keep the comparison focused, I limited it to the period leading up to Treves and Merrick’s first meeting. That gave me a shared timeline to work with, while letting each text tell its own version of those years.
 
-\section{Method} \label{sec:method}
+What I didn’t expect was how much the pamphlet would change my question. When the scan from QMUL arrived,\footnote{Scanned by Queen Mary University of London (QMUL) Library Services from their facsimile of the British Library copy (1878.d.12.(50.)); QMUL classmark WZ308.E1 MER.} the first thing I saw was the cover: Merrick as “Half a Man \& Half an Elephant”. Turning the page, I found the heading “Autobiography”. The same pamphlet sold him as a freak on the outside and claimed to be his own words on the inside. That contrast became the question my edition asks: whose voice are we hearing? Checking my hand transcription against the scan, I found that the online version on the \href{https://publicdomainreview.org/pd-texts/the-autobiography-of-joseph-carey-merrick-1884}{Public Domain Review} leaves out the closing verse, which asks to measure him by his mind rather than his body.\footnote{It ends: “I would be measured by the soul, / The mind’s the standard of the man.” The online text also omits the cover, the advertisement and the printer’s page.} The pamphlet makes a spectacle of his body, yet the one thing missing online was his final request.
 
-\section{Rights} \label{sec:rights}
+\pagebreak % keep this paragraph whole on one page
+Treves’s first encounter with Merrick was hardly different: he also came across him as something on display, in an empty shop on the Mile End Road, where the showman charged a shilling for a private viewing. This scene sets the stage for the second account in my edition, taken from the opening chapter of Treves’s memoir. I transcribed the title page and pages 1-9 and 15-17\footnote{Pages 10-14 move on to 1886, beyond my scope.} from the \href{https://archive.org/details/elephantmanother00trevuoft}{Internet Archive} scan of the 1923 Cassell edition. The memoir was much more widely circulated than the pamphlet, but the scan still carries traces of its past, including a faint library stamp on the title page.
 
-\section{Use of AI} \label{sec:ai}
+\section{The Argument}\label{sec:argument}
+
+I soon realised that neither account gives us Merrick’s words directly; each one shapes him in its own way. The pamphlet speaks as “I” and calls itself his autobiography, but it was sold at his exhibition, and a showman may well have had a hand in it. Treves writes as a surgeon looking back almost 40 years later, and Merrick only speaks in his account when Treves chooses to quote him. With guidance from Prof. Kestemont and Dr. Moors who suggested setting the memoir’s opening chapter against another source, the project became a comparison rather than a search for the true account.
+
+That uncertainty about Merrick’s voice changed how I present the texts, and that’s how I made a \ui{Voice} layer that separates the pamphlet’s first person by Merrick from his words and thoughts reported by Treves, and everyone else. I went back and forth on what to call the pamphlet’s voice, and ended up with “In his voice” rather than “In his words”, simply because I can show that the text speaks as Merrick, but I can’t prove he wrote every sentence.
+
+I also wanted readers to see how the two accounts relate to one another, rather than simply read them as separate documents. For that, I created 21 links across 12 shared themes: seven \contra{contradictions}, four \diver{divergences}, four \conv{convergences} and six \sil{silences}.\footnote{\contra{Contradiction}: both cannot be true, about facts (\contra{factual}) or portrayal (\contra{representational}); \diver{divergence}: same event, different focus; \conv{convergence}: same event, same picture; \sil{silence}: told in one account only.} Peer review helped too. After discussing some of the examples with my classmate Mahar Musleh, I realised that not all contradictions worked the same way, and she suggested splitting them into subtypes. That’s how the \contra{factual} and \contra{representational} labels were born.
+
+\pagebreak % keep this paragraph whole on one page
+What surprised me most was where the two accounts actually disagree. It isn’t really about his body, which is where they agree most. It’s about what he did and who was there for him. In the pamphlet, Merrick \emph{gets things done}: he works, earns his own living and decides to be exhibited; in Treves, things simply \emph{happen to him}, e.g., he’s “taken about the country” and “dragged from town to town”. The pamphlet names the people who were kind to him, while Treves insists \emph{no one ever was}, which conveniently makes Treves the first. Even places follow suit: the pamphlet roots him in named Leicester streets, while Treves is vague.\footnote{E.g., his job at a cigar factory and his pedlar’s licence; his uncle, “the best friend I had in those days”; Lee Street against “in or about Leicester”.} The pamphlet’s happy ending might just be there to sell copies, but the difference is hard to miss: in one, Merrick has a life of his own and people around him; in the other, he has neither.
+
+I considered making the edition critical, checking each account against outside records, but that would’ve answered a different question: who is right, rather than whose voice we are hearing. Few independent records of his early life survive anyway, and a diplomatic edition fits my argument better. The only outside fact I use is his birth year. My title follows the registered 1862, but I didn’t want to quietly correct the pamphlet, so 1860 stays wherever it appears. I also kept the scope fixed in November 1884, so a passage stays in even when the other account says nothing about it. The trade-off is that Treves tells the story with hindsight, while my edition leaves those later chapters out.
+
+\section{Digital, Not Digitised}\label{sec:digital}
+
+I knew Sahle’s definition for a digital edition from class,\footnote{See \citet{sahle2016}.} but looking at my own in print preview made it concrete. The texts and notes would survive on paper, but the movement between source and transcription, and the ability to explore the relationships between the two accounts interactively wouldn’t. These features are the core of how I communicate my argument, and they’d be lost once printed.
+
+\ui{Side by side} is the heart of my edition, since that’s where my argument shows most. A passage in one account leads straight to its counterpart in the other, and \ui{Voice}, \ui{Links} and \ui{Themes} can each be switched on, but all three start off by default, so readers meet the documents before my interpretation. The pop-up notes follow the same idea: old abbreviations and obscure words open a short explanation when you point at them, instead of crowding the page.
+
+\ui{Page by page} keeps every line tied to its source. Click a line in the transcription and its place on the facsimile lights up, so readers can check it for themselves, and a magnifying lens lets them look closer at the smaller details. I left the scans as they came, without cleaning or enhancing them, because I wanted them to be my reference, not my transcription. The pamphlet’s facsimiles add the most value, since it’s rare and its online transcription isn’t complete, while Treves’s book is easy to find. But I kept its scans anyway for two reasons: a fair comparison needs both accounts read the same way, each beside its own pages, and the scan showed me a footnote the online text left out. Also, the glosses are deliberately marked with a dagger, as notes often were in Victorian print, to keep them apart from Treves’s own numbered footnote.
+
+The \ui{Timeline} makes it easy to see who covers which years of Merrick’s life. Years not stated in the text appear in brackets, and anything beyond 1884, where the pamphlet stops, is greyed out.
+
+I also wanted the edition to work well for everyone, whatever their device or needs. It adapts to phone screens, can be navigated entirely by keyboard (testing it helped me fix the menu’s focus), respects reduced-motion preferences, and includes text descriptions for every image.
+
+In class we placed digital projects on a triangle between edition, exhibition and archive.\footnote{From the session 9 slides \citep{kestemont2026}, after \citet{kapitan2021}.} I see mine sitting closest to the edition corner, with a bit of exhibition about it (Figure~\ref{fig:triangle}). The page turning gives a small sense of holding a booklet, and I took inspiration from the printed pamphlet and the work of H. \& A. Cockshaw for the old-style lettering. I know the worn type and torn paper edges can give the edition a slightly gothic and horror-like feel, but that was never the vibe I was going for; I wanted a Victorian printed page. As for the fourth dimension introduced in class, gamification, I left it out on purpose. Merrick’s life was turned into a spectacle once already, and I didn’t want to make it something to play with.
+
+\begin{figure}[H]\vspace{-4pt}
+\centering
+\includegraphics[width=\linewidth]{img/figure1_triangle.png}
+\caption{Triangle from the session 9 slides \citep{kestemont2026}, after \citet{kapitan2021}.}
+\label{fig:triangle}
+\end{figure}
+
+With more time, I would bring in other primary accounts of his life, from his one surviving letter to the hospital’s letters to The Times and Treves’s medical reports, and see what other ways of telling his story they reveal.\footnote{Carr Gomm’s letters to \emph{The Times} (1886, 1890), Treves’s reports in the \emph{British Medical Journal} and Merrick’s letter to Leila Maturin \citep{howell1980}.}
+
+\section{Method}\label{sec:method}
+
+I transcribed the pamphlet by hand in eScriptorium for a couple reasons; the HTR model option wasn’t available in the old version, the text was short, and typing it line by line made me read it more closely. Later, when the new version dropped, I ran \href{https://doi.org/10.5281/zenodo.13788177}{McCATMuS} on it as a test, with my transcription as the ground truth. For Treves, I corrected the segmentation, ran McCATMuS for a first draft, and checked every line against the Internet Archive scans. That is how I found the footnote the online text leaves out, where Treves cites his own medical papers on Merrick.\footnote{“British Medical Journal, Dec., 1886, and April, 1890.”}
+
+The difference between text and display pages is remarkable (Table~\ref{tab:cer}).\footnote{A strict CER: only Unicode NFC and straight quotes were normalised. The cover’s score partly reflects reading order.} The former performs much better, with a CER of 1.9\% on the pamphlet’s text pages and 1.1\% on Treves, while the latter contain large lettering and less conventional layouts, which made them harder for HTR to recognise accurately. This made me realise that a model’s performance can’t be described through one overall score alone; the layout and type of material matter. Even a good score doesn’t tell us where the errors are, so every line still had to be checked against the scan.
+
+\begin{table}[H]
+\centering\small
+\begin{tabular}{lrr}
+\toprule
+Text / pages & CER (raw HTR) & WER (raw HTR)\\
+\midrule
+\multicolumn{3}{l}{\textit{Pamphlet}}\\
+\quad all pages & 6.9\% & \cellcolor{empty}\\
+\quad running text pages & 1.9\% & 9.6\%\\
+\quad cover & 67.4\% & \cellcolor{empty}\\
+\quad advertisement page & 24.0\% & \cellcolor{empty}\\
+\quad back cover & 17.2\% & \cellcolor{empty}\\
+\midrule
+\multicolumn{3}{l}{\textit{Treves}}\\
+\quad running text & 1.1\% & 5.4\%\\
+\quad title page & 9.0\% & \cellcolor{empty}\\
+\bottomrule
+\end{tabular}
+\caption{Error rates of the raw McCATMuS output against my ground truth.}
+\label{tab:cer}
+\end{table}
+
+I encoded both texts in TEI myself, and tried to encode the printed page, not just style it: paragraph indents, small caps and italics, abbreviations, and words broken across a line (\texttt{break="no"}) are all in the TEI. Then, I annotated in layers: glosses first, then themes, then voice, and the links last in a separate file, since a link needs a named passage in both texts. The voice layer uses the attribute \texttt{ana}, short for “analysis”. In Arabic, \arab{أنا} (ana) means “I”, which felt fitting for marking where Merrick speaks for himself.
+
+\begingroup\footnotesize\renewcommand{\arraystretch}{1.25}\hyphenpenalty=50
+\setlength{\LTpre}{6pt}\setlength{\LTpost}{6pt}
+\begin{longtable}{@{}>{\raggedright\arraybackslash}p{2.2cm} >{\raggedright\arraybackslash}p{4.75cm} >{\raggedright\arraybackslash}p{3.1cm} >{\raggedright\arraybackslash}p{1.55cm} >{\raggedright\arraybackslash}p{2.3cm}@{}}
+\toprule
+Feature & What it marks & TEI & Number & Tag source\\
+\midrule
+\endfirsthead
+\multicolumn{5}{@{}l}{\textit{Table 2, continued}}\\
+\toprule
+Feature & What it marks & TEI & Number & Tag source\\
+\midrule
+\endhead
+\midrule
+\multicolumn{5}{r@{}}{\textit{continued on the next page}}\\
+\endfoot
+\endlastfoot
+\ui{Voice} & who speaks: Merrick in the first person, Merrick reported by Treves, or other voices & \texttt{taxonomy} + \texttt{ana} & 3 categories & Lesson (week 9 tutorial)\\
+\ui{Themes} & subjects across both texts: \ui{Origins}, \ui{Mother}, \ui{Father}, \ui{Schooling}, \ui{Work}, \ui{Body}, \ui{Gaze}, \ui{Infirmary}, \ui{Exhibition}, \ui{Kindness}, \ui{Places}, \ui{Self}\footnote{\ui{Gaze} covers being looked at, judged or rejected; \ui{Self} covers how Merrick sees himself, as in the closing verse.} & \texttt{taxonomy} + \texttt{seg ana} & 12 themes & Lesson (week 9 tutorial)\\
+\ui{Links} & how passages in the two texts relate & \texttt{standOff}, \texttt{linkGrp}/\texttt{link}/\texttt{ptr} in \texttt{links.xml} & 21 (7/4/4/6) & Suggested by Claude\\
+Glosses & words a modern reader may not know & \texttt{note type="gloss"} & 15 & Lesson (week 9 tutorial)\\
+Abbreviations & their full forms & \texttt{choice}/\texttt{abbr}/\texttt{expan} & 4 & Lesson (week 5)\\
+Footnote & Treves’s own footnote on p. 7 & \texttt{note place="foot"} & 1 & Suggested by Claude\\
+Indents & paragraphs indented in print & \texttt{p rend="indent"} & 19 & Suggested by Claude\\
+Small capitals & small capitals as printed & \texttt{hi rend="smallcaps"} & 2 lines & Suggested by Claude\\
+Split words & words broken across two lines & \texttt{lb break="no"} & 18 & Lesson; the words were spotted by Claude\\
+\bottomrule
+\caption{The layers and layout features encoded in the TEI, and where each tag comes from.}\label{tab:layers}\\
+\end{longtable}
+\endgroup
+
+I validated the TEI against \texttt{tei\_all} and ran 4 tests: TEI validity, the existence of a target zone for every facsimile link, the uniqueness of identifiers and that every link connects two passages that actually exist.
+
+I also wanted to make something that others could build on, not just a project to submit at the end of the course. So, every account in “\ui{page by page}” includes a link to download its TEI with my annotations. I followed the FAIR principles\footnote{\citet{wilkinson2016}.} to make the project easy to find, access, use with other tools and reuse; my repository will be archived on Zenodo with a DOI and citation file, the texts use standard TEI, and the data and code carry open licences.
+
+\section{Rights}\label{sec:rights}
+
+I considered adding images of Merrick to my edition, only to realise that the ones I found online were mostly clinical photographs showing him undressed, and I didn’t want to bring the focus back to his body the way the medical gaze once did. The pamphlet’s cover was an exception, as it’s part of the source and shows how Merrick was presented to the public. I also kept labels like “the Elephant Man” only where they appear in the original texts, as evidence of the language of the time. Even the way I named the two men mattered to me. Using Sir or Mr for Treves while calling Merrick only by his surname would have created a difference in status, so I chose to simply refer to them as Merrick and Treves.\footnote{In 1884 he was Mr Treves; he was knighted in 1901 and made a baronet in 1902.}
+
+Both texts are in the public domain, but the scans have their own reuse conditions. Thanks to my teachers, I was able to access the pamphlet through a British Library copy, scanned for me by QMUL. Both libraries confirmed that I could reuse the images with credit. The Treves pages come from the Internet Archive. My transcription and encoding are released under CC BY 4.0, and the code under MIT; neither licence covers the images.
+
+\section{Use of AI}\label{sec:ai}
+
+I used Claude and ChatGPT at different stages of the project. Claude suggested McCATMuS as the HTR model, wrote the interface code and test script, and drafted glosses and link notes. ChatGPT gave opinions on the mock-up and the annotation layers.
+
+I could’ve done it all without AI, but it’s part of how I work, and if it makes the edition clearer, more polished and enjoyable to read, why not? It saved me hours on the interface, but I didn’t take anything at face value: I compared generated text with the sources, reviewed every link and note, tested the interface and ran the tests. The transcription and TEI encoding are my own, and \href{https://github.com/BouzidYousra/whose-merrick/blob/main/ai-use.md}{ai-use.md} has the full record. Of course, passing the tests doesn’t mean everything is perfect. They cover the structure, not the historical accuracy of every detail or every possible interface bug.
+
+\nocite{merrick1884,treves1923}
 
 %bibliography
+\clearpage
 \bibliography{references}
 \end{document}
