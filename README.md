@@ -58,7 +58,7 @@ Then open `edition/index.html` in a browser. The notebooks in `scripts/` run in 
 | Memoir facsimiles | Public domain; scan by the Internet Archive from a University of Toronto copy |
 | Transcriptions, TEI encoding, links and notes | CC BY 4.0 |
 | Code | MIT (see `LICENSE`) |
-| Fonts and libraries | IM Fell English and Newsreader (SIL Open Font License), StPageFlip (MIT) |
+| Fonts and libraries | IM Fell English, Newsreader and Amiri (SIL Open Font License), StPageFlip (MIT) |
 
 ## How to cite
 
