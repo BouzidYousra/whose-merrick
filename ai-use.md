@@ -6,7 +6,7 @@ I used Claude (Anthropic) throughout and ChatGPT (OpenAI) for a smaller part. Th
 
 - **Claude (Anthropic)**, Opus models, in a Claude project with a shared memory and separate threads (setup, build). December 2026.
 - **ChatGPT (OpenAI)**: second opinions on the interface mock-up and on the idea of some annotation layers.
-- **McCATMuS** (HTR model, Zenodo 13788177, CC BY) in eScriptorium. See *HTR* below.
+- **McCATMuS** (HTR model, Zenodo 13788177, CC BY) in eScriptorium, suggested by Claude as the best fit for my texts. See *HTR* below.
 
 ## What AI did
 
@@ -16,6 +16,7 @@ I used Claude (Anthropic) throughout and ChatGPT (OpenAI) for a smaller part. Th
 **Notebooks and scripts**
 - `scripts/page_to_tei.ipynb` and `scripts/cer.ipynb`: Claude gave the steps and code, adapted from the week 4–6 lessons. I ran every cell, reviewed the code line by line against the lessons, and wrote the Markdown cells.
 - Suggested rendering the memoir PDF with pypdfium2 at 300 dpi (`scripts/extract_memoir.ipynb`).
+- `tests/test_tei.py`: Claude wrote the four tests, following the Session 10 testing lesson. I ran them.
 - Worked out the reading order of the pamphlet cover and advert lines from their PAGE coordinates. I applied it in the TEI.
 
 **TEI (advice and checks only)**
@@ -34,7 +35,8 @@ I used Claude (Anthropic) throughout and ChatGPT (OpenAI) for a smaller part. Th
 - Claude tested in a headless browser at laptop and phone width; I checked every page in my browser and on my phone.
 
 **Reflection**
-- Written by me. Claude only commented on drafts.
+- I drafted the reflection in Microsoft Word. Claude commented on drafts and suggested phrasing for some passages, which I paraphrased, and helped me trim it to the word limit.
+- Claude converted it to LaTeX, keeping my wording (it only added a table reference and two error rates in the Method section), added the footnotes, references and table layout, and set the interface names in the edition's menu font. Figure 1 is mine.
 
 ## What I did myself
 
@@ -43,7 +45,7 @@ I used Claude (Anthropic) throughout and ChatGPT (OpenAI) for a smaller part. Th
 - Encoded both texts in TEI: structure, breaks, running heads, footnote, omissions, themes, voice, glosses.
 - Compared the texts, chose the 21 links and their types, and wrote the argument.
 - Made the design decisions and wrote the home page introduction.
-- Wrote the reflection.
+- Wrote the reflection (AI help listed under *Reflection* above).
 
 ## HTR
 

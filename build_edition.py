@@ -512,6 +512,7 @@ def copy_assets(trees):
 # voice and themes (the @ana of <p> and <seg>, week 9 tutorial section 4) and the links (tei/links.xml).
 LINKS_FILE = WITNESSES / 'links.xml'
 VOICES = {'merrick': 'v-m', 'reported': 'v-mr', 'other': 'v-o'}
+GLOSS_FRAMES = False   # True: in Side by side, a glossed word gets a corner frame and its own hover card; False: the dagger only, as in Page by page
 RELATIONS = {'convergence': 'Convergence', 'divergence': 'Divergence',
              'contradiction': 'Contradiction', 'silence': 'Silence'}
 SKIP_FW = {'header', 'pageNum', 'sig', 'advert', 'imprint'}   # running heads, page numbers, signature mark, back matter
@@ -538,9 +539,9 @@ def load_links(trees):
 
 
 def theme_labels(tree):
-    """The labels of the categories in the header: {'origins': 'Origins', ...}."""
+    """The labels of the theme categories in the header (not the voices): {'origins': 'Origins', ...}."""
     return {c.get(XML_ID): ' '.join(''.join(c.find('tei:catDesc', NS).itertext()).split())
-            for c in tree.iterfind('.//tei:category', NS)}
+            for c in tree.iterfind('.//tei:category', NS) if c.get(XML_ID) not in VOICES}
 
 
 def ed_mark(note_el, mark):
@@ -722,8 +723,19 @@ document.querySelectorAll('#colT .pg').forEach(p => { p.title = 'See this page o
 // a word explained: the word before the mark (the gloss starts with it, "pedlar's license: ...") is marked too,
 // shows the start of the note when you point at it, and opens the card when you click it
 { const G = document.createElement('div'); G.id = 'gtip'; G.className = 'gtip'; G.setAttribute('aria-hidden', 'true'); document.body.append(G); }
-document.querySelectorAll('.ed[data-label="Word explained"]').forEach(m => {
-  const term = (m.dataset.note.split(':')[0] || '').trim(), prev = m.previousSibling;
+if (__FRAMES__) document.querySelectorAll('.ed[data-label="Word explained"]').forEach(m => {
+  let term = (m.dataset.note.split(':')[0] || '').trim(), prev = m.previousSibling;
+  // a gloss on a whole passage ("Was I so tall…: ...") marks the opening words of that passage
+  if (term.endsWith('…') && prev && prev.nodeType === 1) {
+    term = term.slice(0, -1).trim();
+    while (prev && !prev.textContent.includes(term)) prev = prev.previousSibling;   // skip the theme tag
+    if (!prev) return;
+    const tw = document.createTreeWalker(prev, NodeFilter.SHOW_TEXT); let n;
+    while ((n = tw.nextNode()) && !n.textContent.includes(term));
+    if (!n) return;
+    const i = n.textContent.indexOf(term);
+    n.splitText(i + term.length); prev = n; n.textContent = n.textContent.slice(0, i) + term;
+  }
   if (!term || !prev || prev.nodeType !== 3) return;
   const t = prev.textContent;
   let end = t.trimEnd().length;                                    // "Bart." ends with the word itself,
@@ -779,7 +791,7 @@ def sbs_page(trees, letters):
     silences = ''.join(f'<p class="silent" id="sil-L{g["n"]}">Treves is silent here: the memoir has no passage on this.</p>'
                        for g in groups if g['rel'] == 'silence')
     options = ''.join(f'<option value="{k}">{v}</option>' for k, v in themes.items())
-    script = SBS_SCRIPT.replace('__LINKS__', json.dumps(data)).replace('__THEMES__', json.dumps(themes))
+    script = SBS_SCRIPT.replace('__FRAMES__', 'true' if GLOSS_FRAMES else 'false').replace('__LINKS__', json.dumps(data)).replace('__THEMES__', json.dumps(themes))
     body = f'''<section class="view on" id="sbs">
   <h2>Side by side</h2>
   <p class="question">Read the two accounts side by side, then switch on <b>Voice</b>, <b>Links</b> or <b>Themes</b>.</p>
@@ -1263,7 +1275,7 @@ ABOUT = '''<div class="aboutpage">
     <p>This edition sets two accounts of Joseph Carey Merrick's life side by side, from his birth to his meeting with his surgeon.</p>
     <p><b class="sc">The pamphlet.</b> <i>The Life and Adventures of Joseph Carey Merrick</i> (1884): the whole work, from its cover to its back pages.</p>
     <p><b class="sc">The memoir.</b> <i>The Elephant Man and Other Reminiscences</i> (1923): the first chapter, pages 1 to 17, with some passages omitted. The rest of the chapter and of the memoir is excluded.</p>
-    <h3>Editorial principles</h3>
+    <h3>Editorial Principles</h3>
     <p>Both texts are transcribed diplomatically: spelling, punctuation, spacing and errors as printed, with small capitals and italics marked. Nothing in the texts is corrected or checked against outside sources: the edition shows what each teller says, and within it dates follow the pamphlet.</p>
     <p id="dates">Merrick's birth was registered in 1862, but the texts and the timeline keep the pamphlet's 1860; only the title uses the registered year.</p>
     <p id="voice">The pamphlet's first-person narrator, its voice, is attributed to Merrick; whether he wrote or dictated the text cannot be confirmed, and this edition reads it as his.</p>
@@ -1272,7 +1284,7 @@ ABOUT = '''<div class="aboutpage">
     <p>Claude (Anthropic) wrote the interface code to the editor's design, and drafted the glosses and notes, which the editor checked. The transcription, encoding, links and argument are the editor's own. Details in <a class="qlink" href="https://github.com/BouzidYousra/whose-merrick/blob/main/ai-use.md">ai-use.md</a>.</p>
       </div>
       <div class="abp abr">
-    <h3>Sources and rights</h3>
+    <h3>Sources and Rights</h3>
     <p>Both texts are in the public domain. The pamphlet facsimiles are shown with permission of Queen Mary University of London Library Services; the memoir facsimiles are in the public domain.</p>
     <p><b class="sc">The pamphlet.</b> <i>The Life and Adventures of Joseph Carey Merrick</i> (Leicester, 1884). Facsimiles: Queen Mary University of London Library Services, WZ308.E1 MER, a facsimile of the British Library copy. Transcription: by hand, from the facsimiles.</p>
     <p><b class="sc">The memoir.</b> Frederick Treves, <i>The Elephant Man and Other Reminiscences</i> (London: Cassell and Company, 1923). Facsimiles: Internet Archive. Transcription: automatic text recognition in eScriptorium (McCATMuS model), corrected by hand against the facsimiles.</p>
