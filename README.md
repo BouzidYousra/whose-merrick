@@ -62,4 +62,6 @@ Then open `edition/index.html` in a browser. The notebooks in `scripts/` run in 
 
 ## How to cite
 
-See `CITATION.cff`. DOI to follow after the Zenodo deposit.
+Bouzid, Yousra (ed.). 2026. *Whose Merrick? Two accounts of one life, 1862–1884*. Digital edition, version 1.0.0. Zenodo. https://doi.org/10.5281/zenodo.25770979
+
+The citation details are also in `CITATION.cff`.
